@@ -8,7 +8,7 @@ category: research
 excerpt: German study of 5,200+ municipal Grundsteuer reforms finds property-tax increases
   are fully passed through to rents within about three years — the strongest empirical
   counter-evidence to the claim landlords cannot pass a land tax to tenants.
-last_reviewed: 2026-11-07
+last_reviewed: 2026-11-28
 source_url: https://docs.iza.org/dp14195.pdf
 stub: false
 subcategory: wiki-research-housing
@@ -86,6 +86,7 @@ Read this way, the paper is best summarized as: **strong empirical evidence that
 - [Mieszkowski (1972), the "new view" of property tax incidence](/wiki/mieszkowski-property-tax-incidence/)
 - [Zodrow (2001), "A Room with Three Views"](/wiki/zodrow-three-views/)
 - [Tax Capitalization](/wiki/tax-capitalization/)
+- [Bozio et al. (2026), French property tax and the housing market](/wiki/bozio-ipp-french-taxe-fonciere-capitalisation/) — the French counterpart: municipal rate rises capitalized into prices, with no construction response
 - [Split-Rate Taxation](/wiki/split-rate-taxation/)
 
 ## Sources

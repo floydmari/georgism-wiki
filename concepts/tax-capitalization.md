@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, capitalization, land-prices, incidence, atcor]
 stub: false
 excerpt: "The process by which expected future taxes (or tax cuts) on land are reflected immediately in land prices — central to LVT incidence, the transition problem, ATCOR, and the empirical case that landlords cannot pass a land tax to tenants."
-last_reviewed: 2026-07-06
+last_reviewed: 2026-11-28
 ---
 
 ## Definition
@@ -37,7 +37,7 @@ Capitalization explains several core features of land value taxation:
 
 ## The Evidence
 
-The wiki carries the capitalization literature directly:
+The capitalization literature is large and consistent:
 
 - **The founding test:** [Oates (1969)](/wiki/oates-1969-capitalization/) showed
   local taxes and public services capitalizing into New Jersey property values —
@@ -49,11 +49,16 @@ The wiki carries the capitalization literature directly:
   Denmark's 2007 municipal-boundary reform — a semi-random shuffling of land-tax
   rates across ~250 areas — and found land taxes **fully capitalized** into prices,
   the strongest quasi-experimental confirmation to date.
+- **A national property-tax test:** [Bozio, Duchesne, Fize, Garbinti & Josseran (2026)](/wiki/bozio-ipp-french-taxe-fonciere-capitalisation/),
+  for the Institut des politiques publiques, find French municipal property-tax rate
+  rises over 2014–2024 capitalized into house prices at well over half of the full
+  present value, with no detectable effect on construction; the tax falls on buildings
+  and land together, so the result is for property tax, not a land tax.
 - **Surveyed breadth:** the game developer and writer Lars Doucet's popular survey
   [*Land is a Big Deal*](/wiki/land-is-a-big-deal/) (Ch. 20–21) counts 13+
   capitalization studies, 12 of them supporting substantial-to-full capitalization.
-  The evidential weight sits with the underlying studies, which the wiki carries
-  directly — the Ch. 21 landlords-incidence cluster is
+  The evidential weight sits with the underlying studies — the Ch. 21
+  landlords-incidence cluster is
   [Borge & Rattsø](/wiki/borge-rattso-norway-capitalization/),
   [Capozza, Green & Hendershott](/wiki/capozza-green-hendershott-residential-land/),
   [Hilber](/wiki/hilber-capitalization-synthesis/),
@@ -90,6 +95,7 @@ The wiki carries the capitalization literature directly:
 - [Capitalization Rate](/wiki/capitalization-rate/) — the stock-to-flow (price ÷ rent) conversion factor used to turn land selling-value estimates into annual rent estimates, central to LVT revenue debates
 - [McCanless: Constructing Public Rent — Property Tax Appeals and Rentier Capitalism](/wiki/mccanless-property-tax-appeals-rentier/) — a channel by which sophisticated owners lower their effective assessed value through unequal appeals access
 - [Aldighieri: The Spatial Non-Neutrality of Land Value Taxation](/wiki/aldighieri-spatial-nonneutrality-lvt/) — a technical qualification: when spillovers capitalize across parcel boundaries, LVT stops being neutral
+- [Bozio et al. (2026), French property tax and the housing market](/wiki/bozio-ipp-french-taxe-fonciere-capitalisation/) — the French national evidence: substantial capitalization of rate rises into prices and a construction null
 - [Borge & Rattsø (2014), Capitalization of Property Taxes in Norway](/wiki/borge-rattso-norway-capitalization/) — Norwegian evidence of near-full capitalization, extending the pass-through evidence base beyond Denmark and Germany
 - [Enterprise Zones](/wiki/enterprise-zones/) — 1980s UK tax-and-rates subsidy zones as a policy case of the capitalization mechanism, with the Isle of Dogs' tenfold land-value rise as documented evidence
 - [Common Agricultural Policy (CAP)](/wiki/common-agricultural-policy/) — the EU's farm-subsidy program as a large-scale, partly-contested case of subsidies capitalizing into land rents and prices

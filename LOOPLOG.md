@@ -6475,3 +6475,22 @@ preliminary figures stand with a residual lead. No scanner or community items.
 
 Lint 0 errors; inventory 1046 pages, 0 orphans. Ledger: 0 pending, 542 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-11-28 — French capitalisation evidence, Trinidad's gas rent, a Thai paper deferred
+
+Three scanner items; two became research pages. The Institut des politiques publiques' report
+for the Conseil des prélèvements obligatoires, read from the full French PDF, is the wiki's first
+French property-tax evidence: municipal rate rises over 2014–2024 capitalised into prices at well
+over half of full present value (62–64 per cent at a 2 per cent discount rate, 93–96 at 3) with
+no detectable construction response; the page says plainly that the tax covers buildings and
+land together and so tests property tax, not a land tax. The tax-capitalization page gained a
+bullet and lost two self-references. Justin Ram's Zenodo policy paper on Trinidad and Tobago's
+oil and gas rent is carried as what it is, an independent, unrefereed estimate with status
+stated: government captured about 41 per cent of rent on a final-use valuation against 74 at the
+wellhead, with LNG declared about a quarter below what buyers paid; his former post at the
+Caribbean Development Bank is cited to the bank's own bio since the paper names no affiliation.
+The Planning Malaysia article on Thailand's Land and Building Tax sits behind a cookie challenge
+and was deferred with a lead. T1 followed the T0 briefs.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 545 consumed. Merged to main
+and Ghost-synced.

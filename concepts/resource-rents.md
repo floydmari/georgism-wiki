@@ -5,7 +5,7 @@ tags: [concepts, resource-rents, natural-resources, severance-tax, resource-curs
 stub: false
 supports_outcomes: [resource-rent-capture-works]
 excerpt: "The economic rent from natural resources — oil, minerals, spectrum, fisheries — which Georgist analysis treats like land rent: socially capturable without efficiency loss."
-last_reviewed: 2026-10-16
+last_reviewed: 2026-11-28
 ---
 
 ## Definition
@@ -257,6 +257,7 @@ Daly's concept of "uneconomic growth" — growth that costs more in sacrificed e
 
 - [OPEC](/wiki/opec/) — the largest real-world example of collective natural-resource rent capture, via production quotas rather than public taxation
 - [Nassios: Structural Limits to Resource Rent Taxation — Australia's LNG Industry](/wiki/nassios-australia-lng-prrt-structural-limits/) — a case where tax base design, not the statutory rate, determines how much rent is actually captured
+- [Ram: Oil and Gas Revenues and Rents in Trinidad and Tobago](/wiki/ram-trinidad-tobago-gas-rent-capture/) — an independent policy paper estimating that government captured about two-fifths of the sector's rent on a final-use valuation, because most gas rent arises beyond the wellhead and the export point
 - [Tarras-Wahlberg & Uggla: A Golden Limit to Neo-Extractivism in Bolivia](/wiki/tarras-wahlberg-uggla-bolivia-gold-rent/) — a case where organized domestic political economy, not technical design, limits rent capture
 - [Amedanou, Laporte, Ouédraogo & Rouamba: Economic Sanctions and Taxation of Natural Resource Rent](/wiki/amedanou-laporte-sanctions-resource-rent-tax/) — how external geopolitical pressure shapes resource-tax policy
 - [Natural Asset Companies](/wiki/natural-asset-companies/) — NYSE/Intrinsic Exchange Group proposal to securitize ecosystem-service rents as tradable equity, withdrawn from SEC consideration in 2024
