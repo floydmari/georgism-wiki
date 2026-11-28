@@ -489,7 +489,7 @@
         "counter-evidence"
       ],
       "action": "updated",
-      "published_at": "2026-11-07T19:27:16.000Z",
+      "published_at": "2026-11-28T19:18:56.000Z",
       "notified": false
     },
     {
@@ -879,7 +879,7 @@
         "tax-design"
       ],
       "action": "updated",
-      "published_at": "2026-11-20T19:16:42.000Z",
+      "published_at": "2026-11-28T19:18:59.000Z",
       "notified": false
     },
     {
@@ -1130,7 +1130,7 @@
         "resource-curse"
       ],
       "action": "updated",
-      "published_at": "2026-10-16T11:31:49.000Z",
+      "published_at": "2026-11-28T19:18:58.000Z",
       "notified": false
     },
     {
@@ -1427,7 +1427,7 @@
         "atcor"
       ],
       "action": "updated",
-      "published_at": "2026-11-07T19:27:20.000Z",
+      "published_at": "2026-11-28T19:18:54.000Z",
       "notified": false
     },
     {
@@ -3290,6 +3290,44 @@
       ],
       "action": "updated",
       "published_at": "2026-11-23T19:13:42.000Z",
+      "notified": false
+    },
+    {
+      "slug": "bozio-ipp-french-taxe-fonciere-capitalisation",
+      "title": "Bozio et al., \"La taxe foncière et le marché immobilier\" — French Capitalisation Evidence",
+      "url": "https://www.progress.org/wiki/bozio-ipp-french-taxe-fonciere-capitalisation/",
+      "category": "research",
+      "tags": [
+        "research",
+        "tax-capitalization",
+        "property-tax",
+        "incidence",
+        "france",
+        "taxe-fonciere",
+        "housing-prices",
+        "construction"
+      ],
+      "action": "published",
+      "published_at": "2026-11-28T19:18:50.000Z",
+      "notified": false
+    },
+    {
+      "slug": "ram-trinidad-tobago-gas-rent-capture",
+      "title": "Oil and Gas Revenues and Rents in Trinidad and Tobago (Ram, 2026)",
+      "url": "https://www.progress.org/wiki/ram-trinidad-tobago-gas-rent-capture/",
+      "category": "research",
+      "tags": [
+        "research",
+        "resource-rents",
+        "trinidad-and-tobago",
+        "lng",
+        "natural-gas",
+        "transfer-pricing",
+        "cross-border",
+        "resource-rent-tax"
+      ],
+      "action": "published",
+      "published_at": "2026-11-28T19:18:52.000Z",
       "notified": false
     }
   ]
