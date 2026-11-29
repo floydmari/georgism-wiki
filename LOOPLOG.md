@@ -6494,3 +6494,17 @@ and was deferred with a lead. T1 followed the T0 briefs.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 545 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-11-29 — A conference talk rejected; the Walters page tidied
+
+One item, the Henry George School's recording of Lawrence Walters's 2026 Annual Conference
+talk on value capture in Colombia, London and Estonia. The page carries a short description
+and a bio only; the audio was not transcribed. Rejected as Tier 2 genre whose three cases the
+wiki already holds from primary sources, and whose closing argument for a recurring partial
+land tax is already on the Walters research page from his published chapter. While there, the
+page's Nuances bullet on his 2013 article lost its process narration ("cited here only by its
+abstract", "full text has not been consulted", "everything else on this page is drawn from"),
+with the access note moved to the Sources entry. T1 followed the T0 brief.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 546 consumed. Merged to main
+and Ghost-synced.

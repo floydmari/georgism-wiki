@@ -8,7 +8,7 @@ authors: [Lawrence C. Walters]
 year: 2012
 tier: Important
 source_url: https://www.lincolninst.edu/publications/books/value-capture-land-policies/
-last_reviewed: 2026-09-24
+last_reviewed: 2026-11-29
 ---
 
 ## Summary
@@ -175,17 +175,17 @@ structures anywhere in the analysis (an omission he flags himself, p. 205).
   their property tax systems; most limit assessed-value increases, levy growth, or total
   revenue collected, any of which could blunt property-tax LVC in practice even where
   conditions (1)–(3) are met (p. 194, citing Lincoln Institute of Land Policy 2009).
-- **A closely related but distinct later paper, cited here only by its abstract.**
-  Walters published a related article, "Land value capture in policy and practice,"
-  *Journal of Property Tax Assessment & Administration* 10(2): 5–21 (2013), DOI:
+- **A closely related but distinct later paper.** Walters published a related article,
+  "Land value capture in policy and practice," *Journal of Property Tax Assessment &
+  Administration* 10(2): 5–21 (2013), DOI:
   [10.63642/1357-1419.1157](https://doi.org/10.63642/1357-1419.1157), originally
   presented at the World Bank's 2012 Land and Poverty Conference. Its abstract describes a
   cross-national comparative study of how governments implement LVC — examining
   country-specific cases to identify which policy objective (cost recovery for a specific
   project versus the broader unearned-increment rationale) is being pursued, and assessing
-  the practical feasibility of LVC strategies. The abstract names no countries and reports no country-level findings, and the article's full text has not been consulted. No claim beyond that framing is drawn from the 2013 article here; everything else on this page is drawn from the 2012 chapter,
-  which is a distinct, US-focused empirical study by the same author from the same period,
-  not an earlier draft of the 2013 piece.
+  the practical feasibility of LVC strategies — and names no countries.[3] The 2012 chapter
+  is a distinct, US-focused empirical study by the same author from the same period, not an
+  earlier draft of the 2013 piece.
 
 ## Bears On
 
@@ -229,6 +229,6 @@ structures anywhere in the analysis (an omission he flags himself, p. 205).
    chapter).
 3. Lawrence C. Walters, "Land value capture in policy and practice," *Journal of Property
    Tax Assessment & Administration* 10(2): 5–21 (2013), IAAO. DOI:
-   [10.63642/1357-1419.1157](https://doi.org/10.63642/1357-1419.1157) — full text not accessible as of September 2026 (publisher access wall; no open-access copy located) — used only for the abstract's stated cross-national scope and
+   [10.63642/1357-1419.1157](https://doi.org/10.63642/1357-1419.1157) — used only for the abstract's stated cross-national scope and
    cost-recovery-versus-unearned-increment framing, noted in Nuances and Limits (C-claim;
-   abstract-only access to a closed, peer-reviewed journal article).
+   abstract only, the journal's full text being behind an access wall with no open copy located, so nothing beyond the abstract is drawn from it).
