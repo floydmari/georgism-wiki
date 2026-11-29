@@ -3329,6 +3329,24 @@
       "action": "published",
       "published_at": "2026-11-28T19:18:52.000Z",
       "notified": false
+    },
+    {
+      "slug": "walters-property-taxes-value-capture-instruments",
+      "title": "Are Property-Related Taxes Effective Value Capture Instruments? (Walters, 2012)",
+      "url": "https://www.progress.org/wiki/walters-property-taxes-value-capture-instruments/",
+      "category": "research",
+      "tags": [
+        "research",
+        "land-value-capture",
+        "property-tax",
+        "tax-increment-financing",
+        "betterment-tax",
+        "united-states",
+        "lincoln-institute"
+      ],
+      "action": "updated",
+      "published_at": "2026-11-29T19:12:51.000Z",
+      "notified": false
     }
   ]
 }
