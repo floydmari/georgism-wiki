@@ -3347,6 +3347,22 @@
       "action": "updated",
       "published_at": "2026-11-29T19:12:51.000Z",
       "notified": false
+    },
+    {
+      "slug": "chicago",
+      "title": "Chicago",
+      "url": "https://www.progress.org/wiki/chicago/",
+      "category": "places",
+      "tags": [
+        "land-values",
+        "urban-history",
+        "speculation",
+        "land-cycle",
+        "hoyt"
+      ],
+      "action": "updated",
+      "published_at": "2026-11-30T19:13:25.000Z",
+      "notified": false
     }
   ]
 }
