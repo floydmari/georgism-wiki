@@ -1,5 +1,16 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "url": "https://www.mchenrycountyblog.com/2026/11/27/chicago-mayor-advocates-vacant-lot-site-value-tax-first-propsed-by-american-economist-henry-george-in-1879/",
+      "title": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: local-news commentary on a concrete LVT-adjacent policy development — Chicago Mayor Brandon Johnson's 24 Nov budget amendment adding an annual $1,000 tax on privately owned vacant lots (est. 12M per yr) and higher vacant-building fees, framed through Henry George's site-value taxation. Local-news class precedent: hoodline NJ LVC bill, thepost Wellington. Verified absent from registry, consumed, live queue, buckets, wiki content and #progressdotorg history on 2026-11-30; page fetched live the same day (URL slug carries the site's own propsed typo — correct as stored, HTTP 200).",
+      "context": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879 — Cal Skinner, McHenry County Blog (Illinois local-politics blog; Skinner is a former state representative), posted 27 November 2026. Commentary on Mayor Brandon Johnson's 24 November budget amendment, which adds an annual $1,000 tax on privately owned vacant land (est. 12M per yr) plus higher vacant-building registration fees to close a 75M gap, with exemptions for side lots, community gardens and parcels in development. Skinner frames the proposal through Henry George's site-value taxation: land taxed equally regardless of improvements removes the reward for holding land for speculation; also connects the transit-oriented development powers of the new NITA agency to George's footsteps and recalls Weld Carter's site-value advocacy and Skinner's own 1973 Illinois constitutional-amendment attempt. Local-news commentary class (hoodline NJ bill, thepost Wellington precedent); primary reporting: Block Club Chicago / Chicago Sun-Times / WTTW, 24 Nov 2026. Verified absent 2026-11-30 from registry, inventory, consumed, live queue, buckets, wiki content (Brandon Johnson needle: only the UIC TIF page, a different topic) and #progressdotorg history; page fetched live the same day (URL slug carries the site's own propsed typo — URL is correct as stored, verified HTTP 200).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-11-30T12:03:15.444553+00:00",
+      "reported": false
+    }
+  ],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6854,7 +6865,7 @@
       "notes": "Episode page served (one request): a four-sentence description, a speaker bio and a Spotify embed; no transcript, no publication, no audio enclosure, no figures. Audio not transcribed. A conference talk is Tier 2 genre whatever the speaker's standing, and the three cases are already carried from Tier 1 sources (concepts/valorization-tax.md; places/london.md and research/smith-brown-dunning-lord-crossrail-lvc.md; places/estonia.md and research/tomson-estonia-lvt.md), while Walters's preference for a recurring tax is already on research/walters-property-taxes-value-capture-instruments.md from his 2012 chapter. Rejected. In passing, that page's Nuances bullet on his 2013 article was rewritten to remove process narration (access notes moved to the Sources entry). Scanner premise: the series' earlier episodes' 'Anchor RSS enclosure' cannot be seen from this page."
     }
   ],
-  "last_updated": "2026-11-29T12:04:04.452153+00:00",
+  "last_updated": "2026-11-30T12:03:32.164820+00:00",
   "_readme": "Wiki queue — URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
   "total": 1
 }
