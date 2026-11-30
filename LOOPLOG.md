@@ -6508,3 +6508,17 @@ with the access note moved to the Sources entry. T1 followed the T0 brief.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 546 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-11-30 — Chicago's vacant-land charge, from the newsroom not the blog
+
+One item, a local-politics blog casting Mayor Brandon Johnson's proposed $1,000 annual charge
+on vacant land as Henry George's site-value tax. The blog has no figures and no links; the terms
+came from Block Club Chicago's report of the mayor's 24 November memo, verified line by line. The
+Chicago page gains a short section with the status stated (a memo, no vote, budget due 31
+December) and a sentence saying what the thing is: a flat per-parcel vacancy levy that raises the
+carrying cost of idle land but does not vary with its value, so not a land value tax. The
+blogger's framing was not carried. A "the wiki's own" self-reference on the page was removed in
+passing. VERIFY lead for the budget outcome. T1 followed the T0 brief.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 547 consumed. Merged to main
+and Ghost-synced.

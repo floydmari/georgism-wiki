@@ -1,0 +1,56 @@
+[
+ {
+  "url": "https://www.mchenrycountyblog.com/2026/11/27/chicago-mayor-advocates-vacant-lot-site-value-tax-first-propsed-by-american-economist-henry-george-in-1879/",
+  "title": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879",
+  "what_was_fetched": [
+   "Blog post URL (as above): HTTP 200, 110 KB HTML; post body read in full; saved fetched/blog.html and fetched/blog.txt. The body links to no primary or news source (only site navigation and unrelated posts).",
+   "https://blockclubchicago.org/2026/11/24/mayor-proposing-a-new-tax-on-vacant-land-as-part-of-75-million-budget-stopgap/ : HTTP 200, full article text (Quinn Myers, 24 Nov 2026, updated 25 Nov); saved fetched/bcc.html and fetched/bcc.txt. Not linked by the blog; URL came from one WebSearch (restricted to chicago.gov, chicityclerk.com and three newsrooms), not guessed.",
+   "Not fetched: chicago.gov press release / memo, chicityclerk.com ordinance, Sun-Times (https://chicago.suntimes.com/city-hall/2026/11/24/brandon-johnson-revised-budget-proposal-alderpeople-opposition-vacant-land-tax) and WTTW (https://news.wttw.com/2026/11/24/mayor-brandon-johnson-stands-firm-plan-hike-corporate-taxes-budget-deadline-looms). Search returned no chicago.gov or chicityclerk.com page for the memo or any ordinance, and the blog identifies none; guessing URLs is barred. Search-snippet figures (see uncertainties) are unfetched."
+  ],
+  "verdict": "ENRICH places/chicago.md",
+  "verdict_reason": "Concrete 2026 Chicago fiscal proposal, but only a mayoral budget memo, unadopted, and a flat per-lot charge rather than a land-value tax. Merits at most a short, carefully hedged paragraph in places/chicago.md (current-policy context beside the TIF section), not a standalone events page. Do not cite the blog for terms; cite the Block Club report as B/C-claim reportage of the memo until the memo or ordinance text is obtained. Could be DEFERRED instead if the editor wants the City memo first.",
+  "claim_grade": "Blog: Tier 2 origin/proponent only (former legislator's local-politics blog; framing is its own). Terms: B/C-claim reportage via Block Club (original reporting, cites the mayor's memo); Tier 1 primary (memo/ordinance) not retrieved. Status of Council action: unresolved.",
+  "content_summary": "Blog (Skinner, 27 Nov 2026): says Johnson proposes 'an annual $1,000 tax on every empty lots and empty buildings', on top of existing property taxes; says it 'plays into' Henry George's site-value concept; links NITA's property-development powers to George; recalls Weld Carter and his own failed 1973 constitutional amendment. States no $12M, $75M, exemptions, date or ordinance, and cites no source. Block Club (24 Nov 2026): Johnson's memo to alderpeople on Tuesday 24 Nov proposes revenue/savings to replace $75M (the parking-meter-transfer money Council earmarked for a separate pension payment) in the 2027 budget ($17.6B plan unveiled Oct). Includes an annual $1,000 tax on privately owned vacant land 'with the goal of encouraging owners to return it to active use'; starts in July; does not apply to side lots or owners actively pursuing development; administration estimates $12M next year. Other items: $11.5M fund transfer, $13M+ procurement savings, $12M debt collections. Majority of alderpeople still oppose the corporate head tax ($25/employee/month, firms with 125+ employees) and a lease-tax increase (together over $300M); opposition bloc: 'tinkering at the margins of a $75 million problem he created.' Johnson: 'we share responsibility to pass a … budget on Dec. 31st.' Civic Federation's Joe Ferguson called the package a 'reasonable approach'. No Council vote on the vacant-land item reported; budget deadline 31 Dec 2026. Nobody quoted calls it a land-value or site-value tax.",
+  "primaries": [
+   {
+    "name": "Mayor's memo to alderpeople, 24 Nov 2026 (chicago.gov / Office of Budget and Management)",
+    "url": null,
+    "reachability": "not located; no link from blog or Block Club text; not fetched",
+    "confirms": "nothing yet; needed for exact wording, legal form and Municipal Code chapter"
+   },
+   {
+    "name": "City Clerk ordinance text (chicityclerk.com)",
+    "url": null,
+    "reachability": "not located; no ordinance indicated (Block Club reports only a memo proposal)",
+    "confirms": "nothing"
+   },
+   {
+    "name": "Block Club Chicago, Quinn Myers, 24 Nov 2026",
+    "url": "https://blockclubchicago.org/2026/11/24/mayor-proposing-a-new-tax-on-vacant-land-as-part-of-75-million-budget-stopgap/",
+    "reachability": "HTTP 200",
+    "confirms": "$1,000 annual tax on privately owned vacant land, July start, side-lot and active-development exemptions, $12M estimate, $75M gap, 31 Dec deadline, opposition quotes; B/C-claim reportage of the memo"
+   },
+   {
+    "name": "Sun-Times and WTTW 24 Nov reports",
+    "url": "see what_was_fetched",
+    "reachability": "not fetched (one newsroom report sufficed)",
+    "confirms": "search snippets only: ~$1.2M from higher vacant-building registration fees; Ald. Bill Conway quote on head tax; Council opposition"
+   }
+  ],
+  "existing_wiki_coverage": "places/chicago.md covers Hoyt land values, cycle episodes, 1871 fire, Gaffney, TIF 1984-2025 (UIC TIF audit); nothing on this proposal or on Johnson's 2027 budget. Vacancy taxes elsewhere: concepts/speculative-vacancy.md, research/segu-vacancy-tax-france.md (French logements vacants tax), research/prosper-speculative-vacancies.md, plus a Canada page with vacancy-tax material; these are the natural See Also links. Pages not re-read in full for this brief; verify against them before drafting.",
+  "scanner_premise_errors": [
+   "Scanner context attributes the $12M estimate, $75M gap, 24 Nov date, side-lot/community-garden/development exemptions and higher vacant-building fees to the blog; the blog contains none of these (it says only 'annual $1,000 tax on every empty lots and empty buildings'). These come from other reporting.",
+   "Block Club confirms side lots and owners pursuing development as exemptions but does not mention community gardens in the fetched text; community gardens and the vacant-building fee ($1.2M) are unconfirmed here (snippet only for the fee).",
+   "Described as a 'budget amendment': Block Club describes a memo to alderpeople proposing budget changes, not an adopted amendment or an ordinance.",
+   "Scanner says the blog is commentary with Block Club/Sun-Times/WTTW as 'primary reporting'; those are secondary reportage; the primary (memo) was not located.",
+   "The blog says the tax applies to empty lots AND empty buildings at $1,000 each; Block Club describes a vacant-land tax of $1,000 plus separately higher vacant-building registration fees. The blog's 'empty buildings' $1,000 is likely a conflation."
+  ],
+  "uncertainties": [
+   "Whether the charge is per lot or per parcel, and its legal form (new Municipal Code chapter or amendment to an existing one): unknown.",
+   "Status: proposal only as of reports of 24-25 Nov; no committee or Council vote found; later developments (up to 31 Dec) unchecked.",
+   "$1.2M vacant-building fee figure and Conway quote are from an unfetched search snippet.",
+   "Whether the City or any official used 'land value' or 'site value' language: none seen; framing appears solely the blogger's."
+  ],
+  "suggested_text": "In his 24 November 2026 memo to the City Council on closing a $75 million gap in the 2027 budget, Mayor Brandon Johnson proposed an annual $1,000 tax on privately owned vacant land, to start in July, with exemptions for side lots and for owners actively pursuing development; the administration estimated it would raise about $12 million in 2027 (Block Club Chicago, 24 Nov 2026, reporting the memo). Johnson's stated aim was to encourage owners to return vacant land to active use. The proposal was part of a package opposed in key respects by a majority of alderpeople, and the Council had not voted on it when reported; the budget must pass by 31 December. Because the charge is a flat amount per vacant parcel rather than a rate applied to assessed land value, it is a vacancy levy, not a land value tax: it penalises holding land idle but does not vary with the land's worth, and it leaves improved property untouched. Compare the vacancy taxes in France and Canada (see Speculative vacancy). Blog commentary describing the proposal as site-value taxation reflects that author's framing, not the City's.\n(Drop the final sentence if the wiki prefers not to mention the blog at all; never cite the blog for terms. Remove status wording or update it if the Council acts before the edit.)"
+ }
+]

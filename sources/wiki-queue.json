@@ -1,16 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://www.mchenrycountyblog.com/2026/11/27/chicago-mayor-advocates-vacant-lot-site-value-tax-first-propsed-by-american-economist-henry-george-in-1879/",
-      "title": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: local-news commentary on a concrete LVT-adjacent policy development — Chicago Mayor Brandon Johnson's 24 Nov budget amendment adding an annual $1,000 tax on privately owned vacant lots (est. 12M per yr) and higher vacant-building fees, framed through Henry George's site-value taxation. Local-news class precedent: hoodline NJ LVC bill, thepost Wellington. Verified absent from registry, consumed, live queue, buckets, wiki content and #progressdotorg history on 2026-11-30; page fetched live the same day (URL slug carries the site's own propsed typo — correct as stored, HTTP 200).",
-      "context": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879 — Cal Skinner, McHenry County Blog (Illinois local-politics blog; Skinner is a former state representative), posted 27 November 2026. Commentary on Mayor Brandon Johnson's 24 November budget amendment, which adds an annual $1,000 tax on privately owned vacant land (est. 12M per yr) plus higher vacant-building registration fees to close a 75M gap, with exemptions for side lots, community gardens and parcels in development. Skinner frames the proposal through Henry George's site-value taxation: land taxed equally regardless of improvements removes the reward for holding land for speculation; also connects the transit-oriented development powers of the new NITA agency to George's footsteps and recalls Weld Carter's site-value advocacy and Skinner's own 1973 Illinois constitutional-amendment attempt. Local-news commentary class (hoodline NJ bill, thepost Wellington precedent); primary reporting: Block Club Chicago / Chicago Sun-Times / WTTW, 24 Nov 2026. Verified absent 2026-11-30 from registry, inventory, consumed, live queue, buckets, wiki content (Brandon Johnson needle: only the UIC TIF page, a different topic) and #progressdotorg history; page fetched live the same day (URL slug carries the site's own propsed typo — URL is correct as stored, verified HTTP 200).",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-11-30T12:03:15.444553+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6863,6 +6852,20 @@
       "verdict": "rejected",
       "triage_date": "2026-11-29",
       "notes": "Episode page served (one request): a four-sentence description, a speaker bio and a Spotify embed; no transcript, no publication, no audio enclosure, no figures. Audio not transcribed. A conference talk is Tier 2 genre whatever the speaker's standing, and the three cases are already carried from Tier 1 sources (concepts/valorization-tax.md; places/london.md and research/smith-brown-dunning-lord-crossrail-lvc.md; places/estonia.md and research/tomson-estonia-lvt.md), while Walters's preference for a recurring tax is already on research/walters-property-taxes-value-capture-instruments.md from his 2012 chapter. Rejected. In passing, that page's Nuances bullet on his 2013 article was rewritten to remove process narration (access notes moved to the Sources entry). Scanner premise: the series' earlier episodes' 'Anchor RSS enclosure' cannot be seen from this page."
+    },
+    {
+      "url": "https://www.mchenrycountyblog.com/2026/11/27/chicago-mayor-advocates-vacant-lot-site-value-tax-first-propsed-by-american-economist-henry-george-in-1879/",
+      "title": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: local-news commentary on a concrete LVT-adjacent policy development — Chicago Mayor Brandon Johnson's 24 Nov budget amendment adding an annual $1,000 tax on privately owned vacant lots (est. 12M per yr) and higher vacant-building fees, framed through Henry George's site-value taxation. Local-news class precedent: hoodline NJ LVC bill, thepost Wellington. Verified absent from registry, consumed, live queue, buckets, wiki content and #progressdotorg history on 2026-11-30; page fetched live the same day (URL slug carries the site's own propsed typo — correct as stored, HTTP 200).",
+      "context": "Chicago Mayor Advocates Vacant Lot (Site Value) Tax First Proposed by American Economist Henry George in 1879 — Cal Skinner, McHenry County Blog (Illinois local-politics blog; Skinner is a former state representative), posted 27 November 2026. Commentary on Mayor Brandon Johnson's 24 November budget amendment, which adds an annual $1,000 tax on privately owned vacant land (est. 12M per yr) plus higher vacant-building registration fees to close a 75M gap, with exemptions for side lots, community gardens and parcels in development. Skinner frames the proposal through Henry George's site-value taxation: land taxed equally regardless of improvements removes the reward for holding land for speculation; also connects the transit-oriented development powers of the new NITA agency to George's footsteps and recalls Weld Carter's site-value advocacy and Skinner's own 1973 Illinois constitutional-amendment attempt. Local-news commentary class (hoodline NJ bill, thepost Wellington precedent); primary reporting: Block Club Chicago / Chicago Sun-Times / WTTW, 24 Nov 2026. Verified absent 2026-11-30 from registry, inventory, consumed, live queue, buckets, wiki content (Brandon Johnson needle: only the UIC TIF page, a different topic) and #progressdotorg history; page fetched live the same day (URL slug carries the site's own propsed typo — URL is correct as stored, verified HTTP 200).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-11-30T12:03:15.444553+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "places/chicago.md",
+      "triage_date": "2026-11-30",
+      "notes": "Blog post served (one request) but it is a short Tier 2 commentary with no figures or links; the Georgist 'site-value tax' framing is the blogger's. Terms taken instead from Block Club Chicago's 24 Nov 2026 report of the mayor's memo (one request; figures verified): annual $1,000 charge on privately owned vacant land from July, side-lot and active-development exemptions, about $12m in 2027, part of a package to close a $75m gap, budget due 31 Dec, no Council vote found. One section added to places/chicago.md (source 9) with status stated and a sentence noting that a flat per-parcel charge is a vacancy levy, not a land value tax; a 'the wiki's own' self-reference on the page removed in passing. Scanner premises corrected: the $12m, $75m, date and exemptions are not in the blog; 'budget amendment' overstates a memo; community gardens are not in the Block Club text; the blog's '$1,000 on empty buildings' conflates the separate vacant-building fee. The City's memo and any ordinance were not openly located — BACKLOG VERIFY lead for Council action by 31 Dec."
     }
   ],
   "last_updated": "2026-11-30T12:03:32.164820+00:00",
