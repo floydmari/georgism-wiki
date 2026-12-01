@@ -6522,3 +6522,21 @@ passing. VERIFY lead for the budget outcome. T1 followed the T0 brief.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 547 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-01 — Two academic items unreachable; a magazine feature used as a map
+
+Three scanner items. The Zhang and Zhu deposit on the collateral cost of taxing industrial land
+in China turned out to be an abstract with no paper behind it, and Crevoisier's Cities article
+on rent theories sits behind a publisher 403 with no Crossref abstract; both deferred with leads
+rather than written from relayed summaries. Governing's feature on the land-tax revival, read in
+full, is Tier 2 and restates events the wiki already holds from primaries; its one useful pointer
+was New York Senate Bill S1131, whose sponsor and current print the wiki lacked. The bill page
+now supports a rewritten sentence on the enablement-wave page: Rachel May's bill began as a
+five-municipality pilot and in its 2026 print would let any city, village or town adopt a
+revenue-neutral split rate by local law after a hearing; the sentence also lost a "checked
+directly … on 2026-08-10" narration. The feature's claim that Virginia's law passed unanimously
+holds for the Senate only, and its "Bill Blessing" is the Ohio senator's nickname. T1 followed
+the T0 briefs.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 550 consumed. Merged to main
+and Ghost-synced.
