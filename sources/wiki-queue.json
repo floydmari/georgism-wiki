@@ -1,5 +1,16 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "url": "https://citythatworks.substack.com/p/vacant-lots-should-be-taxed-more",
+      "title": "Vacant lots should be taxed more than homes",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: substantive Chicago advocacy post with original county-level tax-shift modeling — Cook County vacant land is assessed at 10% vs 25% for commercial land (the 2008 Houlihan cut); restoring 25% revenue-neutrally would shift $183 million onto vacant parcels and cut homeowner bills. Authors are Abundant Housing Illinois members (Steven Vance — veteran Chicago urbanism journalist). Directly complements places/chicago.md (city vacant-land charge) and concepts/speculative-vacancy.md. Verified absent 2026-12-02 from registry, inventory, consumed, live queue, buckets, wiki content (author surnames + title fragments) and #progressdotorg history (full pull, zero needle hits).",
+      "context": "Vacant lots should be taxed more than homes — Aaron Feldman, Emily Hugan and Steven Vance (all members of Abundant Housing Illinois; Vance is a veteran Chicago urbanism journalist), A City That Works (Chicago civic Substack), published 1 December 2026. Subtitle: Amending our property tax code to encourage development and discourage land speculation. History: Cook County’s 2008 ordinance (proposed by former Assessor Jim Houlihan) lowered the assessment level for vacant land from 22% to 10%; vacant parcels have since been developed at about one-third the pre-cut rate, and the discount incentivizes holding land for speculation (West Englewood and Harvey cited). Worked example: the 1700 block of Grand Avenue in West Town — an owner paid $43,883 in property taxes ($34,179 on buildings, $9,704 on land); after demolition permits the next year the bill fell to $4,518, because commercial land is assessed at 25% but vacant land at only 10%; the lots then sat empty for seven years. Model (revenue-neutral): nearly 59,000 vacant parcels qualify for the 10% rate; restoring a 25% assessment level on them would shift $183 million in property taxes from mostly residential owners to vacant-lot owners — a typical vacant parcel billed about $890 more (a 148% increase), single-family homes about $60 less and large multi-family buildings about $200 less; homeowner relief between $25 and $375 per year. Build-on data: between 2023 and 2024, 1,766 vacant lots in Cook County were built on, their assessed value growing from $25 million to $249 million (roughly $1.9 billion in market value). NOTE FOR AGENT: page fetched live 2026-12-02, full Substack body served without paywall; this Substack is the primary publication, not a mirror. Likely fit: enrich places/chicago.md alongside the city-level vacant-land charge proposal section (the county-level 2008 assessment history is new material), concepts/speculative-vacancy.md, benefits/lvt-dampens-land-speculation.md.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-02T12:05:35.192902+00:00",
+      "reported": false
+    }
+  ],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6908,7 +6919,7 @@
       "wiki_page": "events/2026-state-lvt-enablement-wave.md"
     }
   ],
-  "last_updated": "2026-12-01T12:06:10.505526+00:00",
+  "last_updated": "2026-12-02T12:05:35.192902+00:00",
   "_readme": "Wiki queue — URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 3
+  "total": 1
 }
