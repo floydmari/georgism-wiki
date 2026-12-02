@@ -6540,3 +6540,19 @@ the T0 briefs.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 550 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-02 — Cook County's vacant-land assessment level beside the city's flat charge
+
+One scanner item, an Abundant Housing Illinois post modelling what Cook County would collect
+if vacant lots were assessed at the commercial level. Carried as what it is: a Tier 2 group's
+own revenue-neutral estimate, status stated, added as one paragraph to the Chicago page's
+vacant-land section so the county's value-based lever (a 10 per cent assessment level on vacant
+land against 25 for commercial) sits beside the mayor's flat $1,000 charge. The 2008 move from
+seven assessment levels to two is corroborated by the Civic Federation's contemporaneous
+statement; the ordinance text itself and the Assessor's site refused ordinary requests, so a
+VERIFY lead asks for the Municode text. The authors' own line that the change is not a land value
+tax is kept. Scanner premises about "restoring 25 per cent" and the authors' credentials were
+corrected in the ledger. T1 followed the T0 brief.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 551 consumed. Merged to main
+and Ghost-synced.
