@@ -1,0 +1,137 @@
+[
+ {
+  "url": "https://www.itf-oecd.org/sites/default/files/repositories/public-transport-land-value-capture.pdf",
+  "title": "Land-value capture and public transport funding (background paper); content actually retrieved: ITF Research Report 'The Future of Public Transport Funding' (2024), which draws on it",
+  "authors": "Corinne Mulley (background paper; Professor Emerita, University of Sydney per report Annex). The retrieved report's principal author is Rex Deighton-Smith (ITF), with assistance from Mulley and Josephine Macharia.",
+  "venue_year": "Background paper for ITF Working Group 'Funding Public Transport' (group met June 2022-June 2023); cited in the ITF report's reference list as Mulley, C. (2023), not 2024. Report: ITF (2024), ITF Research Reports, OECD Publishing, Paris, doi 10.1787/82a4ba65-en, published 2024-02-28 (Crossref).",
+  "access": "(a) ONE ordinary curl request to the live itf-oecd.org PDF URL: HTTP 403, text/html, Cloudflare 'Just a moment...' challenge page (saved as /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-05/fetched/itf_challenge_403.html, 5 KB, no content). No retry, no circumvention, no Wayback. (b) Crossref title search (200) and OpenAlex search (200): no repository, OECD or ITLS/eScholarship record of the Mulley background paper itself found; OpenAlex lists only the ITF report (W4393346776) and three Mulley book chapters/encyclopedia entries surfaced by Crossref. (c) The ITF Research Report PDF is served openly by oecd.org (one request, HTTP 200 application/pdf, 93 pages), saved as /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-05/fetched/itf_future_funding_2024.pdf and text via pdftotext at /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-05/fetched/itf_future_funding_2024.txt. FULL TEXT of the ITF report retrieved; FULL TEXT of the Mulley background paper NOT reachable (unreachable: its own text, equity/regressivity analysis, cadastre and political-will sections claimed by the scanner). ses.library.usyd.edu.au / ITLS series page not fetched directly (no search hit pointed to the paper; the policy permits one request per site, none was justified without a URL).",
+  "tier_judgement": "tier1_confirmed for the ITF Research Report (standing intergovernmental body, administratively integrated with the OECD; reports are vetted by the ITF Transport Research Committee; front matter (p.2) states findings are 'those of the authors and do not necessarily reflect the views of the International Transport Forum, the OECD or the World Bank' -- so cite as an ITF Research Report, attribute analysis to the report, not to 'the OECD's position'). Mulley is an established transport-economics academic and Figure 13 and the LVU-method discussion are sourced to her background paper. The background paper itself cannot be graded on its text; do not cite it as read. Scanner's 'Tier 2 institutional' is too low for the ITF report under section 4c (official/standing body) but the author-views disclaimer should be reflected in the Sources note.",
+  "existing_coverage": "No hits for Mulley, 'Future of Public Transport', or business rate supplement in digest.md; Crossrail already in places/london.md (section 'Crossrail and Future Schemes', cites TfL/GLA 2017 report as source [1]), research/smith-brown-dunning-lord-crossrail-lvc.md (MCIL >GBP 1bn vs wiki's GBP 300m CIL discrepancy flagged lines ~56-66), research/cib-land-value-capture-study.md, places/hong-kong.md, objections/lvt-not-enough-revenue.md. Existing wiki figures cite BRS GBP 4.2bn; ITF says GBP 4.1bn (p.48, p.66). concepts/land-value-capture.md: sections Definition (l.11), Instruments (l.15), Significance (l.35), 'Recent Case Studies and Critiques (2025-26)' (l.39; Maulat & Aveline-Dubach bullet, CaCHE bullet etc.), Sources end at 21. concepts/betterment-levy.md has no transit-funding section (sections: UK history, theory, International Context l.94; sources end at 14).",
+  "recommendation": "ENRICH concepts/land-value-capture.md using the ITF Research Report as the cited source (not the Mulley paper). Reasoning: the Mulley PDF is behind a Cloudflare challenge and no open copy exists, so nothing from it can be drafted; but the same ITF working group's published report is openly served, is Tier 1, and contains verifiable transit-LVC material (instrument taxonomy, Crossrail BRS/CIL, 30%/43%, 10% windfall retention, 'modest contribution' conclusion). Keep the Mulley paper as a backlog lead. Do not add betterment-levy.md edits now (the ITF material is about transit LVC instruments, better placed on the LVC page, with a See Also link from london.md optional).",
+  "proposed_edits": {
+   "page": "concepts/land-value-capture.md",
+   "section": "Recent Case Studies and Critiques (2025-26) -- add a new bullet (or short subsection 'Public transport funding') at the end of that list",
+   "next_source_number": 22,
+   "draft_paragraph": "The OECD's International Transport Forum, in a 2024 working-group report on public transport funding, treats land value capture as a useful but partial funding source. Crossrail in London is its leading example: a business rate supplement introduced in April 2010 charged 2% of the rateable value of larger non-domestic properties and was intended to support £4.1 billion of the Greater London Authority's contribution to a project then estimated at £15.9 billion. The project drew on 17 funding sources, five of them land-value-capture charges. The report cites an estimate that such instruments funded around 30% of Crossrail's cost, and an analysis concluding that government captured only about 10% of the estimated uplift, with 90% retained by landowners as windfall gains. Even so, it judges that a modest contribution is \"not necessarily an indication of failure but a valuable addition to the funding envelope\", and that only a transport levy or rates surcharge is likely to give ongoing operating revenue.[22]",
+   "word_count": 158,
+   "source_entry_draft": "22. International Transport Forum (2024), *The Future of Public Transport Funding*, ITF Research Reports, OECD Publishing, Paris (doi 10.1787/82a4ba65-en) -- Working Group report; findings are those of the authors and not necessarily the views of the ITF, OECD or World Bank. Full report read 2026-12-05 from the OECD-hosted PDF; used for the Crossrail funding figures and the LVC lessons chapter (A/B-claims). The underlying background paper by Corinne Mulley (2023) was not openly accessible at last review (2026-12-05) and is not relied on.",
+   "note": "Optional: london.md could gain a one-line cross-link; the GBP 4.1bn (ITF) vs 4.2bn (wiki) BRS figure difference should be reconciled by a later editor, not narrated in reader prose."
+  },
+  "verified_figures": [
+   {
+    "claim": "BRS funded 25-30% of Crossrail (cites SGS 2015) [not used in draft]",
+    "locator": "report p.47, section 'Business rate supplements', file line 2204"
+   },
+   {
+    "claim": "BRS introduced April 2010; 2% levy on rateable value of non-domestic properties above a threshold (currently GBP 70,000)",
+    "locator": "p.48, 'Business rate supplements', lines ~2222-2228"
+   },
+   {
+    "claim": "GBP 4.1 billion of the GLA contribution; Crossrail estimated cost GBP 15.9 billion",
+    "locator": "p.48, line ~2224; also p.66 line ~3042 (GBP 4.1bn via annual revenues of GBP 225m)"
+   },
+   {
+    "claim": "LVC funded around 30% of Crossrail cost; prospective analysis 43% of Crossrail 2 (PwC 2014)",
+    "locator": "p.55, 'Lessons from land-value capture for public transport', line ~2557"
+   },
+   {
+    "claim": "government captured only ~10% of Crossrail's estimated LVU, 90% retained by landowners as windfall gains (Buck 2017)",
+    "locator": "pp.55-56, lines ~2566-2576"
+   },
+   {
+    "claim": "'a modest contribution to project funding from LVC is not necessarily an indication of failure but a valuable addition to the funding envelope for major transport projects'",
+    "locator": "p.56, final paragraph of chapter section, ~line 2588"
+   },
+   {
+    "claim": "transport levy or dedicated rates surcharge likely the only instruments suitable for ongoing revenue support",
+    "locator": "p.55, lines ~2547-2550"
+   },
+   {
+    "claim": "Crossrail drew on 17 funding sources including five separate LVC-related charges (Figure 18)",
+    "locator": "p.65, chapter 6 'Combining funding sources', line ~3017"
+   },
+   {
+    "claim": "ITF reports' author-views disclaimer",
+    "locator": "inside front matter, 'ITF Research Reports' paragraph, lines 48-56"
+   },
+   {
+    "claim": "Mulley (2023) is the source of Figure 13 and the LVU-methods discussion; Mulley assisted principal author",
+    "locator": "p.~44 Figure 13 source line 2040; acknowledgements line 68; reference list line 4000; Annex line 4199"
+   }
+  ],
+  "scanner_premise_errors": [
+   "Scanner says 'Content-verified in full on 2026-12-05' via Wayback; the live PDF is not reachable by an ordinary request (HTTP 403 Cloudflare challenge confirmed with one request) and the Wayback route is outside policy, so the Mulley paper's content is unverified here; the scanner's content summary (mode-specific uplift, Crossrail financing, equity/regressivity, cadastre and political-will challenges) cannot be confirmed from the paper itself. The ITF report does discuss mode-specific LVU and Crossrail financing, but equity/regressivity and cadastre were not checked in the report.",
+   "Scanner dates the paper 2024; the ITF report's reference list dates it 2023 (Mulley, C. (2023)) with working group meeting June 2022-June 2023.",
+   "The ITF report cites the paper at www.itf-oecd.org/repository/future-public-transport-funding, a different path from the scanner's /sites/default/files/repositories/public-transport-land-value-capture.pdf; the scanner URL is not confirmed to be the paper's canonical address.",
+   "Scanner calls the source 'Tier 2 institutional' and 'land-rent-theory-grounded'; the ITF report's LVC chapter is standard public-finance framing (OECD 2022 Compendium cited), no land-rent-theory grounding evident, and ITF is an official standing body (Tier 1 under 4c).",
+   "'Absent from registry and all wiki content' confirmed true for Mulley and the ITF report; Crossrail itself is already well covered."
+  ],
+  "backlog_leads": [
+   "Mulley background paper: re-check periodically for an open copy (ITF repository page, University of Sydney ITLS/eScholarship) and for a OECD-hosted copy; no URL found now.",
+   "Mulley chapters surfaced by Crossrail: 'Funding public transport through land use and value capture' (Handbook of Sustainable Transport, 2020, doi 10.4337/9781789900477.00052); 'Land value gains and value capture' (Routledge Handbook of Public Transport, 2021, doi 10.4324/9780367816698-11); 'Land value uplift and capture' (Elgar Encyclopedia of Transport and Society, 2025, doi 10.4337/9781035330522-00113). Paywalled likely; check OA status via OpenAlex before use.",
+   "Reconcile Crossrail BRS GBP 4.2bn (wiki: london.md/CIB study) with ITF GBP 4.1bn; also CIL GBP 300m (ITF p.48) vs MCIL >GBP 1bn (Smith et al.).",
+   "Other ITF report content worth a pass: Dublin light rail LVC example, Japan Kobayashi-Ichizo model, 'LVC by stealth', Hong Kong land-supply remark (pp.56-57), Gold Coast/Sunshine Coast transport levies (p.47)."
+  ]
+ },
+ {
+  "url": "https://doi.org/10.1007/s12132-026-09573-w",
+  "title": "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes",
+  "authors": "Samson Olaoluwa Faboye; Innocent Musonda (both University of Johannesburg per OpenAlex; Crossref lists no affiliation)",
+  "venue_year": "Urban Forum (Springer) 38, article 5, published online 2026-12-01 (page header: 'Volume 38, article number 5 (2027)'; Crossref: volume 38, issue 1); open access CC BY-NC-ND 4.0",
+  "access": "One request to doi.org DOI redirect: final HTTP 200 text/html at link.springer.com/article/10.1007/s12132-026-09573-w (redirect added a cookies_not_supported query string, but the page served the full open-access article text, 412 KB HTML, saved at /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-05/fetched/springer.html). Extracted article text (abstract through conclusion, references trimmed from main text) saved at /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-05/fetched/faboye_musonda_2026_fulltext.txt (~7,950 words). Crossref API: 200 (xref.json; no abstract in record, 48 references, 0 citations, licence CC BY-NC-ND). OpenAlex API: 200 (oalex.json; abstract, 0 citations, hybrid OA, UJ affiliations; journal indexed Norway level 1, JUFO 1). FULL TEXT retrieved. Table 1 (evidence-to-action matrix) and Fig. 1 are images/tables not captured in the text extract (not used).",
+  "tier_judgement": "tier1_confirmed (defensible): peer-reviewed article in an established Springer urban-studies journal (Urban Forum, ISSN 1015-3802), by academics at a university built-environment faculty with ethics approval stated; topic (LVC and inclusionary housing) is squarely within their field. Caveats that limit what it can SUPPORT: 0 citations (2 days old), tiny purposive qualitative sample (4 officials, 3 developers, 2 focus groups), authors say LVC analysis is institutional not econometric and income/travel/utility data were not independently audited. Cite as authors' qualitative findings, not as measurement of uplift.",
+  "existing_coverage": "None: no hits for Faboye, Musonda, 'Urban Forum', or 'inclusionary' in places/south-africa.md or concepts/land-value-capture.md. South Africa page (92 lines; last_reviewed 2026-07-18) covers site-value rating, Katz Commission, Gaffney Johannesburg/Cape Town, rents and state capture; no LVC, housing or inclusionary content. Inclusionary mentions exist only in places/british-columbia.md and research/nielsen-buitelaar-spatial-planning-anticipatory-rules.md. LVC concept page has a 'Recent Case Studies and Critiques (2025-26)' list at l.39 (Grand Paris, England CaCHE, etc.), sources end at 21.",
+  "recommendation": "ENRICH places/south-africa.md with a new section 'Inclusionary Housing and Land Value Capture in Johannesburg' placed after 'Gaffney's Johannesburg-Cape Town Comparison' (l.52) and before 'Rents, State Capture and the Developmental State' (l.67); add the new source as number 9; add a See Also link only if a matching page exists. Secondary (optional): one cross-reference bullet in concepts/land-value-capture.md 'Recent Case Studies and Critiques (2025-26)' (next source number 22, or 23 if the ITF entry above is added first). Reasoning: full text is open; the paper's contribution is a bounded, honestly-limited qualitative account of a regulatory LVC instrument in a country where the wiki has no LVC coverage. A standalone research page is not warranted yet (0 citations, thin sample); the south-africa addition suffices. Do not use the abstract's phrase 'significant reductions in commuting times': the body gives no figures and the Findings only say location/access is the clearest benefit, so no numeric or quantified commuting claim should be written.",
+  "proposed_edits": {
+   "page": "places/south-africa.md",
+   "section": "New section 'Inclusionary Housing and Land Value Capture in Johannesburg' between existing sections at l.52 and l.67",
+   "next_source_number": 9,
+   "draft_paragraph": "A 2026 peer-reviewed study in *Urban Forum* by Samson Faboye and Innocent Musonda (University of Johannesburg) treats Johannesburg's inclusionary housing policy as a regulatory form of land value capture. As the authors describe the 2019 policy, private residential developments of 20 or more units must allocate at least 30% of units to affordable housing, with incentives such as density bonuses and reduced parking requirements. A municipal housing expert interviewed called it \"a mechanism for capturing land value\"; developers stressed that success depends on project economics and a viable private market. The authors state their analysis is institutional rather than econometric: it does not calculate uplift or developer viability, and rests on four municipal officials, three developers and two resident focus groups. They conclude that the approach captures part of planning-generated value as affordable units but cannot serve the lowest-income households without supplementary funding, public land or social housing.[9]",
+   "word_count": 148,
+   "source_entry_draft": "9. Samson Olaoluwa Faboye & Innocent Musonda, \"Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes,\" *Urban Forum* 38 (article 5), online 1 December 2026, open access. [DOI](https://doi.org/10.1007/s12132-026-09573-w) -- full text read 2026-12-05; used for the Johannesburg inclusionary housing policy description, interview evidence on LVC, and the authors' stated limits (B-claims; small qualitative sample, institutional rather than econometric LVC analysis; policy parameters are the authors' account of the City's 2019 Inclusionary Housing Policy, not checked against the policy text).",
+   "note": "Optional follow-on sentence (if wanted, same section): residents of social housing interviewed valued location and tenure security but reported utility costs, limited choice of placement, and uneven feedback channels (Findings, subsections 'Affordability', 'Spatial Access', 'Resident Voice')."
+  },
+  "verified_figures": [
+   {
+    "claim": "Inclusionary Housing Policy: developments of 20 or more units allocate at least 30% to affordable housing, with density bonuses and reduced parking requirements (CoJ, 2019, as cited by authors)",
+    "locator": "Introduction, paragraph 2 (file line ~116)"
+   },
+   {
+    "claim": "Inclusionary housing described by R1 as 'a planning instrument' and 'a mechanism for capturing land value'",
+    "locator": "Findings, 'Land Value Capture in Practice: A Regulatory Exchange with Bounded Reach', para 1"
+   },
+   {
+    "claim": "'the developer receives additional units for adhering to affordable housing' (R1)",
+    "locator": "same subsection, para 1"
+   },
+   {
+    "claim": "developers (R5-R7) said success depends on project economics and a viable private market; inclusive supply cannot serve lowest-income families without supplementary funding, public land or social housing (R1)",
+    "locator": "same subsection, para 2"
+   },
+   {
+    "claim": "four municipal officials (R1-R4), three developers (R5-R7), two resident focus groups (R11-R20 brownfield; R21-R25 greenfield, Devland)",
+    "locator": "Methodology, 'Sampling and Participant Profiling'"
+   },
+   {
+    "claim": "LVC analysis institutional rather than econometric; does not calculate uplift or developer viability; incomes, utility bills, travel times not independently audited",
+    "locator": "Methodology, 'Methodological Delimitations and Limitations'; Findings LVC subsection para 3 ('cannot ascertain the amount taken')"
+   },
+   {
+    "claim": "fieldwork June-August 2025; interviews 45-70 min",
+    "locator": "Methodology, 'Ethical Consideration, Data Collection...' para 1"
+   }
+  ],
+  "scanner_premise_errors": [
+   "Scanner/abstract implies quantified benefits ('significant reductions in commuting times'); the full text contains no commuting-time figures, and the Methodology says such values were 'not regarded as representative survey statistics'. Nothing numeric on commuting is verifiable.",
+   "Scanner says metadata 'Verified via Crossref': the Crossref record carries no abstract (abstract field null); the abstract is on the Springer page and OpenAlex. Citation count 0 and publication date 2026-12-01 confirmed.",
+   "Scanner does not mention that LVC here is mostly inclusionary/regulatory (density-for-affordable-units), not a land-value tax or betterment charge; and the paper explicitly says it does not measure the value captured.",
+   "Scanner's 'Johannesburg densification' framing is fine, but the paper's resident evidence is limited to social housing; inclusionary housing is assessed only through officials, developers and documents."
+  ],
+  "backlog_leads": [
+   "Internal date inconsistency in the article: ethics approval dated 5 June 2026 (UJ_FEBE_FEPC_0611) while fieldwork is stated as June-August 2025; page header also says 'Volume 38, article number 5 (2027)' vs Crossref issue 1 / online 1 Dec 2026. Cite as online 1 Dec 2026 and avoid issue/year-of-volume detail; recheck later for a correction or final issue assignment.",
+   "Authors' cited literature to consider for later enrichment: OECD/Lincoln Institute (2022) LVC compendium; Suzuki et al. (2015) World Bank LVC; German & Bernstein (2018); Klug et al. (2013) and Madell (2025) on South African inclusionary housing; Turok, Rubin & Scheba (2024); Scheba & Turok (2023).",
+   "Check whether City of Johannesburg Inclusionary Housing Policy (2019) text is openly available to verify the 20-unit/30% parameters directly.",
+   "Re-check citation count and any comment/correction in 3-6 months."
+  ]
+ }
+]

@@ -1,26 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://www.itf-oecd.org/sites/default/files/repositories/public-transport-land-value-capture.pdf",
-      "title": "Land-value capture and public transport funding",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: ITF/OECD background paper resolved as the primary of scan item 14 (Simon Taylor course-material blog explainer) — prefer-primary rule, 2026-09-25 precedent. Land-rent-theory-grounded synthesis of land-value uplift evidence and LVC instruments for public transport funding: mode-specific uplift, Crossrail financing, equity/regressivity analysis, cadastre and political-will challenges. Absent from registry and all wiki content (verified 12-05). Tier 2 institutional. Targets concepts/land-value-capture.md, concepts/betterment-levy.md and the transit value capture cluster.",
-      "context": "Land-value capture and public transport funding — Corinne Mulley (Institute of Transport and Logistics Studies, University of Sydney). Background Paper for the ITF Working Group on The Future of Public Transport Funding, International Transport Forum, Paris, 2024. Content-verified in full on 2026-12-05. NOTE: itf-oecd.org is Cloudflare-challenged from our environment (HTTP 403 cf-mitigated challenge, curl-verified); a Wayback snapshot of 2025-09-07 serves the full PDF at http://web.archive.org/web/20250907094056/https://www.itf-oecd.org/sites/default/files/repositories/public-transport-land-value-capture.pdf — do not mark the live URL dead.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-05T12:05:32.285321+00:00",
-      "reported": false
-    },
-    {
-      "url": "https://doi.org/10.1007/s12132-026-09573-w",
-      "title": "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: new peer-reviewed Urban Forum article (published online 1 Dec 2026, Crossref-verified). Empirical study of Johannesburg densification, inclusionary and social housing and land value capture: official and developer interviews, resident focus groups, planning-document analysis; operational framework linking LVC instruments to resident-centred outcomes with spatial justice as the organizing principle. Absent from registry, consumed and all wiki content (verified 12-05). Enriches places/south-africa.md (currently thin on LVC) and concepts/land-value-capture.md. The scan surfaced the link.springer.com landing variant with a truncated title; that variant is bucketed in rejected_dupe so the daily EXA resurface auto-dupes.",
-      "context": "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes — Samson Olaoluwa Faboye and Innocent Musonda. Urban Forum (Springer), published online 1 December 2026, DOI 10.1007/s12132-026-09573-w. Metadata verified via Crossref and OpenAlex on 2026-12-05; 0 citations so far. Abstract available via OpenAlex; full text behind Springer link.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-05T12:05:32.285321+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6941,6 +6920,34 @@
       "wiki_page": "places/chicago.md",
       "triage_date": "2026-12-02",
       "notes": "Post served in full (one request); figures verified in the text ($43,883→$4,518; 59,000 parcels; $183m; $890/148%; $60/$200; 1,766 lots; assessed land value rose $193,800→$228,000 per footnote). One paragraph added to the Chicago page's vacant-land section as the authors' own revenue-neutral estimate (Tier 2, status stated), with the county's 10/25 per cent levels corroborated by the Civic Federation's 2008 position statement (seven levels to two). Tier 1 primaries refused: Cook County Clerk 2008 ordinance PDF 403, Assessor site 403; BACKLOG lead for the Municode ordinance text. Scanner premises corrected: 'restoring 25%' is wrong (vacant land was never at 25%; the authors say 22% before 2008, which is their claim and was not carried); 'veteran urbanism journalist' is not in the post; 'cuts homeowner bills' holds only inside the model; the model page says 1,767 lots, the post 1,766. The authors' own statement that the change is not a land value tax is carried."
+    },
+    {
+      "url": "https://www.itf-oecd.org/sites/default/files/repositories/public-transport-land-value-capture.pdf",
+      "title": "Land-value capture and public transport funding",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: ITF/OECD background paper resolved as the primary of scan item 14 (Simon Taylor course-material blog explainer) — prefer-primary rule, 2026-09-25 precedent. Land-rent-theory-grounded synthesis of land-value uplift evidence and LVC instruments for public transport funding: mode-specific uplift, Crossrail financing, equity/regressivity analysis, cadastre and political-will challenges. Absent from registry and all wiki content (verified 12-05). Tier 2 institutional. Targets concepts/land-value-capture.md, concepts/betterment-levy.md and the transit value capture cluster.",
+      "context": "Land-value capture and public transport funding — Corinne Mulley (Institute of Transport and Logistics Studies, University of Sydney). Background Paper for the ITF Working Group on The Future of Public Transport Funding, International Transport Forum, Paris, 2024. Content-verified in full on 2026-12-05. NOTE: itf-oecd.org is Cloudflare-challenged from our environment (HTTP 403 cf-mitigated challenge, curl-verified); a Wayback snapshot of 2025-09-07 serves the full PDF at http://web.archive.org/web/20250907094056/https://www.itf-oecd.org/sites/default/files/repositories/public-transport-land-value-capture.pdf — do not mark the live URL dead.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-05T12:05:32.285321+00:00",
+      "reported": false,
+      "verdict": "rejected",
+      "wiki_page": "concepts/land-value-capture.md",
+      "triage_date": "2026-12-05",
+      "notes": "deferred 2026-12-05 — one ordinary request to the live itf-oecd.org PDF returned a Cloudflare challenge (403) with no content; no open copy found via Crossref, OpenAlex or the University of Sydney repository; the scanner's Wayback suggestion is outside the open-sources policy and was not used, so its 'content-verified in full' premise could not be reproduced. The ITF Research Report that incorporates the paper (*The Future of Public Transport Funding*, 2024, doi 10.1787/82a4ba65-en) is served openly by oecd.org and was used instead: a 'Public transport funding' bullet added to the land-value-capture page (Crossrail BRS 2% from April 2010, £4.1bn of a £15.9bn estimate; 17 funding sources, five LVC; ~30% of cost; ~10% of uplift captured; 'modest contribution' judgement; only a levy or rates surcharge yields operating revenue), source 22. Scanner premise errors: paper dated 2024 (ITF cites 2023); 'Tier 2 institutional' too low for an ITF publication. BACKLOG SOURCE-BLOCKED for the paper itself; VERIFY lead for the £4.1bn/£4.2bn BRS figures."
+    },
+    {
+      "url": "https://doi.org/10.1007/s12132-026-09573-w",
+      "title": "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new peer-reviewed Urban Forum article (published online 1 Dec 2026, Crossref-verified). Empirical study of Johannesburg densification, inclusionary and social housing and land value capture: official and developer interviews, resident focus groups, planning-document analysis; operational framework linking LVC instruments to resident-centred outcomes with spatial justice as the organizing principle. Absent from registry, consumed and all wiki content (verified 12-05). Enriches places/south-africa.md (currently thin on LVC) and concepts/land-value-capture.md. The scan surfaced the link.springer.com landing variant with a truncated title; that variant is bucketed in rejected_dupe so the daily EXA resurface auto-dupes.",
+      "context": "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes — Samson Olaoluwa Faboye and Innocent Musonda. Urban Forum (Springer), published online 1 December 2026, DOI 10.1007/s12132-026-09573-w. Metadata verified via Crossref and OpenAlex on 2026-12-05; 0 citations so far. Abstract available via OpenAlex; full text behind Springer link.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-05T12:05:32.285321+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "places/south-africa.md",
+      "triage_date": "2026-12-05",
+      "notes": "Springer served the full open-access article (CC BY-NC-ND) on one request; Crossref and OpenAlex records open (0 citations). Figures verified in the text: 20-unit threshold/30% share (authors' account of the 2019 policy, Introduction para 2); 'a planning instrument'/'a mechanism for capturing land value' and 'the developer receives additional units…' (R1, Findings); developer contingency on project economics (R5–R7); lowest-income limit (R1); 4 officials/3 developers/2 focus groups (Methodology); 'cannot ascertain the amount taken'. New section 'Inclusionary Housing and Land Value Capture in Johannesburg' on the South Africa page (source 9) plus a short cross-reference bullet on the land-value-capture page (source 23). The abstract's 'significant reductions in commuting times' has no figure in the body and was not used. Tier 1 (peer-reviewed academics), cited as qualitative findings only; the scanner's 'enriches places/south-africa.md' premise held. BACKLOG VERIFY for the 2019 policy text and the article's internal date inconsistency."
     }
   ],
   "last_updated": "2026-12-05T12:05:32.285321+00:00",

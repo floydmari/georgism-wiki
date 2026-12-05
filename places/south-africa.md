@@ -4,7 +4,7 @@ excerpt: South Africa has one of the world's longest municipal site-value-rating
   running from the Transvaal Local Authority Rates Ordinance through the 2004 Municipal
   Property Rates Act, and a post-apartheid Katz Commission inquiry (1998–99) that
   examined and ultimately did not lead to a national.
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-05
 stub: false
 tags:
 - places
@@ -12,6 +12,7 @@ tags:
 - site-value-rating
 - katz-commission
 - municipal-property-tax
+- land-value-capture
 title: South Africa
 ---
 
@@ -58,11 +59,31 @@ natural site advantages — no harbor, exhausted gold mines, poor surrounding fa
 Cape Town, with a far superior natural site and the national legislative capital, "subsists
 without that benefit" and shows urban sprawl and a blighted, underused downtown.[6] This is a
 distinct, more causally ambitious claim than the administrative site-value-rating history above,
-and Cape Town has no dedicated page of its own on this wiki; the argument's confounders
+and the argument's confounders
 (apartheid-era Group Areas Act spatial planning, each city's distinct economic role) are carried
-in full on this wiki's [Gaffney's Georgist City-Growth Case
+in full on [Gaffney's Georgist City-Growth Case
 Studies](/wiki/gaffney-georgist-city-growth-cases/) page as attributed historical argument, not
 independently corroborated evidence.
+
+## Inclusionary Housing and Land Value Capture in Johannesburg
+
+A 2026 peer-reviewed study in *Urban Forum* by Samson Olaoluwa Faboye and Innocent Musonda
+(University of Johannesburg) treats the city's inclusionary housing policy as a regulatory form
+of [land value capture](/wiki/land-value-capture/). As the authors describe the 2019 policy,
+private residential developments of 20 or more units must allocate at least 30% of their units
+to affordable housing, with incentives such as density bonuses and reduced parking
+requirements. A municipal housing and planning expert they interviewed called inclusionary
+housing "a planning instrument" and "a mechanism for capturing land value": when the City
+grants additional land-use entitlements, "the developer receives additional units for adhering
+to affordable housing". The developers interviewed stressed that the policy's success depends
+on project economics and a viable private market, and officials conceded that inclusionary
+supply cannot adequately serve the lowest-income households without supplementary funding,
+public land or social housing. The authors state that their analysis is institutional rather
+than econometric: it rests on interviews with four municipal officials and three developers and
+on two resident focus groups, and it cannot ascertain how much of the planning-generated value
+is captured or whether the allocation is well judged. Their conclusion is that Johannesburg
+captures a portion of that value in the form of affordable units, with an effective scope
+limited by market geography, income targeting and administrative oversight.[9]
 
 ## Rents, State Capture and the Developmental State
 
@@ -76,6 +97,7 @@ South Africa shows that long, granular experience administering site-value ratin
 
 - [Site Value](/wiki/site-value/) — the assessment concept the Transvaal ordinance system was built on
 - [Land Value Tax](/wiki/land-value-tax/) — the broader policy category
+- [Land Value Capture](/wiki/land-value-capture/) — the instrument family to which Johannesburg's inclusionary housing policy belongs
 - [Land Value Tax Can Be Progressive](/wiki/land-value-tax-can-be-progressive/) — the distributional argument the Katz Commission weighed
 - [Brueckner, Site Value Taxation (research)](/wiki/brueckner-site-value-taxation/) — the theoretical case for the system South Africa partly abandoned in 2004
 - [Hong Kong](/wiki/hong-kong/) — a contrasting case of land-value capture sustained at national scale
@@ -91,3 +113,4 @@ South Africa shows that long, granular experience administering site-value ratin
 6. Mason Gaffney, "Enterprising Johannesburg and Sleepy Cape Town: A Contrast" (workpaper WP077, undated, c. 1991-92) — read in full; used for the Johannesburg-Cape Town growth-comparison argument. Full detail and confounders on this wiki's [Gaffney's Georgist City-Growth Case Studies](/wiki/gaffney-georgist-city-growth-cases/) page.
 7. Mason Gaffney, "Critique of South African Katz Commission Reports" (workpaper WP078, comments dated 28 March 1999, on a draft chapter emailed to Gaffney by Fred Harrison, sourced from Peter Meakin) — used for the critique section above. Read in full 2026-07-18; no prior wiki coverage. [Free PDF (masongaffney.org)](https://masongaffney.org/workpapers/WP078%20Critique%20of%20South%20African%20Katz%20Commision%20(sic)%20Reports.pdf); local mirror at `sources/gaffney/text/WP078-CritiqueSouthAfricanKatzCommission.txt`.
 8. Seeraj Mohamed (2026), "A Heterodox Developmental Economics Understanding of Systemic Corruption: The Case of South Africa," *Strategic Review for Southern Africa* 48(1): 45–53, DOI [10.35293/srsa.v48i1.7468](https://doi.org/10.35293/srsa.v48i1.7468) — used for the developmental-state/rent-discipline reading of state capture and the REI4P contingent-liability figures (§"Rents, State Capture and the Developmental State" above). Full treatment on [Mohamed (2026)](/wiki/mohamed-south-africa-systemic-corruption-rents/) (B-claim; interpretive synthesis; the ZAR figures are Mohamed's citation of the National Treasury's 2026 Budget Review).
+9. Samson Olaoluwa Faboye & Innocent Musonda, "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes," *Urban Forum*, published online 1 December 2026, open access (CC BY-NC-ND). [DOI](https://doi.org/10.1007/s12132-026-09573-w) — full text read 2026-12-05; used for the inclusionary housing policy description, the interview evidence on land value capture and the authors' stated limits (B-claims: small purposive qualitative sample; institutional rather than econometric analysis of capture; the 20-unit threshold and 30% share are the authors' account of the City of Johannesburg's 2019 policy, not checked against the policy text).

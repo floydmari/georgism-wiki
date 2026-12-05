@@ -5,7 +5,7 @@ tags: [concepts, land-value-capture, betterment, public-finance, infrastructure]
 stub: false
 excerpt: "The broad family of public-finance tools that recover, for public benefit, the land-value increases created by public investment and community growth."
 pd_quotes: true
-last_reviewed: 2026-09-24
+last_reviewed: 2026-12-05
 ---
 
 ## Definition
@@ -50,10 +50,8 @@ LVC is the pragmatic, widely-adopted face of Georgist ideas: even governments th
   and housing production near stations, the paper's own conclusion is sharper than mere
   variation: "the design of the development-based instrument undermines the provision of
   affordable housing," and the authors call for further research on the interconnections
-  between infrastructure financing, LVC policy instrumentation, and urban planning. The
-  account here rests on the paper's full bilingual abstract, available through an
-  open-access mirror of the HAL repository record; the published full text is not
-  publicly accessible, and no claim below the abstract level is made.
+  between infrastructure financing, LVC policy instrumentation, and urban planning. Only the
+  paper's bilingual abstract is openly available; the summary rests on it.
 - **England ("Who should own the value of land?", 2026).** A UK Collaborative Centre for
   Housing Evidence (CaCHE) report by **Edward Shepherd** (Cardiff University) and
   **Tim White** (King's College London), drawing on over 50 interviews, argues that land
@@ -167,8 +165,7 @@ LVC is the pragmatic, widely-adopted face of Georgist ideas: even governments th
 - **Chicago's TIF program at scale (2026).** A [UIC Great Cities
   Institute](/wiki/uic-chicago-tif-who-paid-who-gained/) audit of four decades of Chicago
   TIF — a parcel panel of roughly 750,000 properties a year matched against 346 tracked TIF
-  projects — is the largest and most methodologically developed TIF case study the wiki
-  currently carries. Its headline pairing sharpens the San Antonio and Wisconsin cases
+  projects — is a large and methodologically developed TIF case study. Its headline pairing sharpens the San Antonio and Wisconsin cases
   above into a single number: TIF raised Chicago property-tax rates for all city property
   owners by an average of 13.7 percent over 2014–2023 (18.6 percent by 2023), while the
   report's preferred estimate is that only 1.8 percent of the property-value growth TIF
@@ -188,6 +185,28 @@ LVC is the pragmatic, widely-adopted face of Georgist ideas: even governments th
   Mahendra et al. (2020) report that 59.6 percent of the operation's spending went to roads and
   that at least 8,000 families were displaced.[13] See [São Paulo](/wiki/sao-paulo/) for the
   instruments, the fund's governance and what the sources do and do not show.
+- **Public transport funding (ITF, 2024).** The OECD's International Transport Forum, in a
+  working-group report on the future of public transport funding, treats land value capture as
+  a useful but partial funding source for new transit lines. Crossrail in London is its leading
+  example: a business rate supplement introduced in April 2010 charges 2% of the rateable value
+  of non-domestic properties across London above a threshold and was intended to finance
+  £4.1 billion of the Greater London Authority's contribution to a project then estimated at
+  £15.9 billion. The project drew on 17 different funding sources, five of them
+  land-value-capture charges. The report cites an estimate that such instruments funded around
+  30% of Crossrail's cost, and an analysis concluding that government captured only around 10%
+  of the estimated uplift, with 90% retained by landowners as windfall gains. It judges that
+  "a modest contribution to project funding from LVC is not necessarily an indication of
+  failure but a valuable addition to the funding envelope for major transport projects", and
+  that of the instruments it reviews only a transport levy or a dedicated rates surcharge is
+  likely to provide ongoing revenue for operations.[22] See [Smith, Brown, Dunning &
+  Lord](/wiki/smith-brown-dunning-lord-crossrail-lvc/) for an independent evaluation of the
+  Crossrail instruments.
+- **Johannesburg inclusionary housing (South Africa, 2026).** Faboye and Musonda, in *Urban
+  Forum*, read Johannesburg's 2019 inclusionary housing policy — under which private
+  residential developments of 20 or more units must allocate at least 30% of units to
+  affordable housing in exchange for incentives such as density bonuses — as a regulatory form
+  of land value capture; their analysis is institutional rather than econometric and does not
+  measure the uplift captured. See [South Africa](/wiki/south-africa/).[23]
 
 ## Book Findings
 
@@ -213,7 +232,7 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 - [Liu & Zhu: Contested Rent-Based Urban Governance in China](/wiki/liu-zhu-china-scalar-rent-politics/) — even public capture of land rent raises live governance questions about which government tier captures it
 - [Shepherd: The Ideological Morphology of Land Value Capture](/wiki/shepherd-ideological-morphology-lvc/) — a political-theory account of why UK LVC policy has cycled between active and passive state roles for 80 years
 - [Alvarez & Biderman: Market Power in Housing Markets](/wiki/lincoln-sao-paulo-market-power-housing/) — uses a São Paulo LVC instrument's own rate-schedule kinks to measure builder market power
-- [Turkienicz: Synchronous TDR Credits](/wiki/lincoln-synchronous-tdr-credits/) — the wiki's first dedicated coverage of Transferable Development Rights as an LVC instrument
+- [Turkienicz: Synchronous TDR Credits](/wiki/lincoln-synchronous-tdr-credits/) — dedicated coverage of Transferable Development Rights as an LVC instrument
 - [K'Akumu: The Principles of Land Value Capture in the Perspective of Georgist Political Economy](/wiki/kakumu-lvc-georgist-political-economy/) — a unifying taxonomy distinguishing Georgist site-value taxation from non-Georgist betterment strategies
 - [Netherlands](/wiki/netherlands/) — municipal 'active land policy' (land acquisition, servicing, and resale/lease) as a non-tax model of land value capture, alongside near-universal developer obligations
 - [London](/wiki/london/) — case study: TfL/GLA found the Jubilee Line Extension, DLR, and North London Line produced 52%, 23%, and 6% land value uplifts respectively, mostly uncaptured by the public
@@ -261,3 +280,5 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 19. Republic of the Philippines, Republic Act No. 7160, *Local Government Code of 1991*, ss. 155, 240–243. [lawphil.net](https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html) — used for the special-levy power, its 60% cost cap, the five-to-ten-year instalment rule, apportionment by assessed value and the toll-fee power (A-claim; statute).
 20. Sandra S. Samantela & Karl Sam M. Maquiling (2024), "Examining Institutional Challenges of Land Value Capture: The Case of Implementing Land-based Taxes in the Philippines," DOI 10.22004/ag.econ.340794. [AgEcon Search](https://ageconsearch.umn.edu/record/340794) — used for the finding that institutional, financial and technical capacity gaps have kept the special levy unused in Metro Manila (B-claim; peer-reviewed; abstract consulted, full text not retrievable).
 21. Juan V. Sarmiento Jr., "Surge in land prices offers opportunity for land value capture in Muntinlupa," *Coverstory.ph*, 12 October 2026, summarising his paper to the 51st Sustainable Shared Growth seminar, 5 October 2026. [coverstory.ph](https://coverstory.ph/2026/10/12/surge-in-land-prices-offers-opportunity-for-land-value-capture-in-muntinlupa/) — used for the CARES case and the author's own estimates (D-claim; a journalist-author's own study, Tier 2: origin of the case, not support; the paper itself is not published).
+22. International Transport Forum (2024), *The Future of Public Transport Funding*, ITF Research Reports, OECD Publishing, Paris. [DOI](https://doi.org/10.1787/82a4ba65-en) — Working Group report (principal author Rex Deighton-Smith, with assistance from Corinne Mulley); the ITF states that findings are the authors' and do not necessarily reflect the views of the ITF, the OECD or the World Bank. Full report read 2026-12-05 from the OECD-hosted PDF; used for the Crossrail business rate supplement (p. 48), the 17-source figure (p. 65) and the lessons chapter (pp. 55–56). The 30% and 10%/90% figures are ones the report itself takes from earlier studies (B-claims); its own judgements are A-claims. The underlying background paper, Corinne Mulley, "Land-value capture and public transport funding" (ITF Working Group background paper, 2023), was not openly accessible at last review (2026-12-05) and is not relied on.
+23. Samson Olaoluwa Faboye & Innocent Musonda, "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes," *Urban Forum*, published online 1 December 2026, open access (CC BY-NC-ND). [DOI](https://doi.org/10.1007/s12132-026-09573-w) — full text read 2026-12-05; used for the policy parameters as the authors describe them and for their stated methodological limits (B-claims). Fuller treatment on the [South Africa](/wiki/south-africa/) page.

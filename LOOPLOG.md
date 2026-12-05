@@ -6556,3 +6556,31 @@ corrected in the ledger. T1 followed the T0 brief.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 551 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-05 — ITF transport-funding report stands in for an unreachable background paper; Johannesburg inclusionary housing as capture
+
+Two scanner items (12:05 UTC). (1) Corinne Mulley's ITF background paper on land-value capture
+and public transport funding: the live itf-oecd.org PDF returns a Cloudflare challenge to an
+ordinary request and no open copy exists in Crossref, OpenAlex or the Sydney repository. The
+scanner's context field offered a Wayback snapshot and claimed "content-verified in full"; the
+snapshot is outside the open-sources rule and was not used. T0 instead found the ITF Research
+Report that incorporates the paper (*The Future of Public Transport Funding*, 2024) served
+openly by oecd.org, and T1 verified every figure against the saved text (BRS 2% from April 2010,
+£4.1bn of a £15.9bn estimate, p. 48; 17 sources/five LVC, p. 65; ~30% of cost and ~10% of
+uplift captured, pp. 55–56; the "modest contribution" sentence, p. 56). Disposition: the paper
+itself deferred (SOURCE-BLOCKED), the report used as source 22 on the land-value-capture page
+with the author-views disclaimer in the Sources note. Scanner premise errors: "Tier 2
+institutional" (an ITF Research Report is a standing-body publication, Tier 1); paper dated 2024
+where the ITF cites 2023. (2) Faboye & Musonda, *Urban Forum* (online 1 Dec 2026): Springer
+served the full open-access text. New section on the South Africa page (source 9) and a
+cross-reference bullet on the land-value-capture page (source 23), written as the authors'
+qualitative findings with their own limits stated; the abstract's "significant reductions in
+commuting times" has no figure in the body and was left out. Three tier1_confirmed entries
+added. §4b cleanups while on the pages: the Grand Paris "account here rests on…" sentence, "the
+wiki currently carries", "the wiki's first dedicated coverage" (land-value-capture); "on this
+wiki"/"this wiki's" (South Africa). BACKLOG: SOURCE-BLOCKED Mulley; VERIFY Crossrail BRS
+£4.1bn/£4.2bn across three pages; LEAD remaining ITF material; VERIFY Johannesburg 2019 policy
+text and the article's date inconsistency. T1 followed both T0 recommendations.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 553 consumed. Merged to main
+and Ghost-synced.
