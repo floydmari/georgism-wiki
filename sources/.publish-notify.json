@@ -51,7 +51,7 @@
         "infrastructure"
       ],
       "action": "updated",
-      "published_at": "2026-10-12T11:27:45.000Z",
+      "published_at": "2026-12-05T19:19:46.000Z",
       "notified": false
     },
     {
@@ -3362,6 +3362,23 @@
       ],
       "action": "updated",
       "published_at": "2026-12-02T19:15:36.000Z",
+      "notified": false
+    },
+    {
+      "slug": "south-africa",
+      "title": "South Africa",
+      "url": "https://www.progress.org/wiki/south-africa/",
+      "category": "places",
+      "tags": [
+        "places",
+        "south-africa",
+        "site-value-rating",
+        "katz-commission",
+        "municipal-property-tax",
+        "land-value-capture"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-05T19:19:48.000Z",
       "notified": false
     }
   ]
