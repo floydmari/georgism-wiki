@@ -3380,6 +3380,22 @@
       "action": "updated",
       "published_at": "2026-12-05T19:19:48.000Z",
       "notified": false
+    },
+    {
+      "slug": "michael-hudson",
+      "title": "Michael Hudson",
+      "url": "https://www.progress.org/wiki/michael-hudson/",
+      "category": "people",
+      "tags": [
+        "people",
+        "hudson",
+        "fire-sector",
+        "rent",
+        "financialization"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-06T19:13:44.000Z",
+      "notified": false
     }
   ]
 }
