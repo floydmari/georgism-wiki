@@ -6584,3 +6584,21 @@ text and the article's date inconsistency. T1 followed both T0 recommendations.
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 553 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-06 — Hudson's December essay as an attributed bullet, not a page
+
+One scanner item (12:04 UTC): Michael Hudson, "The Day the Banks Sided With the Landlords"
+(michael-hudson.com, 5 Dec). The site served the essay in full to an ordinary request this
+time (the earlier Hudson item had hit a CAPTCHA gate). T0 found ~48,500 characters including
+an addendum, half of it geopolitical commentary outside §0 scope, and judged the rent argument
+largely already on the wiki under Hudson's name; T1 agreed. Hudson is tier1_confirmed as a
+scholar, but an essay on his own site is a Tier 2 genre, so the material is carried as his
+position only: one Key Work bullet on people/michael-hudson.md (source 7) with three quotes
+verified in the saved text. Left out: the Madison 1787 quotation (unsourced in the essay;
+BACKLOG VERIFY), the "largest personal contributors to GDP" sentence, the pyramids claim and a
+factual slip about a 1959 lunar landing. Scanner premise errors noted in the ledger ("jubilee"
+and "Destiny of Civilization" absent; character count wrong). §4b cleanup on the Hudson page:
+"mined on the wiki's research page". BACKLOG LEAD for Patten's "fourth factor of production".
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 554 consumed. Merged to main
+and Ghost-synced.

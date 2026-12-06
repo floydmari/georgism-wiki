@@ -1,16 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://michael-hudson.com/2026/12/the-day-the-banks-sided-with-the-landlords/",
-      "title": "The Day the Banks Sided With the Landlords",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: new essay by Michael Hudson, published 5 December 2026 on his own site, categorized under economic rent and land. Hudson is a Tier-1 wiki-cited author (people/michael-hudson.md; seven registry rows are his own michael-hudson.com posts, e.g. Where Did All the Land Go? and How to Lie with Real Estate Statistics) — recurring-series rule, per-item evaluation. Content-verified in full via fetch: the rentier-civilization arc — classical value-and-rent theory earned/unearned distinction inverted by the FIRE sector, Thatcher-Reagan privatizations as a monopoly-rent grab of the public domain, the Madison letter on constitutional limits against the anti-bank majority, GDP reclassification of rentier income, Bronze Age Clean Slate debt cancellations vs Western creditor oligarchy. Absent from registry, consumed, triaged buckets, all wiki content and #progressdotorg history (needle checks all zero, verified 12-06). Not syndicated on progress.org (Ghost slug HEAD 404, checked 12-06). Builds on his Destiny of Civilization lecture themes; that work is not in the registry, so no self-reference conflict. Targets people/michael-hudson.md, concepts/rentier.md, concepts/fire-sector.md and the rentier narrative.",
-      "context": "The Day the Banks Sided With the Landlords — Michael Hudson (Institute for the Study of Long-Term Economic Trends). Essay, michael-hudson.com, 5 December 2026. NOTE: the scan title carried a pipe plus site-name suffix (EXA suffix class) — the real page H1 drops it. Post verified live via full-text fetch on 2026-12-06; substantive essay (about 22.8 thousand characters) with an addendum referenced in the text.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-06T12:04:26.364477+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6959,6 +6948,20 @@
       "wiki_page": "places/south-africa.md",
       "triage_date": "2026-12-05",
       "notes": "Springer served the full open-access article (CC BY-NC-ND) on one request; Crossref and OpenAlex records open (0 citations). Figures verified in the text: 20-unit threshold/30% share (authors' account of the 2019 policy, Introduction para 2); 'a planning instrument'/'a mechanism for capturing land value' and 'the developer receives additional units…' (R1, Findings); developer contingency on project economics (R5–R7); lowest-income limit (R1); 4 officials/3 developers/2 focus groups (Methodology); 'cannot ascertain the amount taken'. New section 'Inclusionary Housing and Land Value Capture in Johannesburg' on the South Africa page (source 9) plus a short cross-reference bullet on the land-value-capture page (source 23). The abstract's 'significant reductions in commuting times' has no figure in the body and was not used. Tier 1 (peer-reviewed academics), cited as qualitative findings only; the scanner's 'enriches places/south-africa.md' premise held. BACKLOG VERIFY for the 2019 policy text and the article's internal date inconsistency."
+    },
+    {
+      "url": "https://michael-hudson.com/2026/12/the-day-the-banks-sided-with-the-landlords/",
+      "title": "The Day the Banks Sided With the Landlords",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new essay by Michael Hudson, published 5 December 2026 on his own site, categorized under economic rent and land. Hudson is a Tier-1 wiki-cited author (people/michael-hudson.md; seven registry rows are his own michael-hudson.com posts, e.g. Where Did All the Land Go? and How to Lie with Real Estate Statistics) — recurring-series rule, per-item evaluation. Content-verified in full via fetch: the rentier-civilization arc — classical value-and-rent theory earned/unearned distinction inverted by the FIRE sector, Thatcher-Reagan privatizations as a monopoly-rent grab of the public domain, the Madison letter on constitutional limits against the anti-bank majority, GDP reclassification of rentier income, Bronze Age Clean Slate debt cancellations vs Western creditor oligarchy. Absent from registry, consumed, triaged buckets, all wiki content and #progressdotorg history (needle checks all zero, verified 12-06). Not syndicated on progress.org (Ghost slug HEAD 404, checked 12-06). Builds on his Destiny of Civilization lecture themes; that work is not in the registry, so no self-reference conflict. Targets people/michael-hudson.md, concepts/rentier.md, concepts/fire-sector.md and the rentier narrative.",
+      "context": "The Day the Banks Sided With the Landlords — Michael Hudson (Institute for the Study of Long-Term Economic Trends). Essay, michael-hudson.com, 5 December 2026. NOTE: the scan title carried a pipe plus site-name suffix (EXA suffix class) — the real page H1 drops it. Post verified live via full-text fetch on 2026-12-06; substantive essay (about 22.8 thousand characters) with an addendum referenced in the text.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-06T12:04:26.364477+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "people/michael-hudson.md",
+      "triage_date": "2026-12-06",
+      "notes": "Site served the essay in full on one ordinary request (200; earlier Hudson item had met a CAPTCHA gate). Text is ~48,500 characters including a ~7,900-character addendum for the Democracy Collaborative, not the scanner's ~22,800. About half is geopolitical commentary (Rubio, de-dollarization, China) outside EDITORIAL §0 scope; the rent argument (earned/unearned inversion, GDP treatment of FIRE income, Thatcher–Reagan privatisations as credit-financed rent grab, Bronze Age clean slates, Patten's 'fourth factor') is largely already on the wiki under Hudson's name. Disposition: one attributed Key Work bullet on the Hudson people page (source 7) carrying only quotes verified in the text ('no economic rent or financial income was unearned'; grain vs silver debts; 'a fourth factor of production'); genre is a non-peer-reviewed essay, so cited as origin of his position only (D-claims), never as support. Not used: the Madison 1787 quotation (source not given in the essay), the 'largest personal contributors to GDP' sentence, the pyramids/free-labour claim, and a factual slip ('first lunar landing in 1959'). Scanner premise errors: 'jubilee' absent (essay says 'clean slates'); no 'Destiny of Civilization' reference; the Madison material is one paragraph, not a constitutional-limits argument; title phrase appears only as the page title. T1 followed the T0 ENRICH recommendation. BACKLOG leads for the Madison quotation and Patten phrase."
     }
   ],
   "last_updated": "2026-12-06T12:04:26.364477+00:00",

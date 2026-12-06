@@ -1,0 +1,233 @@
+[
+ {
+  "url": "https://michael-hudson.com/2026/12/the-day-the-banks-sided-with-the-landlords/",
+  "title": "The Day the Banks Sided With the Landlords",
+  "authors": [
+   "Michael Hudson"
+  ],
+  "venue_date": "michael-hudson.com (author's own site), posted Saturday 5 December 2026; category 'Articles', tags 'economic rent, land'. The body is headed 'Civilization is at a Turning Point. What Trajectory Will it Choose?' and ends with an 'ADDENDUM for the Democracy Collaborative Article', so it is a republication of a piece prepared for the Democracy Collaborative; the page title does not appear in the body text.",
+  "access": {
+   "request": "One ordinary curl -sSL GET, default user agent, no retry",
+   "http_status": "200",
+   "content_type": "text/html; charset=UTF-8",
+   "saved_files": [
+    "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-06/fetched/essay.html (119,490 bytes)",
+    "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-06/fetched/essay.txt (extracted body)"
+   ],
+   "character_count": "48,506 characters in essay.txt (about 40,580 before the addendum heading, about 7,900 in the addendum). The scanner's ~22,800 figure does not match; it likely counted only part of the page.",
+   "addendum_present": true,
+   "note": "Full text retrieved openly; no paywall or refusal. Extraction was a plain HTML-to-text pass over the article element."
+  },
+  "tier_judgement": "Tier 2 for this item: an essay on the author's own website, not peer-reviewed and republished from a think-tank piece. Hudson himself is on the tier1_confirmed list, but this item may be cited only as ORIGIN/PROPONENT of his own position, never as SUPPORT for a factual claim and never in a lead. Grade candidate: D-claims (author's interpretation). Several narrow facts (Citizens United 2010, Sherman Act 1890, Thatcher and Reagan dates) are checkable elsewhere but need no citation to this essay.",
+  "essay_summary": "Hudson argues that civilization is at a turning point between a Western model he calls rentier and a non-Western alternative. He says Western affluence rests on denying other countries sovereign economic choice and forcing them to sell land, resources and monopolies to service debt. He contrasts the 1970s expectation of rising state-led technology investment with the 1980s Thatcher-Reagan turn to deregulation and credit-financed privatization of public infrastructure, which he calls a grab of the public domain that enriched the FIRE sector, and he extends this to 1990s Russia. He says nineteenth-century industrial capitalism sought to make natural monopolies public (citing Sherman and Simon Patten). Financial control of politics, via Citizens United and Madison's 1787 warning about majorities, is said to blunt democracy. Finance capitalism, he argues, inverted classical earned/unearned rent theory and now books FIRE income as GDP. Bronze Age rulers kept creditor oligarchies in check with clean slates, whereas Greece and Rome did not, and Plato's Socrates warned of wealth. Much of the middle is a critique of a Marco Rubio speech in Athens, plus Trump-era coercion (Iran, Venezuela, Ukraine) and de-dollarization, ending with hope that China, Russia and Iran revive public credit. The addendum retells IMF austerity and the industrial-capitalist campaign against land rent.",
+  "existing_coverage": [
+   {
+    "page": "people/michael-hudson.md",
+    "says": "Overview of FIRE-sector rent thesis; Key Work bullets for Killing the Host, Finance Is Not the Economy, 2021 RRPE paper, Goodhart et al. 2021, 2001 Fed land essay, 2008 George critics; See Also links to clean-slate-proclamations and the-rentier-economy; Sources 1-6. No mention of Madison, privatization, Thatcher, GDP-accounting argument, or geopolitics."
+   },
+   {
+    "page": "concepts/fire-sector.md",
+    "says": "Definition, scale (BEA ~21-22% of GDP), Hudson's thesis section, George's spurious capital, counter-view (Cochrane). No Thatcher/privatization episode and no GDP-reclassification claim."
+   },
+   {
+    "page": "concepts/rentier.md",
+    "says": "Classical/Keynesian usage, George, modern rentier-capitalism literature (Mazzucato, Piketty, Palma, Bartilow etc.), contested boundary. Mentions neoliberal; no Hudson 'inversion of earned/unearned' argument as such."
+   },
+   {
+    "page": "concepts/clean-slate-proclamations.md",
+    "says": "Stub covering Bronze Age debt cancellations, amargi, Hudson's 2018 book. Already contains the clean-slate/amargi material this essay repeats; the essay's grain-debt-versus-silver-debt and bondservant-versus-slave distinctions may or may not be there."
+   },
+   {
+    "page": "concepts/production-boundary.md",
+    "says": "National-accounts treatment of imputed rent and banking in GDP; a mainstream-sourced home for the GDP-reclassification point."
+   },
+   {
+    "page": "people/simon-patten.md",
+    "says": "Patten as anti-George economist; the 'fourth factor of production' phrase did not appear in the grep of concepts/people/research/narratives/events/books/objections (only a gaffney-harrison books page mentions Patten)."
+   },
+   {
+    "page": "narratives/the-rentier-economy.md",
+    "says": "Names Hudson as sharpest modern voice and carries the rent-beyond-land narrative with an empirical-thinness caveat."
+   },
+   {
+    "page": "events/right-to-buy.md; research/muellbauer-land-housing-british-economy.md",
+    "says": "Only wiki treatment of Thatcher-era sales (council housing); neither frames privatization as rent capture by FIRE."
+   },
+   {
+    "page": "research/hudson-where-did-all-the-land-go.md; research/hudson-lies-of-the-land.md",
+    "says": "The two existing Hudson essay pages are both 2001 Fed land-statistics essays (frontmatter: authors, year, tier Supplementary/Important, source_url, excerpt; sections Summary/What It Establishes/Relation to the Georgist Case/Limits/Bears On/See Also/Sources, or Overview/Findings/Limits and Caveats/See Also/Sources). No earlier Hudson essay with this essay's themes (Western rentier civilization, Madison, Rubio, clean slates as a historical arc) is on the wiki; the thematic neighbour is the clean-slate concept page and Killing the Host."
+   },
+   {
+    "page": "grep misses",
+    "says": "Zero hits in the content directories for: Rubio, Citizens United, Gazprom/Yukos/Norilsk, Ecclesiastes, junk bond, divine kingship, Democracy Collaborative, Destiny of Civilization."
+   }
+  ],
+  "novelty_assessment": "New to the wiki: (1) Hudson's claim that GDP accounts book FIRE and monopoly income as product; (2) his framing of 1980s privatization as credit-financed capture of public infrastructure, proceeds used to cut FIRE taxes; (3) the Madison 1787 quotation used to argue banks and landlords limited majority power; (4) Patten's 'fourth factor of production'; (5) Plato's Republic anecdote; (6) post-Soviet privatization; (7) grain-debt versus silver-debt scope of clean slates. Already covered: the FIRE-rent thesis, clean slates, Ricardo-era industrial capitalism versus rentiers (at general level). Not Georgist or rent-theory material and outside wiki scope: the Rubio speech critique, Trump/Iran/Venezuela/Ukraine, de-dollarization, and the praise of Chinese public banking. Net: roughly a third of the essay (the rent/finance parts) is relevant and mostly a restatement of positions the wiki already attributes to Hudson with fresh illustrations; the remainder is contemporary geopolitical polemic that carries no Georgist content and, if reproduced, would stray from the wiki's scope.",
+  "recommendation": "ENRICH people/michael-hudson.md. A NEW research page is not warranted: the essay's rent-relevant arguments are condensed restatements of his established thesis, the distinct material (Madison, Patten, GDP accounting) is a few sentences each with no supporting evidence in the essay, and about half the text is current-affairs polemic outside scope that cannot be presented as encyclopedic content. A short attributed paragraph under Key Work (new bullet) plus Source 7 captures what is new without hedging gaps. Optional later work: if T1 wants more, a Madison/Patten fact-check could enrich concepts/clean-slate-proclamations.md and people/simon-patten.md from Tier 1 sources, not from this essay. Do not add to concepts/rentier.md or concepts/fire-sector.md beyond a one-line attributed cross-reference, since the essay offers no new data for them.",
+  "proposed_edits": {
+   "type": "ENRICH",
+   "page": "people/michael-hudson.md",
+   "section": "Key Work (append one bullet after the 'Henry George's Political Critics' bullet); add Source 7 to Sources",
+   "next_source_number": 7,
+   "draft_paragraph": "- **\"Civilization is at a Turning Point\"** (essay posted 5 December 2026 under the title \"The Day the Banks Sided With the Landlords\") is a polemical, non-peer-reviewed restatement of his rent-and-finance thesis for a general audience. Hudson argues that classical value-and-rent theory separated earned income from unearned economic rent, and that the real-estate and financial interests under attack insisted \"that no economic rent or financial income was unearned\"; he contends national accounts now report FIRE-sector income as output rather than as transfer payments.[7] He reads the 1980s privatizations under Thatcher and Reagan as credit-financed sales of public infrastructure whose proceeds mainly funded tax cuts for the FIRE sector, and contrasts them with Bronze Age rulers who proclaimed \"clean slates\" to hold creditor oligarchies in check.[7] These are Hudson's interpretations, not settled findings. See [Clean Slate Proclamations](/wiki/clean-slate-proclamations/).",
+   "draft_source_7": "7. Michael Hudson (5 December 2026), \"The Day the Banks Sided With the Landlords\" (body headed \"Civilization is at a Turning Point. What Trajectory Will it Choose?\", with an addendum for the Democracy Collaborative), michael-hudson.com. [Essay](https://michael-hudson.com/2026/12/the-day-the-banks-sided-with-the-landlords/) — full text read 2026-12-06; used as the origin of Hudson's own argument on the earned/unearned inversion, GDP treatment of FIRE income, 1980s privatization and Bronze Age clean slates (D-claims, attributed; non-peer-reviewed essay on the author's site).",
+   "word_count_note": "Draft bullet is about 140 words. Omit the geopolitical material. Keep attribution to Hudson in every sentence that carries a contested claim.",
+   "incoming_links_if_new_page": "Not applicable (ENRICH). If T1 overrides to a NEW page, link from people/michael-hudson.md and concepts/clean-slate-proclamations.md and concepts/fire-sector.md."
+  },
+  "verified_quotes": [
+   {
+    "locator": "L113 para 'Writing to Thomas Jefferson in 1787'",
+    "exact_text": "Writing to Thomas Jefferson in 1787, James Madison explained why a well-organized republic was needed to check the dangerous power of a democratic majority ruling in its own interests. “There will be rich and poor; creditors and debtors; a landed interest, a monied interest, a mercantile interest, a manufacturing interest.”",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'The monied class increasingly worried' (same para as Madison)",
+    "exact_text": "The monied class increasingly worried that the American population’s anti-bank majority would thwart its ambitions, while southern slave owners feared that a northern urban industrial population would grow numerous enough to abolish slavery.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Opposing the distinction drawn by classical value and rent theory'",
+    "exact_text": "Opposing the distinction drawn by classical value and rent theory between earned income (wages and profits) and unearned economic rent, the real estate and financial interests that had come under attack by classical value and rent theory insisted that no economic rent or financial income was unearned.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Instead of excluding rentier income from national product accounts'",
+    "exact_text": "today’s GDP statistics report the largest personal contributors to GDP as being the heads of the FIRE sector and large monopolies.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'But the 1980s saw the leading Western economies'",
+    "exact_text": "Led by British Prime Minister Margaret Thatcher (1979-1990) and Ronald Reagan’s neoliberal “crazies” in the United States (1981-1989), government oversight of prices, the environment and the economy were deregulated.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Public infrastructure, housing and government enterprises'",
+    "exact_text": "Public infrastructure, housing and government enterprises were sold in a wave of privatizations, purchased almost entirely on credit, at low prices that promised quick capital gains so as to attract supporters of this carve-up.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'As throughout so much of the West’s history, this grabitization'",
+    "exact_text": "Western governments used the sales proceeds largely to cut taxes, especially for the Finance, Insurance and Real Estate (FIRE) sector.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'America’s 1890 Sherman Anti-Trust Act'",
+    "exact_text": "He described this as aimed at making public investment “a fourth factor of production.”",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Throughout recorded history the main cause of economic polarization'",
+    "exact_text": "the most important royal act of kings from Sumer and Babylonia to Egypt was to proclaim “clean slates,” an almost regular return to the idealized “mother condition” (Sumerian amargi) of social balance.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'When new rulers took the throne'",
+    "exact_text": "annulling agrarian grain debts (but not business and trade debts, which were denominated in silver), liberating bondservants (but not slaves, who typically were “mountain girls” or other foreigners), and restoring land and crop rights that families had lost to creditors.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'But this policy was defeated as the financial sector'",
+    "exact_text": "But this policy was defeated as the financial sector joined hands with the landlord class and monopolists to deny that economic rent was passive and unproductive income.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'It thus was inevitable that the real estate, banking'",
+    "exact_text": "It thus was inevitable that the real estate, banking and monopoly interests would join hands to fight back against attempts to enact a land tax.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'The banking class followed David Ricardo'",
+    "exact_text": "The banking class followed David Ricardo in being a major initial backer of this industrial strategy",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Egypt’s pyramids were built by this free labor'",
+    "exact_text": "Egypt’s pyramids were built by this free labor, not by slaves.",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'In the United States the Supreme Court’s Citizens United'",
+    "exact_text": "In the United States the Supreme Court’s Citizens United ruling in 2010 made what used to be called bribery part of the legal electoral process",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Russia’s Sputnik shock'",
+    "exact_text": "was followed by the first lunar landing in 1959",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "para 'Throughout Western history the basis for financial fortunes' (names the addendum)",
+    "exact_text": "As I elaborate in the attached addendum, by the late 19th century the rentier interests found the most effective political defense of their wealth to be a “new” classical (now called neoliberal) ideology",
+    "verified_in_saved_text": true
+   },
+   {
+    "locator": "heading before addendum",
+    "exact_text": "ADDENDUM for the Democracy Collaborative Article",
+    "verified_in_saved_text": true
+   }
+  ],
+  "contested_claims": [
+   {
+    "claim": "GDP statistics 'report the largest personal contributors to GDP as being the heads of the FIRE sector and large monopolies' and book rents as costs of production (para 'Instead of excluding rentier income').",
+    "status": "Hudson's interpretation of national-accounts practice; the production-boundary page is the better-sourced account. 'Largest personal contributors to GDP' is not a defined statistic.",
+    "hedge": "Hudson argues that national accounts treat FIRE-sector income as a contribution to output rather than as a transfer."
+   },
+   {
+    "claim": "Privatizations were 'purchased almost entirely on credit' and the proceeds used 'largely to cut taxes, especially for the FIRE sector' (paras 'Public infrastructure, housing...' and 'As throughout so much of the West’s history').",
+    "status": "Sweeping, no figures given; contradicts nothing checkable but unsupported in text.",
+    "hedge": "In Hudson's account ... ; do not state as fact."
+   },
+   {
+    "claim": "Madison letter: the quotation and the gloss that the 'anti-bank majority' threatened the monied class.",
+    "status": "The quoted wording is Hudson's rendering; its exact source (the 1787 letter to Jefferson versus Madison's Convention speech or Federalist 10) is not given in the essay and T1 must check it against the Papers of James Madison before quoting. The 'anti-bank majority' framing is Hudson's gloss, not Madison's words.",
+    "hedge": "Hudson cites Madison's 1787 warning that 'there will be rich and poor; creditors and debtors...' as evidence that the framers sought to limit majority power."
+   },
+   {
+    "claim": "Clean slates covered agrarian grain debts but not silver business debts; bondservants but not slaves; Egypt's pyramids built by free labor (not slaves).",
+    "status": "The clean-slate pattern is supported in Assyriology (Charpin etc.), but his 'almost regular' cycle and the pyramids claim are contested or simplified; the essay's own 'Until quite recently ... could not be believed by most historians' is itself a sweeping claim about the field.",
+    "hedge": "Hudson argues that ... ; some Assyriologists dispute how regular and how effective these decrees were."
+   },
+   {
+    "claim": "The Greek and Roman 'five centuries of civil warfare' over debt bondage and Plato/Socrates on wealth (Republic anecdote about returning a weapon).",
+    "status": "The weapon anecdote is the Republic Book I (Cephalus episode) but Hudson's use of it as an argument for propertyless rulers is his reading.",
+    "hedge": "Hudson reads Plato's Republic as warning that ..."
+   },
+   {
+    "claim": "The Soviet-era privatization account (Yeltsin election 'engineered by U.S. advisors', 'seven bankers', Gazprom/Norilsk/Yukos).",
+    "status": "Highly contested political history; the election year is given as 1994 in the essay (Yeltsin was elected in 1991 and re-elected in 1996). Do not use.",
+    "hedge": "Omit."
+   },
+   {
+    "claim": "Sputnik 'was followed by the first lunar landing in 1959' (para 'Russia’s Sputnik shock').",
+    "status": "Factual slip: a Soviet probe (Luna 2) hit the Moon in 1959; the first crewed landing was 1969. Do not reproduce.",
+    "hedge": "Omit."
+   },
+   {
+    "claim": "China as 'first economy to have made sovereign money creation and banking public'; Rubio, Trump, Iran, Venezuela, Ukraine material.",
+    "status": "Contemporary political advocacy and contested war claims; out of scope.",
+    "hedge": "Omit."
+   },
+   {
+    "claim": "Banks 'followed David Ricardo' as backers of industrial capitalism; Austrian school as 'most extreme reaction'; a land tax defeated by a banking-landlord-monopoly coalition.",
+    "status": "Hudson's historical thesis (the essay's actual title thesis); the 'banks sided with landlords' narrative is argued but not evidenced in the text.",
+    "hedge": "Hudson argues that finance and landlord interests joined against land taxation in the late nineteenth century."
+   }
+  ],
+  "scanner_premise_errors": [
+   "'Content-verified ... Bronze Age Clean Slate' is right, but 'jubilee' does not appear in the text (zero hits); the essay says 'clean slates' only.",
+   "'Madison letter on constitutional limits' overstates it: one 1787 letter to Jefferson is mentioned in a single paragraph, with one quoted sentence, and is not about constitutional limits as such.",
+   "The scanner's ~22,800-character count does not match the retrieved text (48,506 characters including the addendum).",
+   "The essay's body heading is 'Civilization is at a Turning Point', not the page title; the title phrase 'banks sided with landlords' appears only as the page title (the nearest body line is 'the financial sector joined hands with the landlord class and monopolists').",
+   "The scanner omits that roughly half the text is a critique of a speech by US Secretary of State Marco Rubio and current geopolitics (Iran, Venezuela, Ukraine, de-dollarization), which is outside the wiki's scope.",
+   "'Builds on his Destiny of Civilization lecture themes' is not checkable: that title does not appear in the text.",
+   "The scanner calls it a fetch of 'the rentier narrative' target: the narrative page already attributes this thesis to Hudson and needs no change."
+  ],
+  "backlog_leads": [
+   "Verify Madison's 'rich and poor; creditors and debtors' wording and source (letter vs. Convention speech vs. Federalist 10) from the Papers of James Madison before any wiki use.",
+   "Simon Patten 'fourth factor of production': verify from a Tier 1 source (Patten 1890s/1900s writings or a history-of-economic-thought article) and consider enriching people/simon-patten.md.",
+   "Mesopotamian clean-slate scholarship (Charpin; Finkelstein on mesharum): the clean-slate stub could use independent Assyriological sources on the grain-debt/silver-debt distinction.",
+   "National-accounts treatment of FIRE income in GDP: check BEA/OECD documentation and production-boundary page to pair against Hudson's claim.",
+   "Hudson's 2026 Democracy Collaborative original, if open, and any related Hudson posts on rent, as recurring-series items."
+  ]
+ }
+]
