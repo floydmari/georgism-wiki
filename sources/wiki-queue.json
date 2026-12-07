@@ -1,5 +1,16 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "url": "https://doi.org/10.1177/00380385261489188",
+      "title": "Adaptive meritocracy: Legitimation strategies under rentier capitalism",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new peer-reviewed Sociology (SAGE) article, published online 19 Nov 2026, Crossref + OpenAlex verified. Sociology-of-rentierism analysis: how meritocratic beliefs stretch to legitimate income from asset ownership rather than productive contribution — symbolic work across rentiership forms, inherited cryptocurrency as empirical case. On-scope under the broad economic-rent charter (rentier capitalism, GEORGIST_STRONG). Absent from registry, consumed, triaged and all wiki content (verified 12-07: Tholen/meritocracy needles 0 hits). Enriches concepts/rentier.md, concepts/unearned-increment.md and research/christophers-rentier-capitalism.md.",
+      "context": "Adaptive meritocracy: Legitimation strategies under rentier capitalism — Gerbrand Tholen (City St George's, University of London). Sociology (SAGE), published online 19 November 2026, DOI 10.1177/00380385261489188. Crossref and OpenAlex metadata verified 2026-12-07; 0 citations so far. Abstract available via OpenAlex; full text behind SAGE paywall.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-07T12:03:13.145409+00:00",
+      "reported": false
+    }
+  ],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -6964,7 +6975,7 @@
       "notes": "Site served the essay in full on one ordinary request (200; earlier Hudson item had met a CAPTCHA gate). Text is ~48,500 characters including a ~7,900-character addendum for the Democracy Collaborative, not the scanner's ~22,800. About half is geopolitical commentary (Rubio, de-dollarization, China) outside EDITORIAL §0 scope; the rent argument (earned/unearned inversion, GDP treatment of FIRE income, Thatcher–Reagan privatisations as credit-financed rent grab, Bronze Age clean slates, Patten's 'fourth factor') is largely already on the wiki under Hudson's name. Disposition: one attributed Key Work bullet on the Hudson people page (source 7) carrying only quotes verified in the text ('no economic rent or financial income was unearned'; grain vs silver debts; 'a fourth factor of production'); genre is a non-peer-reviewed essay, so cited as origin of his position only (D-claims), never as support. Not used: the Madison 1787 quotation (source not given in the essay), the 'largest personal contributors to GDP' sentence, the pyramids/free-labour claim, and a factual slip ('first lunar landing in 1959'). Scanner premise errors: 'jubilee' absent (essay says 'clean slates'); no 'Destiny of Civilization' reference; the Madison material is one paragraph, not a constitutional-limits argument; title phrase appears only as the page title. T1 followed the T0 ENRICH recommendation. BACKLOG leads for the Madison quotation and Patten phrase."
     }
   ],
-  "last_updated": "2026-12-06T12:04:26.364477+00:00",
+  "last_updated": "2026-12-07T12:03:13.145409+00:00",
   "_readme": "Wiki queue — URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
   "total": 1
 }
