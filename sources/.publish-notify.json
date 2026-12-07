@@ -2844,7 +2844,7 @@
         "mazzucato"
       ],
       "action": "updated",
-      "published_at": "2026-11-07T19:27:22.000Z",
+      "published_at": "2026-12-07T19:12:56.000Z",
       "notified": false
     },
     {
@@ -3395,6 +3395,23 @@
       ],
       "action": "updated",
       "published_at": "2026-12-06T19:13:44.000Z",
+      "notified": false
+    },
+    {
+      "slug": "christophers-rentier-capitalism",
+      "title": "Christophers (2020): Rentier Capitalism",
+      "url": "https://www.progress.org/wiki/christophers-rentier-capitalism/",
+      "category": "research",
+      "tags": [
+        "research",
+        "rentier",
+        "economic-rent",
+        "financialisation",
+        "ip-rents",
+        "resource-rents"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-07T19:12:58.000Z",
       "notified": false
     }
   ]
