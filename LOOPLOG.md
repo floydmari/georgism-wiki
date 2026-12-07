@@ -6602,3 +6602,22 @@ and "Destiny of Civilization" absent; character count wrong). §4b cleanup on th
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 554 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-07 — Tholen on how meritocracy stretches to cover rentier income
+
+One scanner item (12:03 UTC): Gerbrand Tholen, "Adaptive meritocracy," *Sociology* (online 19
+Nov). The publisher page is Cloudflare-challenged, but OpenAlex pointed to the author's
+institutional repository, which served the CC BY-NC version of record on one request — the
+scanner's "behind the SAGE paywall" premise was wrong. T1 verified five quotations in the saved
+text and added a subsection to concepts/rentier.md (source 28), written as one scholar's
+argument (Tier 1 sociologist, uncited new article) with the article's own method statement
+(synthesis of existing studies, no primary data) and its silence on land value stated. See Also
+link from the Christophers research page. The scanner's "inherited cryptocurrency" case and its
+unearned-increment target were both wrong; the article treats inherited wealth and
+cryptocurrency separately and never mentions the unearned increment. §4b cleanups on the two
+pages touched: "covered elsewhere on this wiki", "the wiki's rentier economy narrative", "as
+represented on this wiki", "the wiki's assessment". BACKLOG LEAD for *The Asset Economy*,
+Beckert's *Inherited Wealth* and the Becker & Waitkus survey. T1 followed the T0 brief.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 555 consumed. Merged to main
+and Ghost-synced.

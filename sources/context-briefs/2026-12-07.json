@@ -1,0 +1,117 @@
+[
+ {
+  "url": "https://doi.org/10.1177/00380385261489188",
+  "title": "Adaptive meritocracy: Legitimation strategies under rentier capitalism",
+  "authors": "Gerbrand Tholen (Reader in Sociology, Dept of Sociology and Criminology, City St George's, University of London)",
+  "venue_date": "Sociology (SAGE), 1-19; received 13 May 2026, accepted 1 Sep 2026, published online 19 Nov 2026; CC BY-NC (hybrid OA); 0 citations (OpenAlex and Crossref)",
+  "access": {
+   "requests": [
+    {
+     "url": "https://doi.org/10.1177/00380385261489188 (redirected to https://journals.sagepub.com/doi/10.1177/00380385261489188)",
+     "status": 403,
+     "content_type": "text/html; charset=UTF-8",
+     "result": "Cloudflare 'Just a moment' challenge page, no article text; saved as challenge page only. No further sagepub.com requests made, no workaround attempted.",
+     "saved": "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-07/fetched/sage.html"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.1177/00380385261489188",
+     "status": 200,
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-07/fetched/crossref.json"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.1177/00380385261489188",
+     "status": 200,
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-07/fetched/openalex.json"
+    },
+    {
+     "url": "https://openaccess.city.ac.uk/id/eprint/38743/1/tholen-2026-adaptive-meritocracy-legitimation-strategies-under-rentier-capitalism.pdf",
+     "status": 200,
+     "content_type": "application/pdf",
+     "saved": "/tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-07/fetched/city.pdf (230,788 bytes); text via pdftotext: /tmp/claude-0/-home-user-georgism-wiki/27113c0d-0e4a-5705-a87d-69e4d8108829/scratchpad/t0-2026-12-07/fetched/city.txt (+ flat.txt, whitespace-normalised copy used for quote checks)"
+    }
+   ],
+   "obtained": "FULL TEXT (open repository copy, City Research Online; labelled 'published version', CC BY-NC per OpenAlex; 19 pp. incl. references). Crossref and OpenAlex both also carry the abstract (identical).",
+   "abstract_source": "Crossref JATS abstract; identical to OpenAlex inverted-index reconstruction and to the abstract in the repository PDF",
+   "abstract": "Meritocratic beliefs have proven surprisingly durable despite wealth being increasingly derived from asset ownership rather than productive contribution, creating a fundamental legitimation challenge for a paradigm that traditionally links rewards to skill, effort, talent and foresight. Through analysis of inherited wealth and cryptocurrency, the article demonstrates how meritocracy adapts to rentier capitalism not by inventing new virtues but by stretching existing ones to cover labour that manages, defends, maintains and legitimates claims over existing assets. Drawing on existing empirical studies, the analysis identifies consistent symbolic work across both forms of rentiership. Yet the two cases resolve this shared pressure differently. Meritocratic belief persists not despite rentier capitalism but through this situated legitimation work, advancing understanding of ideological durability under conditions of deepening inequality.",
+   "note": "One request to the author's institutional repository, as the OpenAlex locations list named it. The publisher landing page was challenged (403), but OpenAlex/Crossref both mark the version of record as CC BY-NC."
+  },
+  "tier_judgement": "tier1_confirmed is defensible. Tholen is a Reader in Sociology at a research university (author biography, p.15), working on sociology of work, education and graduate labour markets; the venue, Sociology, is a core peer-reviewed sociology journal (OpenAlex lists it ABDC A*, ERIH PLUS, CWTS core) and the paper is peer reviewed (acknowledgements thank editor and anonymous reviewers). He is not a canonical or established authority on rentier capitalism or meritocracy specifically (topic is outside his publication core; he reports a forthcoming Princeton UP book on competition in society), so grade as Tier 1 by the rubric (peer-reviewed academic, leading journal) but at low weight. One article, published 19 Nov 2026, 0 citations: it supports only an attributed 'argues that' sentence, never a factual claim about how legitimation actually works. The empirical base is explicitly a synthesis of existing studies of 'varying sample and rigour' (p.6), so even the description of the cases is secondhand.",
+  "existing_coverage": "Needles over digest.md and content dirs: Tholen 0; 'meritocra' only in research/acemoglu-johnson-robinson-botswana.md (Botswana institutions, unrelated); 'cryptocurrency' only in radical-markets/quadratic-voting/weyl/buterin pages (unrelated); 'rentier capitalism' in rentier.md, christophers-rentier-capitalism.md and other pages; 'inherit' appears in many pages but none treats inheritance legitimation. concepts/rentier.md has section '## Modern Rentier-Capitalism Literature' with subsections Hudson, Mazzucato, Ryan-Collins, Stiglitz, Piketty, Standing, Wu, Indian Corporates, Kapoor (psychology of entitlement, Source 18), Smith and Wood, Palma, Bartilow (last, Source 21) and Dawson (Source 27, last numbered source); then '## The Contested Boundary of \"Rent\"'. No page covers how rentier income is ideologically legitimated except Kapoor's entitlement framing (adjacent, psychoanalytic) and Standing (precariat). research/christophers-rentier-capitalism.md is a short stub (Overview / See Also / Sources 1-2) with no 2026 literature; concepts/unearned-increment.md is land-centred (Gaffney, Neeson, Howard) and has no natural anchor.",
+  "novelty_assessment": "Genuinely new to the wiki: no coverage of the legitimation or meritocracy angle, nor of inheritance or crypto as rentier assets. Georgist relevance is indirect: the article never mentions George, land value tax or the unearned increment; Ricardo/Smith appear once as classical critics of land rent (pp.5-6, citing Christophers 2020). It is on the broad rent-of-every-kind charter but is a sociology-of-ideology paper, and its crypto 'enclave rent' extension is Birch and Cochrane's contested framing. Its modest value for Georgism: it documents the discursive moves ('stewardship', 'earned vs unearned' boundary work) that LVT advocates meet when proposing taxes on passive asset income, and explicitly names policy implication that redistribution must confront legitimating narratives (p.14). Low-to-moderate priority.",
+  "recommendation": "ENRICH concepts/rentier.md. Full text is in hand from the author's open repository copy, so a short attributed paragraph is supportable at article level (not abstract only). Add one new subsection '### Tholen: Meritocratic Legitimation of Rentier Income' at the end of '## Modern Rentier-Capitalism Literature' (after the Bartilow subsection, before '## The Contested Boundary of \"Rent\"'), Source 28, framed strictly as one sociologist's argument built on secondary studies, with the paper's scope stated (no land, no Georgist content). Tier 1 by rubric, but single new uncited article, so no factual claim and no lead-paragraph use. Do NOT add to unearned-increment.md (no natural anchor; the article does not use the concept). Optional light touch: one See Also bullet on research/christophers-rentier-capitalism.md pointing to the new subsection, since Tholen builds on Christophers's definition; low priority.",
+  "proposed_edits": [
+   {
+    "page": "concepts/rentier.md",
+    "section": "new '### Tholen: Meritocratic Legitimation of Rentier Income' after '### Bartilow: Rentier Income as the Channel from Finance to Democratic Decline', inside '## Modern Rentier-Capitalism Literature'",
+    "next_source_number": 28,
+    "draft": "The sociologist **Gerbrand Tholen** (City St George's, University of London), writing in *Sociology* (2026), asks how meritocratic belief survives when income flows from asset ownership rather than production. He argues that meritocracy adapts \"not by inventing new virtues, but by stretching existing ones such as skill, effort and intelligence,\" so that managing and defending assets counts as labour.[28] His two cases are inherited wealth, where wealth-management professionals and heirs frame stewardship as skilled work, and cryptocurrency, where holders' communities frame early adoption and holding through volatility as vision and conviction.[28] The article is a synthesis of existing empirical studies rather than new data, takes Christophers's definition of rent as its starting point, and does not discuss land value or Georgist remedies.[28]",
+    "draft_word_count": 121,
+    "locators": {
+     "asks how meritocratic belief survives when income flows from asset ownership": "p.2 (intro) and Abstract",
+     "adapts not by inventing new virtues... skill, effort and intelligence (quote)": "p.12 ('Divergent legitimation'); also Abstract, p.1",
+     "managing and defending assets counts as labour": "Abstract; p.13 (Concluding discussion)",
+     "inherited wealth: wealth managers and heirs frame stewardship as skilled work": "pp.7-8 (Harrington 2016, Shiffer-Sebba 2025 as discussed); p.12",
+     "cryptocurrency: early adoption and holding through volatility as vision and conviction": "pp.9-11 ('diamond hands', HODLing, early adoption as technological vision); p.13",
+     "synthesis of existing empirical studies, not new data": "p.6 (quote verified); Abstract",
+     "starting point Christophers definition": "p.2 (Christophers 2020: xxvi) and p.5",
+     "does not discuss land value or Georgist remedies": "checked by full-text search: no mention of George, land value or unearned increment; Ricardo/Smith only on pp.5-6"
+    },
+    "source_entry_draft": "28. Gerbrand Tholen (2026), \"Adaptive meritocracy: Legitimation strategies under rentier capitalism,\" *Sociology*, published online 19 November 2026, pp. 1-19, [doi:10.1177/00380385261489188](https://doi.org/10.1177/00380385261489188) (CC BY-NC) - used for the article's argument, its two cases (inherited wealth, cryptocurrency) and its stated method (A-claim for the article's own sentences, attributed; B-claim for the description of its cases; peer-reviewed article by a Tier 1 sociologist, a single new publication with no citations at last review, so carried as one scholar's argument, not as established finding; full text read in the author's open repository copy, 2026-12-07; the publisher's page was not accessible to an ordinary request at that review).",
+    "optional_second_edit": {
+     "page": "research/christophers-rentier-capitalism.md",
+     "section": "See Also",
+     "text": "- [Rentier](/wiki/rentier/) - Tholen's 2026 sociology article builds on Christophers's definition of rent to examine how meritocratic belief is sustained for inherited wealth and cryptocurrency holdings",
+     "note": "link-only; no new source number needed"
+    }
+   }
+  ],
+  "verified_quotes": [
+   {
+    "quote": "not by inventing new virtues, but by stretching existing ones such as skill, effort and intelligence",
+    "locator": "p.12",
+    "verified": "string match in city.txt/flat.txt 2026-12-07"
+   },
+   {
+    "quote": "a comparative synthesis of existing empirical literature rather than a primary data collection exercise",
+    "locator": "p.6",
+    "verified": "string match"
+   },
+   {
+    "quote": "passive accumulation can be symbolically transformed into earned achievement",
+    "locator": "p.3",
+    "verified": "string match"
+   },
+   {
+    "quote": "Anti-rentier ideology thus legitimates new forms of rent extraction.",
+    "locator": "p.11",
+    "verified": "string match"
+   },
+   {
+    "quote": "Effective intervention requires disrupting the symbolic work through which passive gain becomes transformed into active contribution.",
+    "locator": "p.14",
+    "verified": "read in text; line-wrapped hyphenation, not string-tested"
+   }
+  ],
+  "scanner_premise_errors": [
+   "'full text behind SAGE paywall': partly wrong. The version of record is CC BY-NC (hybrid OA per Crossref licence and OpenAlex); SAGE's page returned a bot challenge (403), but an open full-text copy is in the author's City Research Online repository (eprint 38743), so the full text was obtainable openly.",
+   "'inherited cryptocurrency as empirical case': wrong. The two cases are inherited wealth and cryptocurrency, treated separately and then compared; there is no 'inherited cryptocurrency' case.",
+   "'empirical case' / 'verified': the paper has no primary data; it is a comparative synthesis of existing studies (p.6).",
+   "'how meritocratic beliefs stretch to legitimate income from asset ownership': fair gloss of the abstract, but the paper analyses legitimating discourse and practice, not individual belief (note 1, pp.14-15).",
+   "'Enriches unearned-increment.md': not supported; the article never uses the unearned-increment concept or land-value framing (the word 'unearned' appears only descriptively for inheritance).",
+   "'GEORGIST_STRONG' on-scope: overstated; relevance is to the broad rentier/rent theme, not to Georgist doctrine or remedies.",
+   "Scanner 'verified 12-07: Tholen/meritocracy needles 0 hits' is confirmed (0 in digest and content dirs, apart from an unrelated Botswana page)."
+  ],
+  "backlog_leads": [
+   "Birch & Cochrane (2022) 'enclave rents' on blockchain/platforms (cited p.9) - rentier literature not yet on wiki.",
+   "Adkins, Cooper & Konings (2019/2020) The Asset Economy: class as asset ownership (cited pp.3,6) - strong candidate for rentier.md.",
+   "Beckert (2008/2022) on inheritance and the merit principle (Inherited Wealth, Princeton UP) - relevant to inheritance-tax discussion; check people/ and concepts for coverage.",
+   "Sayer (2023) 'power in rentier capitalism is ... unrelated to effort, merit, or need' (p.6) - source for rentier critique.",
+   "Andreucci et al. (2017) 'value grabbing' / rent as distributional (cited p.5-6).",
+   "Sandel (2020) The Tyranny of Merit and Littler (2017) Against Meritocracy - meritocracy critique background; low priority for the wiki.",
+   "Becker & Waitkus (2025) survey: inherited wealth rated least legitimate form of wealth (cited p.7) - could support an attributed line for inheritance-tax narratives."
+  ],
+  "editorial_check": "Draft contains no process narration, HTTP codes or tool names; access note is confined to the Sources entry, dated, impersonal. Draft carries only attributed 'argues' claims and a scope statement; the word count is 121."
+ }
+]

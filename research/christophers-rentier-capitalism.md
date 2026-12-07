@@ -9,7 +9,7 @@ source_url: https://www.versobooks.com/products/871-rentier-capitalism
 tier: important
 stub: false
 excerpt: "A 2020 book by geographer Brett Christophers arguing that the UK economy's 'commanding heights' are dominated by rentiers extracting income from scarce assets — land, finance, IP, natural resources, digital platforms, and outsourcing contracts — rather than by productive enterprise."
-last_reviewed: 2026-07-26
+last_reviewed: 2026-12-07
 ---
 
 ## Overview
@@ -22,7 +22,8 @@ Christophers's taxonomy extends the classical land-rent analysis that anchors Ge
 
 - [Rentier](/wiki/rentier/) — the general concept this book elaborates
 - [Mapping Modern Economic Rents](/wiki/mazzucato-mapping-rents/) — a companion academic framework covering land, finance, and platform rents
-- [Narrative: The Rentier Economy](/wiki/the-rentier-economy/) — the wiki's assessment of how far the rentier critique extends beyond land
+- [Narrative: The Rentier Economy](/wiki/the-rentier-economy/) — an assessment of how far the rentier critique extends beyond land
+- [Rentier](/wiki/rentier/) — includes Tholen's 2026 *Sociology* article, which takes Christophers's definition of rent as its starting point to examine how meritocratic belief is sustained for inherited wealth and cryptocurrency holdings
 - [IP Rents](/wiki/ip-rents/) · [Resource Rents](/wiki/resource-rents/) — two of the rent categories Christophers surveys
 - [Rentier](/wiki/rentier/) — Bartilow's 2026 cross-national study linking financialization to democratic decline through rising rentier income shares, a political-science counterpart to Christophers's economic argument
 - [A Modern System for Fair Rents (NEF, 2026)](/wiki/nef-modern-system-fair-rents/) — a concrete UK case study of landlords extracting "scarcity rents," in the same vein as Christophers's land chapter

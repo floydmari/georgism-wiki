@@ -5,7 +5,7 @@ tags: [concepts, rentier, rentier-capitalism, economic-rent, keynes, hudson, maz
 stub: false
 excerpt: "A rentier is an economic actor whose income derives from ownership of scarce assets — historically land, extended by modern critics to finance, IP, and digital platforms — rather than from productive labor or enterprise."
 pd_quotes: true
-last_reviewed: 2026-11-07
+last_reviewed: 2026-12-07
 ---
 
 ## Definition
@@ -145,7 +145,7 @@ market-inequality-augmenting, investment-weakening, and productivity-growth-reta
 effects. His contrast case is emerging Asia, which he argues "was able to take these
 opportunities by redirecting rentiers' income towards socially desirable investment
 strategies" instead. The paper is explicitly Ricardian in structure — a direct modern echo
-of the classical prediction, covered elsewhere on this wiki at [stationary
+of the classical prediction, covered at [stationary
 state](/wiki/stationary-state/), that rent absorbs the surplus of economic growth unless
 something actively prevents it.[20]
 
@@ -167,6 +167,23 @@ examined.[21] What it adds is a quantitative, cross-national version of the poli
 argument that runs from George's warning about monopoly through Standing and Christophers:
 that rent extraction is corrosive of self-government, not only of growth.
 
+### Tholen: Meritocratic Legitimation of Rentier Income
+
+The sociologist **Gerbrand Tholen** (City St George's, University of London), writing in
+*Sociology* (2026), asks how meritocratic belief survives when income flows from asset
+ownership rather than production. He argues that meritocracy adapts "not by inventing new
+virtues, but by stretching existing ones such as skill, effort and intelligence", so that
+the labour of managing and defending assets comes to count as the merit that earns the
+return.[28] His two cases are inherited wealth, where wealth-management professionals and
+heirs construct inheritance as "legitimate stewardship, a responsibility requiring skill,
+judgement and ongoing management", and cryptocurrency, where holders' communities reframe
+early adoption as technological vision and holding through volatility as "deliberate
+sacrifice and hard-won conviction". Beneficiaries can thus "acknowledge the unearned nature
+of rentier income in general while claiming that their particular case differs".[28] The
+article is a comparative synthesis of existing empirical studies rather than new data, takes
+Christophers's definition of rent as its starting point, and does not discuss land value or
+Georgist remedies.[28]
+
 ## The Contested Boundary of "Rent"
 
 The extension of the rentier concept beyond land to finance, intellectual property, and digital platforms is analytically coherent but empirically thinner than the land-specific case. As the wiki's [rentier economy narrative](/wiki/the-rentier-economy/) notes, there is no Rognlie-style decomposition showing that platform profit margins are predominantly network rent rather than genuine returns to scale, quality, or risk.[11]
@@ -177,9 +194,9 @@ The [Austrian critique](/wiki/lvt-austrian-critique/) poses a more fundamental c
 
 ## Significance for Georgism
 
-The rentier concept matters for Georgism because it provides the diagnostic frame for the central Georgist claim: that a substantial share of income flows to those who own scarce assets rather than those who produce, and that this can be corrected by taxing [economic rent](/wiki/economic-rent/) — starting with [land value tax](/wiki/land-value-tax/). The concept connects the classical tradition of [Ricardo](/wiki/david-ricardo/) and [George](/wiki/henry-george/) to contemporary debates about inequality, financialisation, and market power, as documented on the wiki's [rentier economy narrative](/wiki/the-rentier-economy/) and [modern Georgism](/wiki/modern-georgism-respected-economists/) pages.
+The rentier concept matters for Georgism because it provides the diagnostic frame for the central Georgist claim: that a substantial share of income flows to those who own scarce assets rather than those who produce, and that this can be corrected by taxing [economic rent](/wiki/economic-rent/) — starting with [land value tax](/wiki/land-value-tax/). The concept connects the classical tradition of [Ricardo](/wiki/david-ricardo/) and [George](/wiki/henry-george/) to contemporary debates about inequality, financialisation, and market power, as documented on the [rentier economy narrative](/wiki/the-rentier-economy/) and [modern Georgism](/wiki/modern-georgism-respected-economists/) pages.
 
-The Georgist position, as represented on this wiki, is that the land-specific version of the rentier critique is the best-evidenced and should be deployed first; the extensions to finance and platforms are advocated by figures like Mazzucato and Hudson but should be marked as "advocates argue" rather than settled fact.[11]
+The Georgist position is that the land-specific version of the rentier critique is the best-evidenced and should be deployed first; the extensions to finance and platforms are advocated by figures like Mazzucato and Hudson but should be marked as "advocates argue" rather than settled fact.[11]
 
 ## See Also
 
@@ -243,3 +260,12 @@ The Georgist position, as represented on this wiki, is that the land-specific ve
     Zandspruit landlord–tenant structure and the quoted conclusion (B-claim; peer-reviewed
     ethnography by a Tier 1 scholar; carried from the published abstract, the article body not
     consulted).
+28. Gerbrand Tholen (2026), "Adaptive meritocracy: Legitimation strategies under rentier
+    capitalism," *Sociology*, published online 19 November 2026,
+    [doi:10.1177/00380385261489188](https://doi.org/10.1177/00380385261489188) (CC BY-NC;
+    open copy in [City Research Online](https://openaccess.city.ac.uk/id/eprint/38743/)) — used
+    for the article's argument, its two cases and its stated method (A-claims for the article's
+    own sentences, attributed; peer-reviewed article by a Tier 1 sociologist, a single new
+    publication uncited at last review, so carried as one scholar's argument rather than an
+    established finding; full text read 2026-12-07 from the repository copy, the publisher's page
+    not being accessible to an ordinary request).
