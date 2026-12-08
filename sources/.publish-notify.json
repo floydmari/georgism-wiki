@@ -3413,6 +3413,22 @@
       "action": "updated",
       "published_at": "2026-12-07T19:12:58.000Z",
       "notified": false
+    },
+    {
+      "slug": "unearned-increment",
+      "title": "Unearned Increment",
+      "url": "https://www.progress.org/wiki/unearned-increment/",
+      "category": "concepts",
+      "tags": [
+        "unearned-increment",
+        "economic-rent",
+        "georgism",
+        "land-value-tax",
+        "john-stuart-mill"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-08T19:15:18.000Z",
+      "notified": false
     }
   ]
 }
