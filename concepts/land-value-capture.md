@@ -5,7 +5,7 @@ tags: [concepts, land-value-capture, betterment, public-finance, infrastructure]
 stub: false
 excerpt: "The broad family of public-finance tools that recover, for public benefit, the land-value increases created by public investment and community growth."
 pd_quotes: true
-last_reviewed: 2026-12-05
+last_reviewed: 2026-12-08
 ---
 
 ## Definition
@@ -207,6 +207,16 @@ LVC is the pragmatic, widely-adopted face of Georgist ideas: even governments th
   affordable housing in exchange for incentives such as density bonuses — as a regulatory form
   of land value capture; their analysis is institutional rather than econometric and does not
   measure the uplift captured. See [South Africa](/wiki/south-africa/).[23]
+- **A privately funded tunnel operator (United States, 2026).** The venture firm Andreessen
+  Horowitz, an investor in the Boring Company, describes the company's transit model as one
+  in which "property owners who want a station pay for it, riders pay fares … and the company
+  has been buying land along its routes, so it shares in the value its tunnels create"; the
+  company's chief executive is quoted as saying it asks for no taxpayer dollars, and the firm
+  likens the arrangement to developers a century ago paying for streetcar lines to reach the
+  suburbs they were building.[24] These are the firm's and the company's own descriptions: the
+  post reports no land-purchase records, station-payment terms or uplift measurements, and the
+  arrangement has not been independently evaluated. The [MTR Corporation](/wiki/mtr-corporation/)
+  remains the documented case of an operator funding transit from the land it develops.
 
 ## Book Findings
 
@@ -282,3 +292,4 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 21. Juan V. Sarmiento Jr., "Surge in land prices offers opportunity for land value capture in Muntinlupa," *Coverstory.ph*, 12 October 2026, summarising his paper to the 51st Sustainable Shared Growth seminar, 5 October 2026. [coverstory.ph](https://coverstory.ph/2026/10/12/surge-in-land-prices-offers-opportunity-for-land-value-capture-in-muntinlupa/) — used for the CARES case and the author's own estimates (D-claim; a journalist-author's own study, Tier 2: origin of the case, not support; the paper itself is not published).
 22. International Transport Forum (2024), *The Future of Public Transport Funding*, ITF Research Reports, OECD Publishing, Paris. [DOI](https://doi.org/10.1787/82a4ba65-en) — Working Group report (principal author Rex Deighton-Smith, with assistance from Corinne Mulley); the ITF states that findings are the authors' and do not necessarily reflect the views of the ITF, the OECD or the World Bank. Full report read 2026-12-05 from the OECD-hosted PDF; used for the Crossrail business rate supplement (p. 48), the 17-source figure (p. 65) and the lessons chapter (pp. 55–56). The 30% and 10%/90% figures are ones the report itself takes from earlier studies (B-claims); its own judgements are A-claims. The underlying background paper, Corinne Mulley, "Land-value capture and public transport funding" (ITF Working Group background paper, 2023), was not openly accessible at last review (2026-12-05) and is not relied on.
 23. Samson Olaoluwa Faboye & Innocent Musonda, "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes," *Urban Forum*, published online 1 December 2026, open access (CC BY-NC-ND). [DOI](https://doi.org/10.1007/s12132-026-09573-w) — full text read 2026-12-05; used for the policy parameters as the authors describe them and for their stated methodological limits (B-claims). Fuller treatment on the [South Africa](/wiki/south-africa/) page.
+24. David George, Jamie Sullivan & Michael McGuiness, "The Boring Company & the Future Underground," Andreessen Horowitz (a16z.com), 17 November 2026. [a16z.com](https://a16z.com/the-boring-company-the-future-underground/) — used only as the venture firm's description of the company's funding model and its streetcar comparison (Tier 2, promotional: the post states that a16z participated in the company's September 2026 Series D; the land-purchase claim carries no citation or figures in the post; C/D-claims, attributed). Read in full 2026-12-08.

@@ -1,0 +1,100 @@
+[
+ {
+  "url": "https://a16z.com/the-boring-company-the-future-underground/",
+  "title": "The Boring Company & the Future Underground",
+  "authors": [
+   "David George (general partner at Andreessen Horowitz, leads the Growth investing team)",
+   "Jamie Sullivan (partner on the Growth investing team)",
+   "Michael McGuiness (writer on the New Media team at a16z)"
+  ],
+  "date": "Posted November 17, 2026 (byline block; Growth section of the a16z site)",
+  "access": {
+   "requests": "3 total: 1 to the item URL (200 text/html; charset=utf-8), 2 to Tier-1-candidate primaries linked from the post (boringcompany.com LVCC Loop page 200 text/html; boringcompany.com Series D page 200 text/html). No refusals, no retries.",
+   "saved": [
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/boring.html (303,273 bytes)",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/boring.txt (67,577 chars extracted by /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/tools/extract.py; link list in boring.txt.links)",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/lvcc/page.html and /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/lvcc.txt (1,258 chars)",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/seriesd/page.html and /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08/fetched/seriesd.txt (7,500 chars)"
+   ],
+   "investment_disclosure": "The post itself discloses the investment only in passing, in the body text: \"In September, the company announced a $3 billion Series D at a $23 billion valuation, which a16z participated in.\" It carries no separate disclosure box. The standard site footer says views are those of the individual personnel and not of the firm and that portfolio companies mentioned are not representative of all investments. The company's own Series D page (dated September 9, 2026) lists \"A16Z\" among key investors in the round (independent confirmation of the stake). Footer of Series D page and a16z page both saved."
+  },
+  "tier_judgement": "Tier 2, promotional. Authored by a growth-equity partner and partner at a firm that took part in the company's $3B Series D, plus a firm staff writer. It is a venture-firm publication about a portfolio company, so it is an origin/proponent source for the firm's description of the company, never support. Almost all quoted material is the company's CEO Steve Davis (Tier 3, own ventures: usable only for the company's own statements and plans). The land-purchase and station-payment claims carry no citation or link in the post.",
+  "post_summary": "A long profile of the Boring Company and CEO Steve Davis. It opens with Davis's wish to commute Washington-Las Vegas in half an hour, via hyperloop, and says tunnelling cost is the obstacle; the company claims it has cut cost below $10 million a mile. It profiles Davis (SpaceX, an economics PhD, a yogurt shop and a bar), then recounts the company's founding from Musk's 2016 traffic tweet, the first machine Godot, the Hawthorne test tunnel, the spin-out from SpaceX, and Musk's step-by-step engineering method. It covers failed or stalled bids (Chicago, Washington-Baltimore, Los Angeles) and the Las Vegas Convention Center Loop (about $52.5 million, the company bearing risk). A paragraph on small cheap stations says owners who want a station pay for it. A single business-model paragraph says property owners pay for stations, riders pay fares, the company buys land along routes, and developers paid for streetcar lines a century ago. It then covers the Prufrock machine and Bastrop factory, Nashville, Dubai, the Series D with a16z participation, autonomy, safety, and a future of tunnels lowering rents by shortening commutes.",
+  "existing_coverage": {
+   "boring_company": "None. No page in concepts/, places/, research/, people/, organizations/, narratives/, events/ or the digest mentions the Boring Company, Musk, a16z or Andreessen (grep hits for 'boring' are the ordinary word).",
+   "developer_built_streetcar_precedent": "Not covered. 'streetcar' appears only on people/tom-l-johnson.md (Johnson's own trolley monopoly and the 3-cent fare, per Gaffney). No coverage of Huntington, Pacific Electric, interurbans, or Sam Bass Warner's Streetcar Suburbs; the 'Huntington' hit on people/charles-albro-barker.md is unrelated to transit.",
+   "rail_plus_property": "Covered: organizations/mtr-corporation.md (stub, last_reviewed 2026-10-29; sources 1-5, Source 1 Ryan-Collins/Lloyd/Macfarlane 2017, Source 2 IDOS Jauregui-Fung, Source 3 MTR annual report), places/hong-kong.md section 'Rail Finance: The MTR Rail + Property model' (line 22), research/cib-land-value-capture-study.md, people/andrew-purves.md, concepts/public-investment-capitalizes-into-land (linked).",
+   "anchor_page": "concepts/land-value-capture.md: ## Instruments (lines 15-33, list of 7 bullets, none about private-developer or operator-owned land), ## Recent Case Studies and Critiques (2025-26) (line 39; last bullet is Johannesburg inclusionary housing, ends line 209, cites [23]); ## Sources ends at 23 (Faboye & Musonda)."
+  },
+  "novelty_assessment": "Low as a source, modest as a prompt. Land value capture by the transit builder itself is already covered via MTR (the strongest, Tier-1-sourced example). The post adds only: (a) one company claim that a private tunnel operator buys land along routes and that station hosts pay for stations, with no figures, no contracts and no land-purchase details; (b) a one-sentence, unsourced nod to developer-built streetcars. The streetcar-suburb precedent is the genuinely missing, encyclopedic item, but it should be sourced to a historian (candidates: Sam Bass Warner Jr., Streetcar Suburbs: The Process of Growth in Boston, 1870-1900, Harvard/MIT Press 1962; Robert Fogelson, The Fragmented Metropolis: Los Angeles 1850-1930, Harvard 1967, on Huntington and Pacific Electric; Fred Bunnell/Kenneth Jackson, Crabgrass Frontier, Oxford 1985; Mason Gaffney is already in the wiki and may discuss streetcar-era land gains), not to the post. Nothing in the post shows that the company captures value; no revenue from land, no land acquisition records, no outcome data. The post also includes a rent-reduction claim (cheap tunnels make affordable far land 'near everything') that is Davis's opinion.",
+  "recommendation": "ENRICH concepts/land-value-capture.md with a minimal attributed bullet under '## Recent Case Studies and Critiques (2025-26)' as source 24, tagged as a company's self-description, only if the editor wants a private-operator example; otherwise DEFER the page edit and open a backlog item for the streetcar precedent from Warner/Fogelson. My recommendation is the narrow ENRICH: the item is a legitimate, openly accessible origin of a claim in the discussion channel, it is the only treatment of privately funded transit in the corpus, and the draft below states only what the firm and CEO say, with the investment tie disclosed in Sources. The post must not be cited for any statement that the model works or captures value, must not appear in a lead, and the streetcar sentence must not be sourced to it as history. Neither Tier 1-candidate primary found (the company's own pages) supports the funding-model claim: the LVCC Loop page gives a firm-fixed price of about $47 million with no land or station-payment terms, and the Series D page lists a16z as an investor. A genuine Tier 1 primary (the LVCC/LVCVA contract and board minutes, Clark County or Nashville agreements, or land-purchase deeds) has not been located and would upgrade the claim; absent that, the claim stays an attributed description.",
+  "proposed_edits": [
+   {
+    "page": "concepts/land-value-capture.md",
+    "section": "## Recent Case Studies and Critiques (2025-26) (new final bullet, after the Johannesburg bullet, before ## Book Findings)",
+    "next_source_number": 24,
+    "draft": "- **A privately funded tunnel operator (Las Vegas, 2026).** The venture firm Andreessen Horowitz, an investor in the Boring Company, describes the company's transit model as one in which property owners that want a station pay for it, riders pay fares, and the company buys land along its routes so that it shares in the value its tunnels create. The company's chief executive says it asks for no taxpayer dollars. These are the firm's and the company's own descriptions; no land-purchase records or uplift measurements are reported, and the arrangement is not independently evaluated.[24]",
+    "draft_word_count": "approx. 95",
+    "locators": {
+     "venture firm describes ... property owners pay, riders pay fares, company buys land": "boring.txt, business-model paragraph beginning 'The business model was another area of innovation' (line 356 of the extract)",
+     "no taxpayer dollars": "same paragraph, Davis quote",
+     "investor": "boring.txt line 428 'which a16z participated in'; boringcompany.com/series-d lists A16Z among investors",
+     "no records or evaluation": "absence statement; verifiable from the full text: no figures or citation in the post for land purchases"
+    },
+    "source_entry": "24. David George, Jamie Sullivan & Michael McGuiness, \"The Boring Company & the Future Underground,\" Andreessen Horowitz (a16z.com), 17 November 2026 — cited as the venture firm's description of the company's funding model (Tier 2, promotional; a16z participated in the company's Series D, stated in the post); the post cites no source for the land-purchase claim. Accessed 8 December 2026.",
+    "notes": "Do not add the streetcar sentence from this post. If the streetcar precedent is added later, source it to Warner (1962) or Fogelson (1967) and anchor it as a new ## Instruments-adjacent sentence or under organizations/mtr-corporation.md See Also as a contrast; MTR is the Tier 1-sourced rail-plus-property exemplar."
+   }
+  ],
+  "verified_quotes": [
+   {
+    "text": "Property owners who want a station pay for it, riders pay fares that run about half the price of a rideshare or less, and the company has been buying land along its routes, so it shares in the value its tunnels create.",
+    "locator": "boring.txt, business-model paragraph, line 356; the paragraph beginning 'The business model was another area of innovation')"
+   },
+   {
+    "text": "“We don’t ask for any taxpayer dollars,” Davis says",
+    "locator": "same paragraph, line 356"
+   },
+   {
+    "text": "It’s also an old idea. Developers did something similar more than a century ago, paying for streetcar lines to reach the neighborhoods they were building as people moved to the suburbs.",
+    "locator": "same paragraph, line 356"
+   },
+   {
+    "text": "A new transit line makes the land around its stations more valuable, but in most American cities, taxpayers pay to build it, fares cover only part of the cost to run it, and the property owners who gain the most usually don’t pay anything extra.",
+    "locator": "same paragraph, line 356"
+   },
+   {
+    "text": "Almost anyone who is being rational will say, of course, clip my property,",
+    "locator": "station-economics paragraph, line 350"
+   },
+   {
+    "text": "In September, the company announced a $3 billion Series D at a $23 billion valuation, which a16z participated in.",
+    "locator": "boring.txt line 428 (end of the Nashville/Dubai section)"
+   },
+   {
+    "text": "Views expressed in “posts” (including podcasts, videos, and social media) are those of the individual a16z personnel quoted therein and are not the views of a16z Capital Management",
+    "locator": "boring.txt line 658 (site footer disclaimer)"
+   }
+  ],
+  "tier1_primaries_found": [
+   "None that supports the funding-model claim. Linked official pages (Tier 3 company statements, fetched): boringcompany.com/projects/las-vegas-convention-center-loop (states about $47 million firm-fixed price, 1.7 miles, 3 stations, opened April 2021; no land purchase or station-payment terms) and boringcompany.com/series-d (September 9, 2026; $3B at $23B valuation; lists A16Z among investors).",
+   "Linked but not fetched: transportation.gov Nashville briefing (cost of about $200 million for the first phase; Tier 1 for that cost claim only) and a Las Vegas Sun 2019 article (journalism).",
+   "Documents to look for in a later pass: LVCVA board minutes/contract for the LVCC Loop (2019); Clark County approvals for Vegas Loop stations; Tennessee agreement for Music City Loop."
+  ],
+  "scanner_premise_errors": [
+   "The post never uses the phrase 'land value capture' or any equivalent technical term; the characterisation is the submitter's. The post says only that the company 'shares in the value its tunnels create'.",
+   "The submitter says the post 'notes the century-old precedent of developers paying for streetcar lines': accurate but it is a single unsourced sentence, with no names, places or figures.",
+   "'Property owners who want a station pay for it' is stated as the model in the business-model paragraph, but the station-economics paragraph shows only that a few resort/restaurant customers pay for stations and that the tunnel must pass under the property first; the post gives no payment terms.",
+   "The post's own figures disagree with its linked company page: text says Boring offered the LVCC job for about $52.5 million (linked to a 2019 Las Vegas Sun article), while the linked Boring page says about $47 million firm-fixed price (the original three-station system).",
+   "Submitter context omits that a16z invested in the company; the post mentions this in a single sentence far from the funding-model paragraph.",
+   "The 'URL verified live (HTTP 200)' claim holds (200 text/html)."
+  ],
+  "backlog_leads": [
+   "Sam Bass Warner Jr., Streetcar Suburbs (1962): developer/streetcar link; check what the wiki can cite openly.",
+   "Robert Fogelson, The Fragmented Metropolis (1967): Huntington, Pacific Electric, real-estate-driven interurbans in Los Angeles.",
+   "LVCVA 2019 agreement and board minutes for the LVCC Loop (public authority primary); LVCVA/Clark County documents on Vegas Loop stations.",
+   "Boring Company land acquisitions along routes (county recorder / news reporting) to test the 'buys land along routes' claim.",
+   "Expand organizations/mtr-corporation.md (currently a stub) to give the rail-plus-property contrast a firmer base before adding private-operator examples.",
+   "Ask the submitter (Floyd) whether he wants the example for the wiki or for the learning channel only; the post has little LVT content (no tax, rent theory, or site-value measure)."
+  ]
+ }
+]

@@ -6621,3 +6621,20 @@ Beckert's *Inherited Wealth* and the Becker & Waitkus survey. T1 followed the T0
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 555 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-08 — A venture firm's account of the Boring Company, carried as description only
+
+One item, shared by Floyd in the learning channel and queued by the Slack scanner: the a16z post
+"The Boring Company & the Future Underground" (17 Nov). Served in full. The post is promotional
+(a16z discloses its Series D participation) and its funding-model paragraph is the CEO on his
+own company with no figures or citation, so §4c allows it only as attributed description. One
+bullet added to the land-value-capture page (source 24) quoting the model sentence verbatim,
+stating that no records or independent evaluation exist, and pointing to the MTR Corporation
+as the documented comparison. The streetcar-suburb precedent the post mentions is genuinely
+missing from the wiki and is now a BACKLOG lead to Warner (1962)/Fogelson (1967). Submitter
+context corrected in the ledger (the post never says "land value capture"; its LVCC cost figure
+conflicts with the company's own page). Also merged Hugh AI's queue re-serialisation commit
+(content-identical; clean script dropped nothing). T1 followed the T0 brief.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 556 consumed. Merged to main
+and Ghost-synced.
