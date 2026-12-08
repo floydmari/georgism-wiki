@@ -2,7 +2,7 @@
 category: concepts
 excerpt: The rise in land value that comes not from the owner's effort but from the
   growth of the surrounding community and public investment.
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-08
 pd_quotes: true
 sources:
 - mill-1848
@@ -23,7 +23,7 @@ The **unearned increment** is the increase in the value of land that arises not 
 
 The concept's classical statement in political economy is **John Stuart Mill**'s, in his *Principles of Political Economy* (1848): landlords, he wrote, "grow richer, as it were, in their sleep, without working, risking, or economizing," and it would be "no violation of the principles on which private property is grounded" for the state to appropriate that passive gain rather than "allowing it to become an unearned appendage to the riches of a particular class."[1] Mill's own proposal was deliberately prospective, exempting everything already capitalized into land's present value: "The first step should be a valuation of all the land in the country. The present value of all land should be exempt from the tax; but after an interval had elapsed, during which society had increased in population and capital, a rough estimate might be made of the spontaneous increase which had accrued to rent since the valuation was made."[1] He recorded, rather than dismissed, the strongest objection to his own plan: "It is urged against this plan that, if the Government take for itself the increase from rent, it should also make compensation for loss arising from declining rents, whenever there happens to be any readjustment of values in land."[1]
 
-(A note on terminology: the exact two-word phrase "unearned increment" does not appear in Mill's own prose in the *Principles* text held on this wiki — his own wording in this passage is "unearned appendage," and his 1871 Land Tenure Reform Association Programme, which he wrote and which the wiki also holds in full, uses "unearned increase." See [John Stuart Mill](/wiki/john-stuart-mill/) for the primary-source detail. The two-word phrase was in common use within a few decades — J. Laurence Laughlin's 1885 study-question edition of the *Principles* already treats "the unearned increment in the value of land" as settled terminology — and it is that later-standardized term the rest of this page and wiki use.)
+(A note on terminology: the exact two-word phrase "unearned increment" does not appear in Mill's own prose in the *Principles* — his own wording in this passage is "unearned appendage," and his 1871 Land Tenure Reform Association Programme, which he wrote, uses "unearned increase." See [John Stuart Mill](/wiki/john-stuart-mill/) for the primary-source detail. The two-word phrase was in common use within a few decades — J. Laurence Laughlin's 1885 study-question edition of the *Principles* already treats "the unearned increment in the value of land" as settled terminology — and it is that later-standardized term that is used throughout.)
 
 ## The Mechanism
 
@@ -36,6 +36,8 @@ Henry George made the unearned increment the centrepiece of his analysis in *Pro
 If the unearned increment is not earned by the landowner, the argument runs, it belongs to the community that created it. A land value tax is the mechanism by which this socially created value is returned to its social origin. The tax does not punish any productive activity; it merely prevents the private capture of a windfall that the community itself generated.
 
 Winston Churchill made the memorable version of this argument at Edinburgh on 17 July 1909: "Roads are made, streets are made, railway services are improved... water is brought from reservoirs a hundred miles off in the mountains — and all the while the landlord sits still." Every one of those improvements, he continued, is effected by the labour and cost of other people; the land monopolist contributes to none of them, "and yet by every one of them the value of his land is sensibly enhanced."[2]
+
+Contemporary planning scholarship treats the boundary itself as contested. Enrique R. Silva, in a 2026 chapter of *The Routledge Companion to Urban Planning*, draws on Henry George, land value capture and Katharina Pistor's account of the legal "code" of capital to trace how public actions such as infrastructure investment and zoning create land-value increases that are privately appropriated despite being socially produced; he argues that the classification and recovery of these increments as earned or unearned involve philosophical, legal and technical indeterminacies that complicate redistribution, but that strengthening the public sector's ability to claim and reinvest unearned increments through land value capture is essential for financing infrastructure and fostering inclusive urban development in rapidly growing cities.[7]
 
 ## Gaffney: The Income Tax as a Captured Rent Tax
 
@@ -114,7 +116,8 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 - [Commoners (Neeson)](/wiki/commoners-neeson/) — enclosure as creation of unearned increment
 - [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/) — Howard's "collectively-earned increment"
 - [Gaffney (1991): "Capital" Gains and the Future of Free Enterprise](/wiki/gaffney-capital-gains-free-enterprise/) — the Georgist-origins history of the U.S. income tax and a catalogue of how the unearned increment escapes taxation in practice
-- [Gaffney: The Benefits of Farm Programs](/wiki/gaffney-benefits-farm-programs/) — an agricultural case study of unearned-increment capture (price supports and subsidies landing on farmland owners) predating the wiki's urban capitalization literature by decades
+- [Pistor: The Code of Capital](/wiki/pistor-code-of-capital/) — law as the mechanism that decides who holds the increment
+- [Gaffney: The Benefits of Farm Programs](/wiki/gaffney-benefits-farm-programs/) — an agricultural case study of unearned-increment capture (price supports and subsidies landing on farmland owners) predating the urban capitalization literature by decades
 
 ## Sources
 
@@ -130,7 +133,7 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
    people/john-stuart-mill.md, had dropped (fixed there the same day). See
    [John Stuart Mill](/wiki/john-stuart-mill/) and [research/mill-principles-land.md](/wiki/mill-principles-land/)
    for the fuller citation record.
-2. Winston Churchill, speech at the King's Theatre, Edinburgh, 17 July 1909 (the [People's Budget](/wiki/1909-peoples-budget/) campaign) — used for the quoted passages, corrected 2026-07-18 against this wiki's hosted full text: [The Mother of All Monopolies](/wiki/churchill-mother-of-monopolies-1909/) (A-claim; quotes ≤50 words each).
+2. Winston Churchill, speech at the King's Theatre, Edinburgh, 17 July 1909 (the [People's Budget](/wiki/1909-peoples-budget/) campaign) — used for the quoted passages, corrected 2026-07-18 against the full text: [The Mother of All Monopolies](/wiki/churchill-mother-of-monopolies-1909/) (A-claim; quotes ≤50 words each).
 3. Henry George (1879), *Progress and Poverty* — used for the Georgist radicalization of Mill's idea (A-claim). [wiki summary](/wiki/progress-and-poverty/)
 4. J. M. Neeson, *Commoners* (Cambridge University Press, 1993), Ch. 1 — used for the enclosure-as-unearned-increment account (D-claim). [Book page](/wiki/commoners-neeson/)
 5. Ebenezer Howard, *Garden Cities of To-morrow* (London: Swan Sonnenschein, 1902), Ch. II — used for the "collectively-earned increment" formulation (C-claim). [Book page](/wiki/garden-cities-of-to-morrow/)
@@ -139,3 +142,4 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
    unearned-increment tax-avoidance mechanisms (A/D-claim mix; attributed advocacy
    essay). [wiki summary](/wiki/gaffney-capital-gains-free-enterprise/) ·
    [PDF](https://masongaffney.org/workpapers/Capital_Gains_and_Future_of_Free_Enterprise.pdf)
+7. Enrique R. Silva, "Increments Earned/Unearned: Implications for Fiscally Sustainable and Equitable Urban Development," ch. 37 in *The Routledge Companion to Urban Planning* (London: Routledge, 1 December 2026), pp. 345–355. [DOI](https://doi.org/10.4324/9781003404910-37) — used for the attributed summary of the chapter's argument (B-claim; academic reference volume; the author's institutional affiliation is not stated in the open records). Full text not openly accessible at last review (2026-12-08); the summary rests on the publisher's abstract, so no page-level claim is made.

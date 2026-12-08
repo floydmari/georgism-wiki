@@ -6638,3 +6638,24 @@ conflicts with the company's own page). Also merged Hugh AI's queue re-serialisa
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 556 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-08 (evening) — Silva's earned/unearned chapter from its abstract; Hou preprint deferred
+
+Two scanner items (12:04 UTC). (1) Enrique R. Silva, "Increments Earned/Unearned", *Routledge
+Companion to Urban Planning* (1 Dec): the publisher landing page served its abstract openly
+(OpenAlex identical; Crossref none, contrary to the scanner), chapter closed. Following the
+Schleicher/Dawson/Kang precedent for abstract-level attributed summaries of published academic
+work, one paragraph appended to the unearned-increment page's Policy Implications (source 7),
+with the abstract-only basis in the Sources note and a See Also link to the Pistor page. The
+author's Lincoln Institute affiliation appears in no open record and is not stated. §4b
+cleanups in the page's Mill terminology note ("held on this wiki", "the wiki also holds in
+full", "the rest of this page and wiki use"). (2) Yilin Hou's SURFACE preprint on assessment
+regressivity: the repository returned an empty 202 to the one allowed request; abstract only
+via DataCite. T0 proposed an abstract-level paragraph on the mass-appraisal page; T1 overrode to
+DEFER — an unrefereed, uncited preprint known only by an abstract that "takes neither side"
+gives nothing encyclopedic yet, consistent with the Collins and Zhang & Zhu deferrals. BACKLOG
+SOURCE-BLOCKED for the CC BY PDF, with a note that it bears on the Berry sentence. Scanner
+premise errors recorded (Crossref abstract; "open record"; "Tier 2" for a Tier 1 author).
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 558 consumed. Merged to main
+and Ghost-synced.

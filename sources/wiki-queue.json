@@ -1,26 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://doi.org/10.4324/9781003404910-37",
-      "title": "Increments Earned/Unearned",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: new book chapter in The Routledge Companion to Urban Planning (Routledge, published 1 Dec 2026), Crossref-verified. Author Enrique R. Silva is Chief Program Officer at the Lincoln Institute of Land Policy (affiliation verified via Lincoln Institute course bio). Chapter examines the contested notion of earned vs unearned increments in property values — Henry George, land value capture, and Katharina Pistor's legal code of capital. Core wiki theme (unearned increment, LVC), Tier 2. Verified absent 12-08: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (Silva/chapter-title/ISBN needles 0 hits). Enriches concepts/unearned-increment.md and concepts/land-value-capture.md.",
-      "context": "Increments Earned/Unearned — Enrique R. Silva, chapter in The Routledge Companion to Urban Planning, Routledge, published 1 December 2026 (Crossref book-chapter record, ISBN 9781003404910, 0 citations; OpenAlex confirms). Silva is Chief Program Officer / Director of International Initiatives at the Lincoln Institute of Land Policy, teaches urban governance at Harvard GSD, and was previously assistant professor of city planning at Boston University (affiliation verified via web search 2026-12-08). Abstract: examines earned vs unearned increments in property values and their implications for fiscally sustainable and equitable cities, drawing on Henry George, land value capture (LVC) and Katharina Pistor's theory of the legal code of capital; traces how public actions like infrastructure investment and zoning create value. DOI resolves to the Routledge/T&F landing page (abstract available there and in the scan snippet). Queued under its scan-URL DOI form, byte for byte from the scan JSON.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-08T12:04:58.128169+00:00",
-      "reported": false
-    },
-    {
-      "url": "https://doi.org/10.14305/gsdmsa.21500",
-      "title": "A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: new working-paper preprint in the Syracuse University Libraries repository, published 19 Nov 2026. Sole author Yilin Hou (Syracuse University) — a property-tax scholar already wiki-cited for two DIFFERENT works (China LVT simulation; Philadelphia incidence WP), so no-dedup-by-author applies: this is a new work. Theme-based meta-analysis theorizing the contributors to estimated regressivity (vertical inequity) in property assessment. Serves the property-tax assessment/equity cluster, Tier 2. Verified absent 12-08: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (title/repository needles 0 hits; prior Hou mentions are only the two other works).",
-      "context": "A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis — Yilin Hou (Syracuse University). Working-paper preprint, Syracuse University Libraries institutional repository, published 19 November 2026, DataCite resource type Working Paper, 0 citations. Repository DOI: Crossref 404; resolved via DataCite and OpenAlex (preprint, exact title match) on 2026-12-08. Abstract: inequity in property taxation has been a research focus since the 1960s; the causes of vertical inequity remain a puzzle; the latest research with large datasets provides evidence of regressivity in value assessment, and the paper builds a theory of its contributors from a theme-based meta-analysis. Hou co-authored research/hou-kumhof-shao-china-lvt-simulation.md and research/ding-hou-zhang-philadelphia-property-tax-incidence.md — different works, new-work rule applies. DOI resolves to the open repository record. Queued under its scan-URL DOI form, byte for byte from the scan JSON.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-08T12:04:58.128169+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7011,6 +6990,34 @@
       "wiki_page": "concepts/land-value-capture.md",
       "triage_date": "2026-12-08",
       "notes": "Post served in full on one request (17 Nov 2026; authors David George, Jamie Sullivan, Michael McGuiness of a16z; the post discloses a16z's participation in the company's $3bn Series D). Tier 2 promotional source; nearly all funding-model content is the CEO describing his own company, with no citation or figures for the land purchases. Carried as one attributed bullet on the land-value-capture page (source 24) quoting the funding-model sentence verbatim, with the absence of records or independent evaluation stated and the MTR Corporation named as the documented comparison. Submitter-context corrections: the post never uses the term 'land value capture'; the streetcar precedent is one unsourced sentence (BACKLOG lead to source it to Warner 1962 / Fogelson 1967); the post's $52.5m LVCC Loop figure differs from the company's own page (~$47m firm-fixed price), neither figure used. No Tier 1 primary found for the funding model; LVCVA contract/board minutes left as a lead. T1 followed the T0 narrow-ENRICH recommendation (shared by the owner as an example)."
+    },
+    {
+      "url": "https://doi.org/10.4324/9781003404910-37",
+      "title": "Increments Earned/Unearned",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new book chapter in The Routledge Companion to Urban Planning (Routledge, published 1 Dec 2026), Crossref-verified. Author Enrique R. Silva is Chief Program Officer at the Lincoln Institute of Land Policy (affiliation verified via Lincoln Institute course bio). Chapter examines the contested notion of earned vs unearned increments in property values — Henry George, land value capture, and Katharina Pistor's legal code of capital. Core wiki theme (unearned increment, LVC), Tier 2. Verified absent 12-08: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (Silva/chapter-title/ISBN needles 0 hits). Enriches concepts/unearned-increment.md and concepts/land-value-capture.md.",
+      "context": "Increments Earned/Unearned — Enrique R. Silva, chapter in The Routledge Companion to Urban Planning, Routledge, published 1 December 2026 (Crossref book-chapter record, ISBN 9781003404910, 0 citations; OpenAlex confirms). Silva is Chief Program Officer / Director of International Initiatives at the Lincoln Institute of Land Policy, teaches urban governance at Harvard GSD, and was previously assistant professor of city planning at Boston University (affiliation verified via web search 2026-12-08). Abstract: examines earned vs unearned increments in property values and their implications for fiscally sustainable and equitable cities, drawing on Henry George, land value capture (LVC) and Katharina Pistor's theory of the legal code of capital; traces how public actions like infrastructure investment and zoning create value. DOI resolves to the Routledge/T&F landing page (abstract available there and in the scan snippet). Queued under its scan-URL DOI form, byte for byte from the scan JSON.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-08T12:04:58.128169+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "concepts/unearned-increment.md",
+      "triage_date": "2026-12-08",
+      "notes": "DOI redirected to the Taylor & Francis landing page (200), which carries the chapter abstract in its meta tags; OpenAlex carries the same abstract; Crossref has none (scanner's Crossref-abstract hint wrong). Chapter is closed access and the PDF was not requested. Abstract-level attributed paragraph appended to the unearned-increment page's Policy Implications (source 7), with a See Also link to the Pistor page; Sources note states the abstract-only basis. Author affiliation (Lincoln Institute, per scanner) appears in no open record and is not stated on the page. Also removed three self-references from the page's Mill terminology note. BACKLOG LEAD to read the full chapter if an open copy appears."
+    },
+    {
+      "url": "https://doi.org/10.14305/gsdmsa.21500",
+      "title": "A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new working-paper preprint in the Syracuse University Libraries repository, published 19 Nov 2026. Sole author Yilin Hou (Syracuse University) — a property-tax scholar already wiki-cited for two DIFFERENT works (China LVT simulation; Philadelphia incidence WP), so no-dedup-by-author applies: this is a new work. Theme-based meta-analysis theorizing the contributors to estimated regressivity (vertical inequity) in property assessment. Serves the property-tax assessment/equity cluster, Tier 2. Verified absent 12-08: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (title/repository needles 0 hits; prior Hou mentions are only the two other works).",
+      "context": "A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis — Yilin Hou (Syracuse University). Working-paper preprint, Syracuse University Libraries institutional repository, published 19 November 2026, DataCite resource type Working Paper, 0 citations. Repository DOI: Crossref 404; resolved via DataCite and OpenAlex (preprint, exact title match) on 2026-12-08. Abstract: inequity in property taxation has been a research focus since the 1960s; the causes of vertical inequity remain a puzzle; the latest research with large datasets provides evidence of regressivity in value assessment, and the paper builds a theory of its contributors from a theme-based meta-analysis. Hou co-authored research/hou-kumhof-shao-china-lvt-simulation.md and research/ding-hou-zhang-philadelphia-property-tax-incidence.md — different works, new-work rule applies. DOI resolves to the open repository record. Queued under its scan-URL DOI form, byte for byte from the scan JSON.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-08T12:04:58.128169+00:00",
+      "reported": false,
+      "verdict": "rejected",
+      "wiki_page": "",
+      "triage_date": "2026-12-08",
+      "notes": "deferred 2026-12-08 — the DOI redirected to surface.syr.edu/record/21500, which returned HTTP 202 with an empty body to the one ordinary request (not retried); DataCite (200) gives the abstract and shows a CC BY 4.0 PDF of 1.1 MB but no URL, and OpenAlex has no pdf_url. Only the abstract is in hand, and the paper is an unrefereed, uncited preprint whose abstract says it 'takes neither side of the debate' and dissects regressivity findings; nothing substantive enough for page text. T0 recommended an abstract-level paragraph on concepts/mass-appraisal-methods.md; T1 overrode to DEFER, consistent with earlier abstract-only preprints (Collins; Zhang & Zhu). The author is Tier 1 (scanner's 'Tier 2' confused the document's status with the author). BACKLOG SOURCE-BLOCKED for the PDF."
     }
   ],
   "last_updated": "2026-12-08T12:04:58.128169+00:00",

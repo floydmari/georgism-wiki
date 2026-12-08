@@ -1,0 +1,156 @@
+[
+ {
+  "url": "https://doi.org/10.4324/9781003404910-37",
+  "title": "Increments Earned/Unearned (subtitle on landing page: Implications for Fiscally Sustainable and Equitable Urban Development)",
+  "authors": "Enrique R. Silva (sole author; Crossref and OpenAlex list no affiliation)",
+  "venue_date": "The Routledge Companion to Urban Planning (Routledge, London; ISBN 9781003404910, electronic), chapter 37, pp. 345-355; published 1 Dec 2026; 0 citations, 0 references deposited",
+  "access": {
+   "outcome": "ABSTRACT ONLY (publisher landing page and OpenAlex, identical text). No full text; chapter closed access.",
+   "requests": [
+    "1. https://doi.org/10.4324/9781003404910-37 -> 200 text/html; charset=UTF-8, redirected to https://www.taylorfrancis.com/chapters/edit/10.4324/9781003404910-37/increments-earned-unearned-enrique-silva. Saved fetched/silva_landing.html. No challenge or cookie wall to the HTML; page carries citation_* meta tags including the abstract. The chapter PDF URL advertised in the meta tags was NOT requested (access policy: single request to the site).",
+    "2. https://api.crossref.org/works/10.4324/9781003404910-37 -> 200 application/json; saved fetched/silva_crossref.json. Metadata only: no abstract field, empty author affiliation, 0 references, ORCID present.",
+    "3. https://api.openalex.org/works/doi:10.4324/9781003404910-37 -> 200 application/json; saved fetched/silva_openalex.json. is_oa false / oa_status closed, no repository full text, no institutions on author; carries the abstract (inverted index) identical to the landing page.",
+    "4. Lincoln Institute (lincolninst.edu): NOT requested. Neither the landing page (no lincolninst link) nor OpenAlex points to a related Silva essay or working paper; policy allows a request only where a record points to one."
+   ],
+   "saved": [
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/silva_landing.html",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/silva_crossref.json",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/silva_openalex.json"
+   ],
+   "abstract_source": "T&F landing page meta tag citation_abstract (matches OpenAlex abstract)",
+   "abstract_exact": "This chapter examines the contested notion of “earned” versus “unearned” increments in property values and its implications for building fiscally sustainable and equitable cities. Drawing on the ideas of Henry George, the concept of land value capture (LVC), and Katharina Pistor's theory of the legal “code” of capital, it traces how public actions like infrastructure investment and zoning decisions create land value increases that are often privately appropriated despite being socially produced. The chapter explores the philosophical, legal, and technical indeterminacies surrounding the classification and recovery of these increments as earned/unearned, showing how they complicate efforts to equitably redistribute land-based wealth. It argues that strengthening the public sector's ability to claim and reinvest unearned increments through LVC is essential for financing infrastructure, addressing inequality, and fostering inclusive urban development in rapidly growing cities."
+  },
+  "tier_judgement": "Plausibly Tier 1 (institutional/academic), with one caveat. For: a chapter in a Routledge Companion (an edited, publisher-curated scholarly reference volume) is academic venue; the topic (earned/unearned increments, LVC) is the Lincoln Institute's core field, and the scanner reports Silva as a Lincoln Institute senior officer and Harvard GSD instructor, which fits a standing-body author. Caveat: the open records fetched (Crossref, OpenAlex, landing meta) show NO affiliation for Silva; the Lincoln Institute/Harvard claims come from the scanner and were not confirmed from anything saved, so any prose must not state an affiliation until a Lincoln Institute bio is confirmed. Weight allowed: abstract-only, uncited, one week old -> at most ONE attributed sentence ('Silva argues...'), not stated as established fact. The scanner's 'Tier 2' label looks mis-set relative to the rubric but the abstract-only access caps the weight regardless.",
+  "existing_coverage": "concepts/unearned-increment.md (1,901 words; no Silva, no Pistor mention; Hayek separability objection covered only by a See Also link to research/andelson-rejoinder-to-hayek.md). research/pistor-code-of-capital.md exists (Pistor's thesis; generalises land monopoly to legal coding). concepts/land-monopoly.md links Pistor. concepts/land-value-capture.md (5,182 words, 24 sources) covers instruments and many case studies; no Silva. organizations/lincoln-institute.md exists; research/lincoln-detroit-land-value-increments.md also exists (related increments page). 0 hits for 'Silva' across concepts/research/objections/people/organizations and 0 in digest.",
+  "novelty_assessment": "Low-to-moderate. Wiki already has the George/Mill/Churchill unearned-increment case and Pistor's page, but nothing that frames the earned/unearned line itself as philosophically, legally and technically indeterminate while still arguing for LVC. That framing is new, but only its one-sentence abstract is in hand, so what can be added is thin. Not enough for a NEW page.",
+  "recommendation": "ENRICH concepts/unearned-increment.md (one attributed sentence plus Sources entry 7). Reasoning: abstract text is exact and open (landing page and OpenAlex agree), the page has an explicit gap (the earned/unearned boundary is discussed only through Mill's terminology note and a Hayek link), and a one-sentence attributed summary with a Pistor cross-link adds a modern academic voice without over-reading. Do not touch land-value-capture.md beyond optionally a See Also pointer, since nothing in the abstract adds LVC instrument facts. If an editor requires an affiliation-confirmed author before any citation, DEFER until a Lincoln Institute bio is checked; the sentence below avoids stating one. Re-check for full text/open Lincoln Institute version later.",
+  "proposed_edits": {
+   "page": "concepts/unearned-increment.md",
+   "section": "## Policy Implications (append as a closing paragraph; the section currently ends before '## Gaffney: ...')",
+   "next_source_number": 7,
+   "see_also_addition": "- [Pistor, The Code of Capital](/wiki/pistor-code-of-capital/) — law as the mechanism that decides who holds the increment (optional, only if not already linked)",
+   "draft_body": "Contemporary urban-planning scholarship treats the boundary itself as contested. Enrique Silva, writing in a 2026 chapter of *The Routledge Companion to Urban Planning*, argues that classifying land-value gains as earned or unearned involves philosophical, legal and technical indeterminacies, drawing on Henry George, land value capture and Katharina Pistor's account of the legal \"code\" of capital (see [Pistor](/wiki/pistor-code-of-capital/)); Silva nonetheless argues that strengthening the public sector's ability to claim and reinvest unearned increments through land value capture is essential for financing infrastructure and fostering inclusive urban development.[7]",
+   "draft_body_word_count": 86,
+   "draft_sources_entry": "7. Enrique R. Silva, \"Increments Earned/Unearned: Implications for Fiscally Sustainable and Equitable Urban Development,\" in *The Routledge Companion to Urban Planning* (London: Routledge, 1 December 2026), pp. 345-355, DOI [10.4324/9781003404910-37](https://doi.org/10.4324/9781003404910-37) — used for the attributed one-sentence summary of the chapter's argument (A-claim; peer-edited academic reference volume, author's institutional standing not stated in the open records). Full text not openly accessible at last review (2026-12-08); the summary rests on the publisher's abstract, so no page-level claim is made.",
+   "style_note": "Body text contains no process narration or access language; the access caveat lives only in Sources entry 7. The first sentence ('contested') is the page's own framing; if a stricter reading is wanted, delete it and begin 'Enrique Silva argues, in a 2026 chapter...'."
+  },
+  "verified_figures": [
+   {
+    "item": "pp. 345-355",
+    "exact": "citation_firstpage 345 / citation_lastpage 355; Crossref page '345-355'",
+    "locator": "fetched/silva_landing.html meta; fetched/silva_crossref.json"
+   },
+   {
+    "item": "publication date",
+    "exact": "1 Dec 2026 (Crossref issued/published-print 2026-12-01)",
+    "locator": "fetched/silva_crossref.json"
+   },
+   {
+    "item": "quoted words in draft",
+    "exact": "\"code\" (scare-quoted in abstract: Katharina Pistor's theory of the legal “code” of capital)",
+    "locator": "abstract, sentence 2"
+   },
+   {
+    "item": "argument paraphrased",
+    "exact": "'philosophical, legal, and technical indeterminacies' and 'strengthening the public sector's ability to claim and reinvest unearned increments through LVC is essential for financing infrastructure, addressing inequality, and fostering inclusive urban development'",
+    "locator": "abstract, sentences 3 and 4"
+   }
+  ],
+  "scanner_premise_errors": [
+   "Silva's Lincoln Institute / Harvard GSD / BU affiliation: not shown in Crossref, OpenAlex or the landing page (all empty or silent); scanner attributes it to a Lincoln Institute bio and web search not re-verified here. Treat as unconfirmed.",
+   "'Crossref sometimes carries T&F chapter abstracts': the Crossref record for this chapter has NO abstract; the abstract came from the landing page and OpenAlex.",
+   "Scanner paraphrase says the chapter 'traces how public actions like infrastructure investment and zoning create value'; actual abstract adds that these increases 'are often privately appropriated despite being socially produced' and stresses indeterminacy; use the abstract wording only.",
+   "Scanner lists Tier 2; the rubric reading above is plausibly Tier 1 institutional/academic, but only at abstract-level weight.",
+   "Subtitle ('Implications for Fiscally Sustainable and Equitable Urban Development') and chapter number 37 were missing from the scanner title."
+  ],
+  "backlog_leads": [
+   "Confirm Silva's Lincoln Institute role from an openly served Lincoln Institute bio page (one request) before citing with an affiliation.",
+   "Look for an open Lincoln Institute policy brief or working paper by Silva on earned/unearned increments (no URL pointed to by any record; do not guess).",
+   "Other chapters of The Routledge Companion to Urban Planning (ISBN 9781003404910) on land value capture or property tax; check Crossref for sibling chapter DOIs 10.4324/9781003404910-*.",
+   "Re-check chapter for open full text/author accepted manuscript after an embargo.",
+   "Wiki gap: no page on legal/philosophical indeterminacy of the earned/unearned line beyond Hayek rejoinder; Silva full text could support a narrative page later."
+  ]
+ },
+ {
+  "url": "https://doi.org/10.14305/gsdmsa.21500",
+  "title": "A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis",
+  "authors": "Yilin Hou (sole author; Syracuse University; ORCID listed in DataCite)",
+  "venue_date": "Working paper / preprint (DataCite resourceType 'Working Paper', general type Preprint), Syracuse University Libraries repository (SURFACE), keyword 'CPR Working Paper'; DataCite updated 2026-11-19, publicationYear 2026, OpenAlex publication_date 2026-11-19; CC BY 4.0; DataCite sizes '1.1 MB' and '78' (second value unlabelled; likely pages); 0 citations, 0 references",
+  "access": {
+   "outcome": "ABSTRACT ONLY (exact text from DataCite and OpenAlex, identical). Full text exists as an open CC BY 4.0 PDF (1.1 MB) per DataCite but no PDF URL is given in any record and the one allowed repository request returned no content, so the PDF was not obtained.",
+   "requests": [
+    "1. https://doi.org/10.14305/gsdmsa.21500 -> 202 text/html; charset=UTF-8, redirected to https://surface.syr.edu/record/21500; response body EMPTY (0 bytes). Saved fetched/hou_landing.html (empty). Not retried and no other route taken (policy). The 202 with empty body shows the repository did not serve the record page to this request; whether a bot-protection step or an async response, it was not circumvented.",
+    "2. https://api.datacite.org/dois/10.14305/gsdmsa.21500 -> 200 application/json; charset=utf-8; saved fetched/hou_datacite.json. Has abstract, keywords, rights, formats [pdf]; no url/contentUrl for the PDF.",
+    "3. https://api.openalex.org/works/doi:10.14305/gsdmsa.21500 -> 200 application/json; saved fetched/hou_openalex.json. is_oa true (green), pdf_url null, landing_page_url is the DOI; abstract identical to DataCite.",
+    "PDF: no PDF link was available in any retrieved record, so no PDF request was made and pdftotext was not run."
+   ],
+   "saved": [
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/hou_landing.html (empty)",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/hou_datacite.json",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-08b/fetched/hou_openalex.json"
+   ],
+   "abstract_source": "DataCite descriptions[type Abstract]; identical in OpenAlex",
+   "abstract_exact": "Inequity in property taxation has been a focus of research since the 1960s, and progress has been made on several fronts. The causes of vertical inequity, however, remain a puzzle. The latest research, using large datasets and rigorous methods, provides evidence of regressivity in value assessment and in the distribution of the tax burden, but it does not identify the components of the estimated regressivity. This paper fills that gap with a theme-based meta-analysis of academic research. It explores the factors behind assessment regressivity and formulates a theory, with a formal model, that offers a path for empirical testing. The paper takes neither side of the debate; it only dissects the “regressivity” findings in the literature. On theoretical grounds, it examines mismatches in the foundational measure on which the regressivity argument rests. On empirical grounds, it summarizes baselines for testing the theory, paving the way for qualifying the conclusions of existing research.",
+   "datacite_keywords": [
+    "Property tax",
+    "property valuation",
+    "regressivity",
+    "tax (in)equity",
+    "housing appreciation",
+    "information depth",
+    "time lag",
+    "CPR Working Paper"
+   ]
+  },
+  "tier_judgement": "Author Tier 1 (established property-tax scholar, already cited twice on the wiki, Syracuse University). Document is an unrefereed, uncited working paper posted 19 Nov 2026 in an institutional repository, and only its abstract is in hand. Weight: may be cited only as 'argues/proposes' with its preprint status stated, never as settled evidence about regressivity, never in a lead, and never as support for the Berry/Avenancio-Leon-Howard findings or against them. The abstract itself says it 'takes neither side of the debate'.",
+  "existing_coverage": "concepts/mass-appraisal-methods.md: Berry (2021) cited as 'typically regressive' (line 73; source 11 'regressivity of existing whole-property assessments') with no caveat; PRD/PRB metrics at lines 68-74 (source 14 IAAO). research/howard-wong-commercial-property-tax-misvaluation.md: regressivity finding for commercial properties (p. 2, p. 10 Fig. 3) and Avenancio-Leon & Howard (QJE 2022) as source 2. research/iaao-standards.md covers COD/PRD/PRB, assessment ratio and ties Berry to PRD/PRB. research/gloudemans-lvt-assessment-feasibility.md (COD), research/dye-england-assessing-lvt.md, research/plummer-lvt-distribution.md and research/bowman-bell-lvt-distribution.md touch regressivity of property/land taxes (tax incidence, not assessment). research/ding-hou-zhang-philadelphia-property-tax-incidence.md and research/hou-kumhof-shao-china-lvt-simulation.md are different Hou works (no overlap). No page covers Amornsiripanitch (0 hits). The terms 'vertical inequity', 'sales ratio' (only as incidental), 'meta-analysis' of regressivity: no dedicated coverage. Berry and Avenancio-Leon & Howard appear only as passing citations, with no dedicated research page.",
+  "novelty_assessment": "Moderate for the cluster: the wiki states regressivity findings flatly; a paper whose stated aim is to decompose estimated regressivity and question the measure it rests on is a useful counterweight. But with only the abstract in hand, the contribution reaches the wiki only as 'a theory is proposed'. No substantive results, figures, or model are available.",
+  "recommendation": "ENRICH concepts/mass-appraisal-methods.md (abstract-level, one to two attributed sentences, in the ratio-studies subsection right after the PRD/PRB bullet, plus Sources entry 23). Reasoning: the exact abstract is open and the wiki's Berry sentence presently has no qualifier on the measurement question the paper raises. Keep strictly to what the abstract says, state the preprint status in the sentence, and do not characterise the regressivity debate or Berry/Avenancio-Leon & Howard on Hou's behalf. Do NOT create a new page. Revisit (upgrade to a NEW research page) only if the PDF is obtained from the repository record (a human could fetch it from the SURFACE record page; PDF link not available in open metadata). If the editor judges an abstract-only preprint too thin, DEFER; I lean ENRICH because the sentence is narrow and verifiable.",
+  "proposed_edits": {
+   "page": "concepts/mass-appraisal-methods.md",
+   "section": "### How Assessment Quality Is Actually Measured: Ratio Studies (new short paragraph after the PRD/PRB bullet that ends 'a PRD/PRB result.[14]')",
+   "next_source_number": 23,
+   "draft_body": "Whether those regressive results are fully understood is itself under debate. Yilin Hou (Syracuse University), in a November 2026 working paper (a preprint, not yet peer-reviewed), argues that the latest large-dataset studies document regressivity in value assessment and in the distribution of the tax burden without identifying the components of the estimated regressivity; Hou proposes a theory, with a formal model, of the factors behind it, and examines mismatches in the foundational measure on which the regressivity argument rests. The paper states that it takes neither side of the debate.[23]",
+   "draft_body_word_count": 90,
+   "draft_sources_entry": "23. Yilin Hou, \"A Theory of the Contributors to Estimated Regressivity in Property Assessment: From A Theme-Based Meta-Analysis,\" working paper, Syracuse University Libraries repository (SURFACE), 19 November 2026, DOI [10.14305/gsdmsa.21500](https://doi.org/10.14305/gsdmsa.21500) — used for the attributed abstract-level description of the paper's aims and approach (A-claim; unrefereed preprint, Tier 1 author, uncited). Full text not openly retrievable at last review (2026-12-08); the summary rests on the repository abstract, so no finding or figure from the paper is reported.",
+   "style_note": "Body avoids process language; 'preprint, not yet peer-reviewed' is a status of the source, permitted by section 4c. 'Whether those regressive results are fully understood is itself under debate' is a hedge that Hou's own abstract supports ('the causes of vertical inequity remain a puzzle'); drop the sentence if stricter attribution is preferred. Do not reference 'not yet peer-reviewed' unless a later check confirms no journal version."
+  },
+  "verified_figures": [
+   {
+    "item": "research focus since the 1960s",
+    "exact": "Inequity in property taxation has been a focus of research since the 1960s",
+    "locator": "abstract sentence 1 (not used in draft)"
+   },
+   {
+    "item": "quote of the paper's neutrality",
+    "exact": "The paper takes neither side of the debate; it only dissects the “regressivity” findings in the literature.",
+    "locator": "abstract, sentence 6"
+   },
+   {
+    "item": "date",
+    "exact": "2026-11-19 (OpenAlex publication_date); DataCite 'Updated' date 2026-11-19T15:45:09-05:00",
+    "locator": "fetched/hou_openalex.json; fetched/hou_datacite.json"
+   },
+   {
+    "item": "licence/size",
+    "exact": "CC BY 4.0; sizes '1.1 MB', '78'",
+    "locator": "fetched/hou_datacite.json (not used in draft)"
+   }
+  ],
+  "scanner_premise_errors": [
+   "Scanner says 'DOI resolves to the open repository record'; in the single request it redirected to surface.syr.edu/record/21500 with status 202 and an EMPTY body, so the record page text was not obtained.",
+   "Scanner abstract paraphrase omitted that the paper 'formulates a theory, with a formal model' and that it 'takes neither side of the debate'; the latter limits how it may be cited. It also said regressivity is evidenced 'in value assessment' only; the abstract adds 'and in the distribution of the tax burden'.",
+   "Scanner says Crossref 404 and resolution via DataCite/OpenAlex; DataCite and OpenAlex confirmed (Crossref not queried here).",
+   "Scanner says 'no-dedup-by-author applies: new work': confirmed, no overlap with the two other Hou pages.",
+   "Scanner's 'Tier 2' label: author is Tier 1; the limiting factor is document status (unrefereed preprint), not author tier."
+  ],
+  "backlog_leads": [
+   "Obtain the SURFACE PDF (1.1 MB, ~78 pp., CC BY 4.0): a human or a later session can open the repository record page; DataCite/OpenAlex give no direct PDF URL. If obtained, reassess for a NEW research page with the model and baselines.",
+   "Berry (2021), 'Reassessing the Property Tax' (Chicago Harris): wiki cites only in mass-appraisal-methods source 11; check for a published version and consider a dedicated research page.",
+   "Avenancio-Leon & Howard (2022), QJE 137(3): 1383-1434: cited only as source 2 of the Howard-Wong page; candidate dedicated page on the racial assessment gap, which sits in the same regressivity cluster.",
+   "Amornsiripanitch on property tax regressivity: zero wiki coverage; locate the paper via Crossref/OpenAlex and verify before any use (title and venue not verified here).",
+   "Sibling items: Hou's meta-analysis would be a good index into the regressivity literature once the full text is available (reference list).",
+   "Add a vertical-equity/regressivity subsection or page to the assessment cluster if three or more of the above are read."
+  ]
+ }
+]
