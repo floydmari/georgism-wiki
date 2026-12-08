@@ -2,10 +2,10 @@
   "queue": [
     {
       "url": "https://a16z.com/the-boring-company-the-future-underground/",
-      "title": "Boring company using land value capture  to fund loop tunneling:",
+      "title": "The Boring Company & the Future Underground",
       "source": "lvt-rents-learning",
       "reason": "unknown domain with keyword (land value)",
-      "context": "Boring company using <https://a16z.com/the-boring-company-the-future-underground/|land value capture > to fund loop tunneling:\n&gt; The business model was another area of innovation. A new transit line makes the land around its stations more valuable, but in most American cities, taxpayers pay to build it, fares cover only part of the cost to run it, and the property owners who gain the most usually don\u2019t pay anything extra. Boring flips that. Property owners who want a station pay for it, rider",
+      "context": "a16z (Andreessen Horowitz) article on The Boring Company's transit funding model as land value capture: property owners who want a station pay for it, riders pay fares, and Boring buys land along its routes to share in the value its tunnels create. Notes the century-old precedent of developers paying for streetcar lines to reach their subdivisions. Shared by Floyd in the LVT learning channel as a land value capture example. URL verified live (HTTP 200) on 2026-12-08.",
       "author": "UKQ1MQDMW",
       "queued_at": "2026-12-08T11:00:52.631768+00:00",
       "reported": false
