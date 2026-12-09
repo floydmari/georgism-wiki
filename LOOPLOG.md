@@ -6659,3 +6659,22 @@ premise errors recorded (Crossref abstract; "open record"; "Tier 2" for a Tier 1
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 558 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-09 — Wellington's consultation result carried from RNZ; the committee decision left open
+
+One scanner item (12:04 UTC): Wellington.Scoop, "A 79% decision" (8 Dec). The Scoop page
+returns an empty 202; the scanner's suggestion to "use extraction tooling" is outside the
+open-sources rule and was not followed. T0 also found wellington.govt.nz listing pages
+refusing (403) and recommended DEFER. T1 override: a web search surfaced Radio New Zealand's
+8 Dec report (Ellen O'Dwyer), which served in full and carries the council's figures — 4,794
+submissions on the rating-base question, 79% opposed, 19% for, 84%/14% among business owners,
+decision on 10 December. The events page gained a "Consultation Outcome" section, a past-tense
+overview and a dated timeline entry (source 13; the "as at 23 October" phrase removed); the New
+Zealand page's Wellington paragraph gained the result (source 19) and lost two self-references.
+Nothing is written about the 10 December decision itself, which is a BACKLOG VERIFY, nor about
+the Scoop-only details (5,686 total, Options A/B, February 2027) that no open source in hand
+confirms. RNZ added to tiers as public-broadcaster reportage. The council's engagement hub was
+checked once (it says only that consultation closed) and the meetings site is a script shell.
+
+Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 559 consumed. Merged to main
+and Ghost-synced.

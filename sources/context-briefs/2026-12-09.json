@@ -1,0 +1,69 @@
+[
+ {
+  "url": "https://wellington.scoop.co.nz/?p=185105",
+  "title": "A 79% decision",
+  "outlet_date": "Wellington.Scoop, 8 December 2026 (no byline; Opinion with staff-report reportage)",
+  "access": {
+   "policy_note": "One ordinary request per site; no retries, archives, proxies, extraction tooling. All three requests were refused, so no document text was retrieved.",
+   "requests": [
+    {
+     "url": "https://wellington.scoop.co.nz/?p=185105",
+     "status": 202,
+     "content_type": "text/html; charset=UTF-8",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-09/fetched/scoop.html",
+     "contents": "0 bytes (bot wall, empty)"
+    },
+    {
+     "url": "https://wellington.govt.nz/news-and-events/news-and-information",
+     "status": 403,
+     "content_type": "text/html",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-09/fetched/news-listing.html",
+     "contents": "118-byte generic '403 Forbidden' page; no release links visible"
+    },
+    {
+     "url": "https://wellington.govt.nz/your-council/meetings",
+     "status": 403,
+     "content_type": "text/html",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-09/fetched/meetings-listing.html",
+     "contents": "118-byte generic '403 Forbidden' page; no agenda links visible"
+    }
+   ],
+   "not_attempted": "Release page, 10 Dec agenda page, staff report PDF and project page were not requested: no link was obtainable from the refused listing pages, and guessing URLs would be routing around the refusal. No pdftotext run (no PDF)."
+  },
+  "tier_judgement": {
+   "scoop": "Tier 2/3 (local news/opinion; unread, since refused). Even if read, may be cited only as reportage with status stated, never as support for facts the council documents carry.",
+   "council_release": "Tier 1 (official body) but NOT retrieved.",
+   "council_agenda_and_staff_report": "Tier 1 but NOT retrieved.",
+   "project_page": "Tier 1 but NOT retrieved."
+  },
+  "existing_coverage": {
+   "events/2026-wellington-rating-policies-review.md": "Frontmatter last_reviewed 2026-11-13; excerpt (line 9) says consultation 19 Oct-15 Nov and 'No decision has been made'. Overview (l.~13-17) frames everything as a proposal under consultation. Timeline: '**December 2026:** after analysing feedback, the committee votes on whether \"all, some, or none of the five proposals\" go forward.[8][9]'; 'March-April 2027' LTP consultation [5][9]; 'June 2027' adoption [3]; '1 July 2027' earliest effect [1]. NO February 2027 entry exists. Cost $600,000-$2 million already stated [1]. Nuances bullet 'Nothing is decided' [8]. Sources run 1-12; next source number = 13.",
+   "places/new-zealand.md": "Para at line 53 ('Wellington's 2026 reversal proposal') ends: 'a decision on whether to proceed is due in December 2026, with the earliest effect on 1 July 2027. See [Wellington's Rating Policies Review (2026)](...).[16]'. Source 16 at line 105 (consultation document, 25 June minutes, Q&A). Sources list extends to 18 (line 107, RNZ election results); next source number = 19. Source numbering in that list is non-monotonic near 9-11 (appears to have duplicate-looking numbers from a different section); verify before editing.",
+   "other_pages": "Digest grep for 'Wellington' hits only the events page (digest line 329); no other page mentions the review."
+  },
+  "novelty_assessment": "High in substance: the wiki has no consultation outcome (submission count, opposition share, staff options). But none of it is verified from an openly retrievable Tier 1 document. The only source of these figures in hand is the scanner's summary of Scoop, which is not citable as support.",
+  "recommendation": "DEFER. Every fetch was refused (Scoop 202 empty; council listing pages 403), so no figure can be pinned to a council document under the access policy, and the Scoop text itself was never read. The consultation outcome is worth a later ENRICH of events/2026-wellington-rating-policies-review.md (add a consultation-results and committee-options paragraph and a February 2027 timeline line) and a one-clause update to places/new-zealand.md, but only once the council's release, agenda or staff report is retrieved by a permitted route (e.g. a human supplying the PDF, or a later openly served copy of the council page). Also, the 10 Dec meeting outcome is not to be written until an official document states it. Not REJECT: the item is relevant and the council primary almost certainly exists.",
+  "proposed_edits": {
+   "status": "None proposed for now. No figure may enter wiki text without a saved council document.",
+   "intended_when_unblocked": {
+    "events/2026-wellington-rating-policies-review.md": "Add section 'Consultation Results and Options' after 'How the Proposal Arose'; amend Timeline December entry and add a February 2027 entry; update excerpt/Overview wording (remove 'No decision' only if an official document supports); next source number 13 (council release), 14 (agenda/staff report). Draft would use only figures located in saved council documents (5,686 submissions; 79%/84%/19%; Options A and B; $600,000-$2 million; February 2027) with PDF page locators; if only Scoop were ever available, phrase as 'reported by a local outlet' and flag.",
+    "places/new-zealand.md": "Amend line 53 sentence after retrieval; next source number 19."
+   },
+   "sources_entries": "None drafted. Any access note belongs only in the Sources section, impersonal and dated, e.g. 'Council release and agenda pages were not openly retrievable on 9 December 2026.' (not in reader-facing prose)."
+  },
+  "verified_figures": "None verified. Figures claimed by the scanner (5,686 submissions; 79% opposed; 84% business; 19% support; $600,000-$2 million; February 2027) are UNVERIFIED against any saved document. Only $600,000-$2 million already exists in the wiki (events page, source 1).",
+  "scanner_premise_errors": [
+   "Scanner said 'live URL verified via web_extract' and suggested extraction tooling to get past the 202 bot wall; that is outside the access policy and was not followed.",
+   "Scanner implies council primary is easily reachable; the council listing pages returned 403 to an ordinary request.",
+   "Scanner says the events page 'covers the proposal but not its outcome' - correct - but also that its timeline 'anticipates exactly this stage'; the timeline has December 2026 but no February 2027 entry.",
+   "Scanner names a council release title ('Strong 79 per cent opposition to land value rates') but also says it was republished on Scoop as a PressRelease, so title/date is second-hand and unconfirmed."
+  ],
+  "backlog_leads": [
+   "Retrieve WCC news release on consultation results (~7 Dec 2026) via an allowed route.",
+   "Retrieve Te Taurapa 10 Dec 2026 agenda and Rating Policies Review staff report (PDF).",
+   "10 Dec 2026 committee decision itself and minutes (do not write until an official document states it).",
+   "February 2027 report to elected members (policy settings and distributional modelling) before the draft 2027-37 LTP.",
+   "Scoop PressRelease copy of the council release is a syndication copy, not usable under the policy."
+  ]
+ }
+]

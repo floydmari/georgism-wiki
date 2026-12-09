@@ -4,15 +4,15 @@ category: events
 tags: [events, new-zealand, wellington, local-government, rating-valuation, land-value-rating, split-rate, modern]
 year: 2026
 stub: false
-last_reviewed: 2026-11-13
+last_reviewed: 2026-12-09
 excerpt: "Wellington City Council is consulting from 19 October to 15 November 2026 on moving its general rates from capital value to land value, alongside a cut in the commercial differential and a wider vacant-land differential. No decision has been made."
 ---
 
 ## Overview
 
-From **19 October to 15 November 2026**, Wellington City Council is consulting on five proposed changes to its rating policies.[2] The first asks whether the **general rate** should be set on **land value** instead of **capital value**, the base used "since the late 1990s".[1] Land value excludes "the value of houses, apartments, commercial buildings and other improvements".[1] The Council's planning and finance committee identified consulting on that move as its preferred option in June 2026. Two other proposals bear on the same question: cutting the commercial differential from **3.7:1 to 3.0:1** over six years, and extending the area covered by the **5.0×** vacant-land and derelict-building differential.[1]
+From **19 October to 15 November 2026**, Wellington City Council consulted on five proposed changes to its rating policies.[2] The first asks whether the **general rate** should be set on **land value** instead of **capital value**, the base used "since the late 1990s".[1] Land value excludes "the value of houses, apartments, commercial buildings and other improvements".[1] The Council's planning and finance committee identified consulting on that move as its preferred option in June 2026. Two other proposals bear on the same question: cutting the commercial differential from **3.7:1 to 3.0:1** over six years, and extending the area covered by the **5.0×** vacant-land and derelict-building differential.[1]
 
-**No decision has been made.** The Council "may decide to proceed with all, some, or none of the proposals, or make other changes".[7] Everything below describes a proposal under consultation, as at 23 October 2026.
+**No decision had been made when consultation closed.** The Council "may decide to proceed with all, some, or none of the proposals, or make other changes".[7] The sections below describe the proposal as it was put to consultation; the submissions it drew are summarised under Consultation Outcome.
 
 ## How the Proposal Arose
 
@@ -54,12 +54,16 @@ That fits the longer record on the [New Zealand page](/wiki/new-zealand/#decline
 ## Timeline
 
 - **19 October to 15 November 2026:** consultation; oral hearings in November.[1][8]
-- **December 2026:** after analysing feedback, the committee votes on whether "all, some, or none of the five proposals" go forward.[8][9]
+- **10 December 2026:** after analysing feedback, the committee meets to decide whether "all, some, or none of the five proposals" go forward to the Long-term Plan process.[8][9][13]
 - **March-April 2027:** formal consultation on the draft 2027-37 Long-term Plan (a Council release says April).[5][9]
 - **June 2027:** Long-term Plan adoption.[3]
 - **1 July 2027:** the earliest effect, and "only if the Council adopts" the changes after that process.[1] A transition plan, possibly phased, would be considered in the Plan.[1][6]
 
 The Council flags regional amalgamation as a risk: officers advised that "it may not be the right time" to diverge from neighbouring councils that rate on capital value.[3]
+
+## Consultation Outcome
+
+Feedback ran heavily against the land-value proposal. Radio New Zealand reported on 8 December 2026 that the Council received 4,794 submissions on the rating-base question, of which 79 per cent opposed the change to land value and 19 per cent supported it; among submitters who identified as business owners, 84 per cent were opposed and 14 per cent supportive.[13] The committee was to decide on 10 December whether to carry the rating changes into consultation on the 2027–37 Long-term Plan, at a meeting also weighed down by a projected rates increase of up to 11.6 per cent for the coming year against the Council's in-principle 4 per cent limit.[13]
 
 ## Relation to the Georgist Case
 
@@ -98,3 +102,4 @@ This is a change of **rating base for the general rate**, not a new tax. Total r
 10. Wellington City Council, Te Taurapa | Council Planning and Finance Committee, agenda, 1 October 2026, item 2.2 report. — used for the statement that key modelling will be subject to peer review (A-claim).
 11. Wellington City Council, Te Taurapa | Council Planning and Finance Committee, agenda, 25 June 2026, Revenue and Financing Policy extract. — used for the statement that general rates are set under section 13 of the Local Government (Rating) Act 2002; the statutory text itself is not cited (A-claim as to the Council's own statement).
 12. Andrew Coleman & Arthur Grimes (2009), *Fiscal, Distributional and Efficiency Impacts of Land and Property Taxes*, Motu Working Paper 09-14, Motu Economic and Public Policy Research, September 2009. [motu.nz](https://www.motu.nz/) — used for the household-progressivity finding (printed p. 36) and the life-cycle and offsetting-tax caveat (p. 45) (B-claim; unrefereed working paper by Tier 1 economists, partly Treasury-funded; its scenario is a national land tax, not a change of rating base).
+13. Ellen O'Dwyer, "Wellington ratepayers could face up to 11 percent rates hike," Radio New Zealand, 8 December 2026. [rnz.co.nz](https://www.rnz.co.nz/news/regions_wellington/3075805/wellington-ratepayers-could-face-11-percent-rates-hike) — used for the submission counts and percentages on the land-value question and for the 10 December decision point (B-claims, public-broadcaster reportage of council figures; the Council's own results release and the committee's staff report were not openly accessible at last review, 2026-12-09, and the figures should be re-sourced to them when they are).

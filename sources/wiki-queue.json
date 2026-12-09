@@ -1,16 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://wellington.scoop.co.nz/?p=185105",
-      "title": "A 79% decision",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: new local-news report on the Wellington City Council land-value-rating consultation outcome — 79% of 5,686 submissions opposed the switch (84% among businesses), staff report offers Option A (retain capital value) vs Option B (progress land value, revised package) with no recommendation ahead of the 10 December committee meeting; policy settings due to elected members February 2027. This is the December 2026 milestone that the wiki events page timeline anticipates; the page (last reviewed 13 Nov 2026, before consultation closed 15 Nov) covers the proposal but not its outcome. Tier 3 local news/opinion with staff-report reportage. Verified absent 12-09: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (needles 0 hits). Enriches events/2026-wellington-rating-policies-review.md and places/new-zealand.md.",
-      "context": "A 79% decision — Wellington.Scoop, 8 December 2026 (Scoop Media Wellington outlet; no named byline; Opinion category with staff-report reportage and quotes). Reports the WCC staff report ahead of the 10 December 2026 Te Taurapa committee meeting: the consultation on changing the general-rate base from capital value to land value drew 5,686 submissions with 79% opposition (84% among business respondents, 19% support); staff offer Option A (retain capital value) and Option B (progress land value, develop a revised package) without a recommendation; key tradeoffs framed as continuity and lower implementation risk vs potential land-use incentives (noted as discredited during the consultation) and significant redistribution; the $600,000-$2 million implementation estimate recurs; policy settings and distributional modelling are due to elected members in February 2027 before the draft 2027-37 Long-term Plan. The wiki events page timeline (December 2026 committee vote) anticipates exactly this stage. Live URL verified via web_extract 2026-12-09: curl returns HTTP 202 bot wall with 0 bytes, so the loop agent should use extraction tooling, not curl, and must not mark the URL dead. Sibling primary: the council results announcement was republished 7 Dec as \"Strong 79 per cent opposition to land value rates\" (Scoop, PressRelease class; not in today scan). Queued under its scan-URL form, byte for byte from the scan JSON.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-09T12:04:34.982139+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7029,6 +7018,20 @@
       "wiki_page": "",
       "triage_date": "2026-12-08",
       "notes": "deferred 2026-12-08 — the DOI redirected to surface.syr.edu/record/21500, which returned HTTP 202 with an empty body to the one ordinary request (not retried); DataCite (200) gives the abstract and shows a CC BY 4.0 PDF of 1.1 MB but no URL, and OpenAlex has no pdf_url. Only the abstract is in hand, and the paper is an unrefereed, uncited preprint whose abstract says it 'takes neither side of the debate' and dissects regressivity findings; nothing substantive enough for page text. T0 recommended an abstract-level paragraph on concepts/mass-appraisal-methods.md; T1 overrode to DEFER, consistent with earlier abstract-only preprints (Collins; Zhang & Zhu). The author is Tier 1 (scanner's 'Tier 2' confused the document's status with the author). BACKLOG SOURCE-BLOCKED for the PDF."
+    },
+    {
+      "url": "https://wellington.scoop.co.nz/?p=185105",
+      "title": "A 79% decision",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: new local-news report on the Wellington City Council land-value-rating consultation outcome — 79% of 5,686 submissions opposed the switch (84% among businesses), staff report offers Option A (retain capital value) vs Option B (progress land value, revised package) with no recommendation ahead of the 10 December committee meeting; policy settings due to elected members February 2027. This is the December 2026 milestone that the wiki events page timeline anticipates; the page (last reviewed 13 Nov 2026, before consultation closed 15 Nov) covers the proposal but not its outcome. Tier 3 local news/opinion with staff-report reportage. Verified absent 12-09: registry, inventory, consumed, live queue, buckets, wiki content, #progressdotorg history (needles 0 hits). Enriches events/2026-wellington-rating-policies-review.md and places/new-zealand.md.",
+      "context": "A 79% decision — Wellington.Scoop, 8 December 2026 (Scoop Media Wellington outlet; no named byline; Opinion category with staff-report reportage and quotes). Reports the WCC staff report ahead of the 10 December 2026 Te Taurapa committee meeting: the consultation on changing the general-rate base from capital value to land value drew 5,686 submissions with 79% opposition (84% among business respondents, 19% support); staff offer Option A (retain capital value) and Option B (progress land value, develop a revised package) without a recommendation; key tradeoffs framed as continuity and lower implementation risk vs potential land-use incentives (noted as discredited during the consultation) and significant redistribution; the $600,000-$2 million implementation estimate recurs; policy settings and distributional modelling are due to elected members in February 2027 before the draft 2027-37 Long-term Plan. The wiki events page timeline (December 2026 committee vote) anticipates exactly this stage. Live URL verified via web_extract 2026-12-09: curl returns HTTP 202 bot wall with 0 bytes, so the loop agent should use extraction tooling, not curl, and must not mark the URL dead. Sibling primary: the council results announcement was republished 7 Dec as \"Strong 79 per cent opposition to land value rates\" (Scoop, PressRelease class; not in today scan). Queued under its scan-URL form, byte for byte from the scan JSON.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-09T12:04:34.982139+00:00",
+      "reported": false,
+      "verdict": "rejected",
+      "wiki_page": "events/2026-wellington-rating-policies-review.md",
+      "triage_date": "2026-12-09",
+      "notes": "superseded 2026-12-09 — the Scoop page returned HTTP 202 with an empty body to the one ordinary request (not retried; the scanner's 'use extraction tooling' suggestion is outside policy). wellington.govt.nz listing pages returned 403, and meetings.wellington.govt.nz is a script-only shell. The same facts were obtained from Radio New Zealand (Ellen O'Dwyer, 8 Dec 2026, served in full): 4,794 submissions on the rating-base question, 79% opposed / 19% in support, 84% / 14% among business owners; committee decision 10 December. Carried as a new 'Consultation Outcome' section and timeline/overview updates on the Wellington events page (source 13) and a sentence on the New Zealand page (source 19), both attributed to RNZ with a note to re-source to the council's own release and staff report when reachable. Scanner premise checks: the 5,686 total-submissions figure, the Option A/B framing, the $600k–$2m estimate and the February 2027 date were NOT verified (Scoop unread) and were not written; RNZ's 4,794 is the count on the land-value question. T0 recommended DEFER; T1 located an open public-broadcaster source instead. BACKLOG VERIFY for the 10 December decision and the staff report."
     }
   ],
   "last_updated": "2026-12-09T12:04:34.982139+00:00",
