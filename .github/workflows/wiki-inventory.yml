@@ -77,15 +77,33 @@ jobs:
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/build_inventory.py
 
+      # Other writers (the editorial loop, Ghost write-back merges) often push to
+      # main within seconds of this run starting, so a plain `git push` was
+      # rejected as "fetch first". The census is a pure function of the repo, so
+      # on each attempt: move to the latest main, regenerate against it, and push
+      # only if it still differs. A newer commit can never be overwritten, and a
+      # lost race just means trying again on top of it.
       - name: Commit census if changed
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
-          if ! git diff --quiet -- sources/wiki-inventory.csv; then
-            git config user.name  "wiki-inventory-bot"
-            git config user.email "actions@github.com"
+          git config user.name  "wiki-inventory-bot"
+          git config user.email "actions@github.com"
+          branch="${GITHUB_REF_NAME}"
+          for attempt in 1 2 3 4 5; do
+            git fetch --quiet origin "$branch"
+            git reset --quiet --hard FETCH_HEAD
+            python3 scripts/build_inventory.py
+            if git diff --quiet -- sources/wiki-inventory.csv; then
+              echo "census already current"
+              exit 0
+            fi
             git add sources/wiki-inventory.csv
             git commit -m "chore: refresh wiki-inventory census [skip ci]"
-            git push
-          else
-            echo "census already current"
-          fi
+            if git push origin "HEAD:$branch"; then
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt); retrying on the latest $branch"
+            sleep $((attempt * 5))
+          done
+          echo "could not push the census after 5 attempts"
+          exit 1
