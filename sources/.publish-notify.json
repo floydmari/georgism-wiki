@@ -688,7 +688,7 @@
         "lvt"
       ],
       "action": "updated",
-      "published_at": "2026-11-09T19:20:03.000Z",
+      "published_at": "2026-12-10T19:18:50.000Z",
       "notified": false
     },
     {
@@ -725,7 +725,7 @@
         "critique"
       ],
       "action": "updated",
-      "published_at": "2026-11-08T19:22:10.000Z",
+      "published_at": "2026-12-10T19:18:52.000Z",
       "notified": false
     },
     {
@@ -1574,7 +1574,7 @@
         "transition-design"
       ],
       "action": "updated",
-      "published_at": "2026-10-21T11:30:01.000Z",
+      "published_at": "2026-12-10T19:18:46.000Z",
       "notified": false
     },
     {
@@ -2158,7 +2158,7 @@
         "rct"
       ],
       "action": "updated",
-      "published_at": "2026-10-31T03:13:52.000Z",
+      "published_at": "2026-12-10T19:18:48.000Z",
       "notified": false
     },
     {
@@ -3428,6 +3428,44 @@
       ],
       "action": "updated",
       "published_at": "2026-12-08T19:15:18.000Z",
+      "notified": false
+    },
+    {
+      "slug": "adb-chen-goyal-india-property-tax-performance",
+      "title": "Property-Tax Performance in 30 Indian Cities (Chen & Goyal, ADB, 2026)",
+      "url": "https://www.progress.org/wiki/adb-chen-goyal-india-property-tax-performance/",
+      "category": "research",
+      "tags": [
+        "research",
+        "india",
+        "property-tax",
+        "municipal-finance",
+        "assessment-administration",
+        "valuation-methods",
+        "mass-appraisal",
+        "gis",
+        "collection-efficiency"
+      ],
+      "action": "published",
+      "published_at": "2026-12-10T19:18:42.000Z",
+      "notified": false
+    },
+    {
+      "slug": "india-mohua-value-capture-framework",
+      "title": "India's Value Capture Financing Framework (MoHUA, 2017): Can It Transform Urban Infrastructure Finance?",
+      "url": "https://www.progress.org/wiki/india-mohua-value-capture-framework/",
+      "category": "research",
+      "tags": [
+        "research",
+        "land-value-capture",
+        "india",
+        "infrastructure-financing",
+        "tif",
+        "betterment-levy",
+        "tdr"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-10T19:18:44.000Z",
       "notified": false
     }
   ]
