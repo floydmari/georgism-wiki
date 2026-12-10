@@ -1,0 +1,304 @@
+[
+ {
+  "url": "https://www.adb.org/publications/property-tax-performance-evidence-india",
+  "title": "Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India",
+  "authors": "Liming Chen and Chinmaya Goyal (Asian Development Bank); consultant team led by Vivek Mittal and Debashish Biswas conducted field surveys and drafting support (Acknowledgments, PDF p. 9)",
+  "venue_date": "Asian Development Bank, Manila, December 2026 (cover; page dated 10 Dec 2026). ISBN 978-92-9281-132-7 (PDF); Publication Stock No. TCS260582-2; DOI 10.22617/TCS260582-2; CC BY 3.0 IGO. Prepared in collaboration with the Ministry of Housing and Urban Affairs (MoHUA), Government of India.",
+  "access": {
+   "requests": [
+    "1. GET publication page (curl -sSL, default UA): HTTP 200, text/html; charset=utf-8 -> /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-10/fetched/page.html (104,620 bytes). Page links one PDF.",
+    "2. GET /sites/default/files/publication/1197726/property-tax-performance-evidence-india.pdf (one request): HTTP 200, application/pdf -> .../fetched/report.pdf (5,782,118 bytes)."
+   ],
+   "extracted_text": "pdftotext -layout -> /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-10/report.txt (copy at .../fetched/report.txt); compact whitespace-normalised copy at .../report-compact (compact.txt). No bot wall, no refusal; no retries or alternate routes used.",
+   "page_count": "48 PDF pages (pdfinfo). Printed body pp. 1-33 = PDF pp. 14-46 (printed page + 13 = PDF page); front matter roman i-ix = PDF pp. 3-10 approx; executive summary x-xi = PDF pp. 11-12. Locators below give printed page with PDF page in brackets. Not the '42 pp.' in the scan.",
+   "disclaimer_verbatim": "\"The views expressed in this publication are those of the authors and do not necessarily reflect the views and policies of the Asian Development Bank (ADB) or its Board of Governors or the governments they represent.\" (copyright page, PDF p. 3) -- also: \"ADB does not guarantee the accuracy of the data included in this publication and accepts no responsibility for any consequence of their use.\"",
+   "limitations_in_report": "The report states findings 'are best interpreted as reflections on emerging structural relationships rather than causal estimates' (p. 26 [PDF 39])."
+  },
+  "tier_judgement": "Tier 1 as a standing-body publication (multilateral development bank, named ADB economists, co-prepared with the Government of India's MoHUA, ground-truthing at 30 ULBs). Qualifications for the Sources note, impersonally phrased: (a) the copyright page states the views are the authors' and not necessarily ADB's; (b) the report is an observational, non-peer-reviewed research report whose own text disclaims causal interpretation (p. 26) and whose regressions rest on 20 cities (17 for collections) with 91-107 observations; (c) an ADB-government collaborative report with a reform-advocacy framing. Suitable as SUPPORT for descriptive and administrative facts (sample coverage, valuation-base counts, survey/revision practice, exemption gaps) and for the stated association estimates attributed to the authors; not suitable as support for any claim that the reforms 'cause' the revenue gains. Grade proposal: A-claim for counts and tabulated coefficients read directly from the full PDF; B-claim for causal readings.",
+  "report_summary": "Chen and Goyal examine the full property-tax chain (tax base/enumeration, valuation, assessment, billing/collection, reporting; Fig. 2, p. 6) in 30 Indian urban local bodies (ULBs) across 21 states and UTs, FY2017-FY2025 (p. 7), using a questionnaire, site visits and interviews, and OLS regressions on 20 ULBs for FY2019-FY2024 (pp. 21-22). Framing: property tax is about 0.15% of GDP versus about 0.95% in the OECD (p. 1; Exec. Summary p. x), 25-30% of ULB own-source revenue (p. 1). Findings in order: per-capita collection differs up to 44 times between best and worst; sample average Rs1,438; best city Pune Rs5,104 (US$250 PPP) is under one-fourth of the OECD average of $947 (pp. 8-9). On average 56% of assessed properties are collected (71% large, 57% medium, 41% small ULBs); Mumbai exempts all properties under 46.5 m2 and records only 5,843 exempt of about 1 million assessed (p. 11); Jaipur has 63-66% of assessed properties exempted (Box 2, p. 12). GIS mapping in 8 ULBs went with 54%/57% two-year growth in per-capita demand/collection versus 18%/5% for non-GIS ULBs (Box 3, p. 13). Valuation: 16 ARV, 9 UAM, 5 capital-value ULBs (p. 14); Visakhapatnam's ARV-to-CVM switch in FY2022 went with 13%/16% CAGR in demand/collection (Box 4, p. 15); 17 ULBs have not revised rates for over 5 years (p. 15). Regression: GIS coefficient 0.77 (about 116% higher demand), database integration 0.22 (about 25%), digital billing 24-27% higher collection, rebates and penalties inverted-U (pp. 23-24). Counterfactual: 20 cities could add Rs634 per capita, about Rs53 billion a year (p. 26). Benchmarking against consumption expenditure shows larger cities collect nearly double smaller ones (p. 27). Policy pathways: union/state/ULB-level reforms (pp. 29-30); affordability caveat (p. 26, fn. 3 p. 6).",
+  "land_relevance": "Thin and indirect; the report does not discuss land value taxation, site-value assessment, or vacant-land taxation at all (no occurrence of 'vacant' or 'site value' in the text). What it does bear on: (1) Valuation-base census: of 30 ULBs, 16 use annual rental value (ARV), 9 the unit area method (UAM, per-unit-area rates adjusted for location, use, building type and age), 5 the capital value method (CVM, a proportion of state benchmark/circle/guidance values) (p. 14 [PDF 27]). Chennai, Guwahati, Indore, Pune derive ARV from guidance values (p. 14). Agartala, Bengaluru and Kolkata apply UAM as a percentage of assessed value; Gurugram and Kochi apply a fixed rate per unit area (p. 14). (2) Report prefers CVM as 'more appealing as it is closely aligned with the market value of property' (p. 15 [PDF 28]); Ranchi and Visakhapatnam moved from ARV to CVM after 2021. Box 4 (p. 15) describes Visakhapatnam's formula as 'land and built-up area multiplied by state-notified guidance values' -- the only place land and building enter the formula, but combined, not separated; no land/improvement split is analysed. (3) The regression's valuation variable is a UAM dummy only; coefficient is negative and insignificant (Table 1, p. 23: -0.05 to -0.38, SE 0.25-0.40); text says UAM 'has a negative effect' but 'not statistically significant' (p. 24). CVM is therefore never tested in the regression, although the Executive Summary (p. xi) says transition to market-aligned capital value methods 'is essential'. (4) Valuation frequency: 20 ULBs have state laws mandating rate revision every 1-5 years but 17 have not revised for more than 5 years (p. 15); tax-rate revision dummy coefficient is positive-and-small (about 5%) and insignificant in the full model (p. 24, Table 1). States should mandate periodic reassessment (p. 30). ARV rate range 10-14% associated with peak per-capita collection (p. 16, Fig. 7, described as consistent with a Laffer curve). (5) Tax-base definition: 'all land and buildings within a local government's jurisdiction that are legally liable to be taxed' (p. 8). Korea's computerized mass appraisal system for 'properties and land parcels' cited for cutting field-survey cost to 25% and survey time per assessor by up to 75% (p. 16, citing Chae and Kwon 2018). (6) Administrative-capacity evidence relevant to feasibility of any land-based assessment: enumeration gaps, one-time GIS, fragmented databases, no legal survey requirement in 10 of 30 ULBs (p. 11), area-based exemptions that exempt many high-value small units (Box 2, p. 12; p. 4).",
+  "existing_coverage": "Repo (concepts/, places/, research/, organizations/, objections/) and digest grepped. No page on ADB, Pune, Bengaluru/Bangalore, Fifteenth Finance Commission or 'unit area method' (only research/piyajitmetta-puttanapong-thailand-land-rent-spa.md mentions 'unit area' in another context). 'ADB' appears nowhere in the digest or as an organization page. No places/india.md. India anchors: research/india-mohua-value-capture-framework.md (1,130 words; sections Summary / Six Instruments / Concrete Examples / Implementation Barriers / Underlying Fiscal Gap / Relation to Georgist Case / Nuances / Bears On / See Also / Sources; Sources numbered 1 only; states India property tax 'less than 0.2% of GDP' vs OECD 'roughly 1.1%' from an IMPRI article); research/duflo-hanna-olken-tandon-chennai-outsourcing.md (Chennai RCT; bears_on_objections land-cannot-be-assessed and lvt-invites-assessment-corruption); events/telangana-cure-bill-hyderabad.md (ARV-to-land-value proposal; says ARV 'or capital value' predominate in India, cites 'under 0.2% of GDP'; one source, a news report; section 'The Tax Change'); research/sampat-india-rentier-growth-infrastructure.md and research/commander-estrin-india-business-groups.md (rent/market-power, not property-tax administration); concepts/land-pooling.md (tag india); events/2024-india-mineral-royalty-tax-ruling.md. Assessment anchors: concepts/mass-appraisal-methods.md ('Existing Practice at Scale'; subsection 'The Failure Mode Isn't Bad Models -- It's Rolls Nobody Updates'; Sources run to at least 24, with Pakistan/Sindh World Bank item as 22 and Korea World Bank as 21); research/mass-appraisal-international-cases.md (six country methodology studies; no India); research/world-bank-korea-land-property-valuation.md; places/pakistan.md; research/world-bank-property-tax-determinants.md; research/brockmeyer-property-tax-developing.md; objections/land-cannot-be-assessed.md. Mumbai, Hyderabad and Ahmedabad appear only inside the MoHUA page (value-capture examples), Pakistan page (comparisons) and land-pooling. Chennai appears in the Duflo page and two objections pages. BACKLOG: lines on India land-ceiling reform and Mishra and Mishra, Public Finance for Cities (OUP) ch. 3 on India ULB property tax (SOURCE-BLOCKED).",
+  "novelty_assessment": "High for property-tax ADMINISTRATION in India: nothing in the wiki quantifies enumeration gaps, collection ratios, valuation-base counts, exemptions or reform effects in Indian cities; existing India property-tax material is two narrative pages and one RCT. Low for LAND-based assessment per se: the report is base-agnostic (ARV/UAM/CVM, buildings plus land) and never proposes or tests a land-value base. Its value to this wiki is as a Tier 1 baseline of administrative capacity (cadastre, GIS, database linkage, survey and revision frequency, collection) against which proposals like Telangana's land-value CURE Bill and the 'land cannot be assessed' objection can be read: the binding constraints it documents are enumeration and collection, not valuation sophistication. Also supplies a cleaner, directly sourced India-versus-OECD yield figure (0.15% vs 0.95%) than the IMPRI-derived figure on the MoHUA page, which should be reconciled rather than silently conflicted.",
+  "recommendation": "NEW research page: research/adb-chen-goyal-india-property-tax-performance (title: 'Property-Tax Performance in 30 Indian Cities (Chen & Goyal, ADB, 2026)'). Reasoning: the report carries well over a page's worth of distinct, locator-pinned quantified findings (44x spread, 56% assessed-to-collected conversion with size gradient, exemption case studies for Mumbai and Jaipur, GIS and database-integration effects in both descriptive and regression form with full coefficient tables, valuation-base counts 16/9/5, Visakhapatnam ARV-to-CVM natural case, rebate/penalty inverted-U, Rs53 billion counterfactual, MPCE benchmarking), enough for a 500-900-word page in the style of research/india-mohua-value-capture-framework.md. It cannot be squeezed into an ENRICH of one existing page without distorting it: the MoHUA page is about value-capture instruments and Telangana is a bill. The page's Georgist section must be honest that the report is base-agnostic and does not test land-value assessment; the useful reading is that it documents the administrative preconditions (parcel enumeration, GIS, integrated registers, revision cycles) any land-based assessment would also need, and shows UAM/ARV/CVM choice is not the main statistical driver in this sample. Inbound links from at least four pages: research/india-mohua-value-capture-framework.md, events/telangana-cure-bill-hyderabad.md, research/duflo-hanna-olken-tandon-chennai-outsourcing.md, concepts/mass-appraisal-methods.md (and optionally objections/land-cannot-be-assessed.md). Page needs a place-style home: no places/india.md exists; do not create one from this item alone.",
+  "proposed_edits": {
+   "type": "NEW",
+   "slug": "research/adb-chen-goyal-india-property-tax-performance",
+   "frontmatter": {
+    "title": "Property-Tax Performance in 30 Indian Cities (Chen & Goyal, ADB, 2026)",
+    "category": "research",
+    "subcategory": "wiki-research-lvt",
+    "tags": [
+     "research",
+     "india",
+     "property-tax",
+     "municipal-finance",
+     "assessment-administration",
+     "valuation-methods",
+     "mass-appraisal",
+     "gis",
+     "collection-efficiency"
+    ],
+    "authors": [
+     "Liming Chen",
+     "Chinmaya Goyal"
+    ],
+    "year": 2026,
+    "tier": "important",
+    "bears_on_objections": [
+     "land-cannot-be-assessed"
+    ],
+    "source_url": "https://www.adb.org/publications/property-tax-performance-evidence-india"
+   },
+   "outline": [
+    "Summary: ADB study of 30 ULBs in 21 states/UTs, FY2017-FY2025; property tax about 0.15% of GDP vs about 0.95% OECD; main message that administration and policy design, not income alone, drive outcomes (pp. x-xi; p. 1; p. 7).",
+    "Scale of the gap: per-capita collection spread up to 44x; sample average Rs1,438; Pune Rs5,104 ($250 PPP) under one-fourth of OECD $947 (pp. 8-9).",
+    "Method and limits: questionnaire plus visits; regressions on 20 ULBs (17 for collections), 91-107 observations; authors call results 'emerging structural relationships rather than causal estimates' (pp. 7, 21-22, 26).",
+    "Tax base: 56% of assessed properties collected (71%/57%/41% by size); assessed base growth 8-10% large, about 13% medium, about 5% small (p. 11).",
+    "Exemptions: Mumbai exempts all properties under 46.5 m2 (5,843 exempt of about 1 million assessed); Jaipur 63-66% of assessed properties exempt, est. Rs2,020 million annual loss (p. 11; Box 2, p. 12).",
+    "Enumeration practice: no legal survey requirement in 10 of 30 ULBs; 23 adopted GIS, mostly as one-time exercises; Gujarat surveys one-fourth of the city annually (p. 11); Assam electricity-link added over 125,000 properties (p. 12).",
+    "GIS and database integration: 54%/57% two-year demand/collection growth with GIS vs 18%/5% without (Box 3, p. 13); regression coefficient 0.77 (about 116%) for GIS, 0.22 (about 25%) for integration (Table 1, pp. 23-24).",
+    "Valuation bases: 16 ARV, 9 UAM, 5 CVM; Visakhapatnam FY2022 switch with 13%/16% CAGR; UAM dummy insignificant in regression (pp. 14-15, 23-24).",
+    "Valuation frequency: 17 ULBs have not revised rates in more than 5 years; ARV rates of 10-14% associated with peak collection (pp. 15-16).",
+    "Billing and collection: 24-27% higher collection with digital billing; rebates and penalties inverted-U; collection efficiency 32-94% current (p. 24; Exec. Summary p. xi).",
+    "Counterfactual and benchmarking: 20 cities could add Rs634 per capita, about Rs53 billion a year; larger cities collect nearly double smaller at similar consumption levels (pp. 26-27).",
+    "Policy pathways by tier of government, with the report's own affordability caveat (pp. 29-30; p. 26; fn. 3 p. 6).",
+    "Relation to the Georgist case: base-agnostic report; documents the cadastral and administrative preconditions any land-based assessment needs; does not test or discuss land-only or vacant-land taxation; read alongside the Telangana proposal.",
+    "Nuances and limits: observational, small samples, authors' views not ADB's; internal tension between descriptive optimum ranges (rebate 5-10%, penalty 15-18%) and regression peaks (about 20% each)."
+   ],
+   "inbound_sentences": {
+    "research/india-mohua-value-capture-framework.md (Underlying Fiscal Gap; also add to See Also)": "A 2026 Asian Development Bank study of 30 Indian cities puts national property-tax collections at about 0.15% of GDP against roughly 0.95% in the OECD, and finds per-capita collections varying by as much as 44 times between the best- and worst-performing cities, a gap it attributes largely to administration and policy design rather than income alone ([Chen & Goyal, ADB](/wiki/adb-chen-goyal-india-property-tax-performance/)).",
+    "events/telangana-cure-bill-hyderabad.md (The Tax Change, after the base sentence)": "In an Asian Development Bank sample of 30 Indian cities, 16 levied property tax on annual rental value, 9 on the unit area method and 5 on a capital-value basis, and 17 had not revised rates for more than five years ([ADB study](/wiki/adb-chen-goyal-india-property-tax-performance/)).",
+    "research/duflo-hanna-olken-tandon-chennai-outsourcing.md (See Also)": "[Chen & Goyal (ADB, 2026)](/wiki/adb-chen-goyal-india-property-tax-performance/) -- a 30-city Indian survey that locates the same administrative-capacity constraints in enumeration, GIS mapping and collection rather than in valuation method.",
+    "concepts/mass-appraisal-methods.md ('Rolls Nobody Updates' subsection, new bullet or sentence)": "The same pattern appears in India: in an Asian Development Bank study of 30 cities, 10 had no legal requirement for periodic property surveys and, among 20 cities with revision mandates of 1-5 years, 17 had not revised tax rates for more than five years ([Chen & Goyal](/wiki/adb-chen-goyal-india-property-tax-performance/))."
+   },
+   "sources_entry_draft": "1. Liming Chen and Chinmaya Goyal (2026), *Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India*, Asian Development Bank, Manila, December 2026 (CC BY 3.0 IGO; DOI 10.22617/TCS260582-2). [adb.org](https://www.adb.org/publications/property-tax-performance-evidence-india) -- full report PDF read 2026-12-10 -- used for [list figures]. Standing multilateral-bank publication (Tier 1); the copyright page states the views are those of the authors and do not necessarily reflect the views of ADB. Observational study; the authors describe the results as emerging structural relationships rather than causal estimates (A-claim for counts and tabulated figures; B-claim for causal readings)."
+  },
+  "verified_figures": [
+   {
+    "figure": "about 0.15% of national GDP (India property tax)",
+    "text": "accounting for only about 0.15% of national gross domestic product, far below the 0.95% level observed in member countries of the Organisation for Economic Co-operation and Development (OECD) and comparable middle-income economies",
+    "page": "p. x [PDF 11]; also p. 1 [PDF 14] 'only 0.15% of national gross domestic product (GDP) (Roy 2026)... about one-sixth of the OECD average of around 0.95%'"
+   },
+   {
+    "figure": "Foreword middle-income figure (inconsistent with Exec. Summary)",
+    "text": "compared with approximately 0.3% for low-income economies and 0.6% for middle-income economies",
+    "page": "p. vi [PDF 7]"
+   },
+   {
+    "figure": "Indonesia 0.45%, Philippines 0.39%",
+    "text": "lower than other developing economies such as Indonesia (0.45%) and the Philippines (0.39%)",
+    "page": "p. 1 [PDF 14]"
+   },
+   {
+    "figure": "25-30% of own-source revenue; nearly two-thirds of tax revenue",
+    "text": "approximately 25%-30% of own-source revenue and nearly two-thirds of tax revenue collections (Reserve Bank of India 2024b)",
+    "page": "p. 1 [PDF 14]"
+   },
+   {
+    "figure": "30 ULBs, 21 states/UTs",
+    "text": "30 cities across 21 states and union territories from 2016 to 2025 (Exec. Summary); 'FY2017 to FY2025' (p. 7)",
+    "page": "p. x [PDF 11]; p. 7 [PDF 20]"
+   },
+   {
+    "figure": "44 times spread",
+    "text": "per capita collections differing by as much as 44 times between the highest- and lowest-performing cities",
+    "page": "p. x [PDF 11]; p. 8 [PDF 21]. (Foreword says 'more than 40 times', p. vi.)"
+   },
+   {
+    "figure": "Sample average Rs1,438; up to 12x potential",
+    "text": "Average for 30 ULBs - Rs1,438 ... lagging ULBs have the potential to increase their per capita collection by up to 12 times",
+    "page": "p. 8 [PDF 21]"
+   },
+   {
+    "figure": "Pune Rs5,104 ($250); OECD $947",
+    "text": "Pune, the top-performing city in the sample ULBs, reported per capita property tax collection of Rs5,104 ($250), which is nearly one-fourth of the OECD average of $947",
+    "page": "p. 8 [PDF 21]"
+   },
+   {
+    "figure": "NYC over 14 times Pune",
+    "text": "New York City collects over 14 times more than Pune (Lander 2023)",
+    "page": "p. 9 [PDF 22]"
+   },
+   {
+    "figure": "56% / 71% / 57% / 41%",
+    "text": "around 56% of assessed properties translate into actual collections across the sample. ... large ULBs, where around 71% ... 57% in medium ULBs and just 41% in small ULBs",
+    "page": "p. 11 [PDF 24]"
+   },
+   {
+    "figure": "Assessed-property growth 8-10% large, ~13% medium, ~5% small",
+    "text": "Large ULBs recorded an average annual growth rate of 8%-10% ... medium ULBs grow faster at around 13% ... small ULBs average only about 5%",
+    "page": "p. 11 [PDF 24]"
+   },
+   {
+    "figure": "Mumbai exemption",
+    "text": "Mumbai exempts all properties below 46.5 square meters under state law ... out of approximately 1 million assessed properties, just 5,843 are recorded as exempted",
+    "page": "p. 11 [PDF 24]"
+   },
+   {
+    "figure": "Survey requirements",
+    "text": "In 10 of the 30 sampled ULBs, there is no legal requirement for periodic property surveys, while in the remaining 20 ULBs, state laws mandate revisions every 1-5 years",
+    "page": "p. 11 [PDF 24]"
+   },
+   {
+    "figure": "GIS adoption 23; eight ULBs >50%",
+    "text": "23 ULBs have adopted GIS-based property mapping ... eight ULBs implemented GIS and reported an increase of more than 50% in per capita demand and collection ... non-GIS ... 18% in per capita demand and 5% in per capita collection",
+    "page": "p. 11 [PDF 24]; Box 3 p. 13 [PDF 26]"
+   },
+   {
+    "figure": "Box 3 weighted growth",
+    "text": "weighted average growth in per capita demand was 54%, and collection 57%, over the 2-year period ... non-GIS ULBs ... demand (18%) and collection (5%)",
+    "page": "Box 3, p. 13 [PDF 26]; repeated p. 29 [PDF 42]"
+   },
+   {
+    "figure": "Database integration (Box 3.2)",
+    "text": "ULBs that performed database integration demand over the 2-year period was 36%, while collection ... 51%. ULBs that did not ... lower growth in per capita demand (26%) and collection (38%)",
+    "page": "Box 3, p. 14 [PDF 27]"
+   },
+   {
+    "figure": "Assam electricity link",
+    "text": "over 125,000 new properties were brought into the tax net across 90 ULBs in FY2024, with 76% of assessed and/or reassessed properties successfully linked",
+    "page": "p. 12 [PDF 25]"
+   },
+   {
+    "figure": "Jaipur exemptions",
+    "text": "about 63%-66% of assessed properties being exempted ... estimated annual revenue loss of Rs2,020 million ... another Rs240 million loss per year",
+    "page": "Box 2, p. 12 [PDF 25]"
+   },
+   {
+    "figure": "Valuation bases 16/9/5",
+    "text": "Out of the 30 sample ULBs, 16 ULBs follow ARV, compared to 9 ULBs adopting UAM, and only 5 following CVM",
+    "page": "p. 14 [PDF 27]"
+   },
+   {
+    "figure": "UAM definition",
+    "text": "Under UAM, tax is determined based on predefined per-unit area rate adjusted for factors such as location, use, and age of the property",
+    "page": "p. 14 [PDF 27]"
+   },
+   {
+    "figure": "Visakhapatnam",
+    "text": "transitioned from the annual rental value (ARV) method to capital value method (CVM) ... in financial year (FY) 2022 ... formula-based assessment using land and built-up area multiplied by state-notified guidance values ... compounded annual growth rate of 13% and 16% in current demand and collection up to FY2025",
+    "page": "Box 4, p. 15 [PDF 28]"
+   },
+   {
+    "figure": "Rate revisions",
+    "text": "State laws in 20 ULBs mandate periodic revisions within a 1-5-year cycle. However ... 17 ULBs have not revised tax rates for more than 5 years",
+    "page": "p. 15 [PDF 28]"
+   },
+   {
+    "figure": "ARV rate 10-14% peak",
+    "text": "for ULBs under ARV valuation method, per capita property tax revenue peaks at the moderate tax rate range of 10%-14%",
+    "page": "p. 16 [PDF 29]"
+   },
+   {
+    "figure": "Korea CMAS",
+    "text": "reduce annual field survey costs to 25% and cut survey time per assessor by up to 75% (Chae and Kwon 2018)",
+    "page": "p. 16 [PDF 29]"
+   },
+   {
+    "figure": "Tribunals",
+    "text": "only 7 ULBs (Agartala, Bhopal, Chennai, Indore, Patna, Pune, and Shillong) have dedicated institutional mechanisms",
+    "page": "p. 17 [PDF 30]"
+   },
+   {
+    "figure": "Total collection efficiency 11%-98%; current 32%-94%",
+    "text": "total collection efficiency ranging between 11% to 98% across 24 ULBs ... current collection efficiency ranging between 32% to 94%",
+    "page": "p. 17 [PDF 30], fn. 9; Exec. Summary p. xi [PDF 12] ('32% to 94%')"
+   },
+   {
+    "figure": "Average total collection efficiency 52%; south 65%",
+    "text": "southern region ... averaging 65% in FY2023, compared with an overall average of 52%",
+    "page": "p. 18 [PDF 31]"
+   },
+   {
+    "figure": "Rebates 5-10%, penalties 15-18% (descriptive)",
+    "text": "early payment rebates between 5% and 10% show higher current and total collection efficiency ... late payment penalties of 15%-18% were observed to have the highest collection efficiency",
+    "page": "p. 19 [PDF 32]; p. 29 [PDF 42]"
+   },
+   {
+    "figure": "Rebates 10-20%, penalty ~20% (regression)",
+    "text": "collection increases as the rebate rate rises to 10%-20%, and declines beyond that threshold ... collection also peaking at annual penalty rates of approximately 20%",
+    "page": "p. 24 [PDF 37]; Table 2 coefficients 4.46 / -11.23 (rebate, rebate^2) and 18.38 / -45.97 (penalty, penalty^2), col. 6 [PDF 37]"
+   },
+   {
+    "figure": "Regression sample",
+    "text": "data from 20 ULBs ... FY2019 to FY2024 ... ordinary least squares models",
+    "page": "p. 21 [PDF 34]; Table 1: 107 observations, 20 clusters; Table 2: 91 observations, 17 clusters [PDF 36, 38]"
+   },
+   {
+    "figure": "GIS 116% (0.77)",
+    "text": "associated with an increase in tax demand by 116% (corresponding to the 0.77 coefficient)",
+    "page": "p. 23 [PDF 36]; Table 1 col. 9: 0.77*** (0.26)"
+   },
+   {
+    "figure": "Database integration 25% (0.22)",
+    "text": "improves per capita property tax demand by about 25% (corresponding to 0.22 coefficient in column 9)",
+    "page": "p. 24 [PDF 37]; Table 1 col. 9: 0.22 (0.14), not significant at 10% in col. 9 (starred only in col. 6 and 10)"
+   },
+   {
+    "figure": "UAM dummy",
+    "text": "applying a unit area methodology for valuation has a negative effect ... these results are not statistically significant",
+    "page": "p. 24 [PDF 37]; Table 1 coefficients -0.05, -0.02, 0.01, 0.04, -0.05, -0.04, -0.38 (17-city col.)"
+   },
+   {
+    "figure": "Tax-rate revision about 5%",
+    "text": "tax rate revisions have a positive but small impact (5%) on property tax demand",
+    "page": "p. 24 [PDF 37]; Table 1 col. 9: 0.05 (0.19)"
+   },
+   {
+    "figure": "Digital billing 24%-27%",
+    "text": "digital billing and reminders exhibit the strongest and most consistent positive association with collections, with 24%-27% higher per capita collection",
+    "page": "p. 24 [PDF 37]; Table 2 col. 6: 0.24* (0.14)"
+   },
+   {
+    "figure": "Counterfactual gains",
+    "text": "estimated gains ranging from Rs225 to Rs2,124 per capita (average Rs761) [GIS, six cities]; Rs49 to Rs346 (average Rs164) [database integration, seven cities]; Rs22 to Rs1,892 (average Rs331) [collection efficiency to 71%]; Rs24 to Rs497 (average Rs223) [digital]",
+    "page": "pp. 25-26 [PDF 38-39]"
+   },
+   {
+    "figure": "Rs634 per capita / Rs53 billion",
+    "text": "the 20 cities can increase their property tax revenue by Rs634 per capita or about Rs53 billion annually",
+    "page": "p. 26 [PDF 39]"
+   },
+   {
+    "figure": "Benchmarking",
+    "text": "Cities above 1 million population collect, on average, nearly double the per capita property taxes in smaller cities",
+    "page": "p. 27 [PDF 40]"
+   },
+   {
+    "figure": "Chennai 90% FY2023",
+    "text": "Chennai reported a 90% increase in collections in FY2023, due to database integration combined with GIS-based property mapping and tax rate rationalization",
+    "page": "p. 29 [PDF 42]"
+   },
+   {
+    "figure": "Tax collections growth",
+    "text": "Property tax collections have grown by about 50% between fiscal year 2018 (FY) and FY2023",
+    "page": "p. x [PDF 11]; Box 1 p. 3 [PDF 16]: 248 ULBs Rs191 billion FY2016 -> Rs236 billion FY2022 (about 3.6% annually) -> Rs292 billion FY2024 (about 11.2% CAGR over FY2023-FY2024)"
+   },
+   {
+    "figure": "Caution on causality",
+    "text": "the empirical findings are best interpreted as reflections on emerging structural relationships rather than causal estimates",
+    "page": "p. 26 [PDF 39]"
+   }
+  ],
+  "scanner_premise_errors": [
+   "'42 pp., institutional authorship': the PDF has 48 pages (printed body pp. 1-33 plus roman front matter and back cover) and credits named authors Liming Chen and Chinmaya Goyal (cover, PDF p. 1).",
+   "'Regressions across 30 Indian cities': descriptive analysis covers 30 ULBs, but the regressions use 20 cities (17 in the collection model); pp. 21-22, Tables 1-2.",
+   "'Regular valuation updates' as a regression driver: tax-rate revision is a dummy (small, insignificant, about 5%); no valuation-update-frequency effect is estimated and the valuation-method variable is a unit-area-method dummy only (Box 5 p. 22; Table 1 p. 23). 'Incentives' enter as rebate/penalty rates with squared terms (Table 2 p. 24).",
+   "'Tier 2 institutional report' (scan reason): by the editorial rule an ADB publication is Tier 1, qualified by the authors-only disclaimer on the copyright page.",
+   "Scan context says 'Analytics from 30 Indian cities... collection benchmarking by economic conditions': accurate, but the benchmarking is a simple scatter against household consumption (MPCE), not a regression (p. 27, Fig. 11).",
+   "The scan's framing of reform effects as drivers overstates certainty; the report disclaims causality (p. 26). Executive Summary says capital-value transition is 'essential' (p. xi), but no regression tests it."
+  ],
+  "backlog_leads": [
+   "Roy, D. (2026), Enhancing Property Tax, CSEP Working Paper No. 111 -- source of the 0.15%-of-GDP figure; could reconcile with the MoHUA page's 'under 0.2%' (Tier 1 if CSEP is treated as an established think tank; verify tier).",
+   "World Bank Group (2020), Property Taxation in India: Issues Impacting Revenue Performance and Suggestions for Reform (Awasthi and Nagarajan, Discussion Paper 5) and World Bank (2020) Property Tax Diagnostic Manual -- Tier 1 anchors for ARV/UAM/CVM history in India.",
+   "MoHUA (2020), A Toolkit for Property Tax Reforms, Vol. 1 -- official Indian government source for the five-stage value chain.",
+   "ADB (2023), Leveraging Technology for Property Tax Management in Asia and the Pacific (Korea CMAS, p. 16) and ADB Brief No. 373 (2025), Reforming the Property Tax Collection System in Urban Local Bodies of Assam -- possible follow-ups on GIS/electricity-link linkage.",
+   "Chae and Kwon (2018), Korea's Mass Assessment System of Land Pricing for Taxation -- land-parcel mass appraisal; check against existing world-bank-korea-land-property-valuation page.",
+   "Sixteenth Finance Commission Report (2026-2031) municipal property-tax data (248-ULB series, Box 1 p. 3) and Fifteenth Finance Commission grant conditions tying grants to property-tax reforms (p. 15) -- no wiki coverage of either.",
+   "Reserve Bank of India (2024b), Report on Municipal Finances -- official source for 25-30% own-source and two-thirds-of-tax shares.",
+   "Janaagraha (cityfinance.in analysis) -- 50% FY2018-FY2023 growth claim (Box 1) originates there.",
+   "Existing BACKLOG lead: Mishra and Mishra, Public Finance for Cities (OUP), ch. 3 on Patna, Hyderabad, Bengaluru -- complements this report.",
+   "Possible later page: places/india.md (none exists) once three or more India property-tax pages exist; this report, Telangana, MoHUA, Duflo et al. would form the cluster."
+  ]
+ }
+]

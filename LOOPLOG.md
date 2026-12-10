@@ -6678,3 +6678,29 @@ checked once (it says only that consultation closed) and the meetings site is a 
 
 Lint 0 errors; inventory 1048 pages, 0 orphans. Ledger: 0 pending, 559 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-10 — Wellington votes land value down; ADB's 30-city India report becomes a research page
+
+Two pieces of work. (1) The time-bound BACKLOG VERIFY on Wellington: a web search found RNZ's
+10 Dec report (Anya Fielding), served in full — the planning and finance committee voted
+unanimously against moving the general rate to land value and 10–8 to send a cut in the
+commercial differential (3.7→3.0 over six years) to February consultation; the deputy mayor's
+stated ground was unreliable land valuations. Carried on the events page (new decision
+paragraph, overview, excerpt, timeline and nuances updated, source 14) and the New Zealand page
+(source 20); committed and synced before the queue item so the live pages stopped saying a
+decision was pending. The council's own release and minutes remain unreachable from here
+(wellington.govt.nz 403; meetings site is a script shell) and are left as a re-sourcing lead.
+(2) One scanner item: ADB research report, Chen & Goyal, *Key Drivers and Policy Pathways for
+Enhancing Property Tax Performance: Evidence from India* (10 Dec). Open PDF, 48 pages. T0
+recommended a NEW page; a Sonnet writer produced it from the brief and T1 verified every figure
+by grep against the saved text (one quotation checked across a line break; the exemption
+sentence traced to Box 2). The page states plainly that the report is base-agnostic, never
+splits land from improvements, and calls a capital-value move "essential" without testing it.
+Four inbound links added (MoHUA VCF, Telangana CURE, Chennai outsourcing, mass appraisal), and
+eleven "the wiki"/"this wiki" self-references removed across those pages. Scanner premise
+errors recorded ("Tier 2 institutional"; 30-city regressions; valuation updates as a tested
+driver). Tiers: Chen & Goyal/ADB added. BACKLOG LEAD to reconcile the 0.15%/0.2% GDP figures
+via Roy (CSEP) and the World Bank's 2020 India paper.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 560 consumed. Merged to main
+and Ghost-synced.

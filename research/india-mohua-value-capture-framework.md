@@ -5,7 +5,7 @@ subcategory: wiki-research-urban
 tags: [research, land-value-capture, india, infrastructure-financing, tif, betterment-levy, tdr]
 authors: []
 year: 2026
-last_reviewed: 2026-08-16
+last_reviewed: 2026-12-10
 source_url: https://www.impriindia.com/insights/policy-update/value-capture-financing-framework-mohua-2017-can-land-value-capture-finally-transform-urban-infrastructure-financing-in-india/
 tier: important
 stub: false
@@ -43,8 +43,8 @@ The VCF Framework offers states and cities a menu:
 6. **Tax Increment Financing (TIF)** and special assessment districts.
 
 The framework additionally recommends land pooling, land readjustment, and zoning
-incentives as implementation mechanisms — the same instrument family this wiki already
-documents for [India-adjacent](/wiki/land-pooling/) and other Asian cases.
+incentives as implementation mechanisms — the same instrument family documented for
+[India-adjacent](/wiki/land-pooling/) and other Asian cases.
 
 ## Concrete Examples — Mixed Results
 
@@ -87,17 +87,23 @@ needs nearly US$840 billion for urban infrastructure by 2036** — roughly 1.2% 
 year — while actual urban infrastructure spending from 2011–2018 reached only about 0.6%
 of GDP, half the estimated need.
 
+A 2026 Asian Development Bank study of 30 Indian cities puts national property-tax
+collections at about 0.15% of GDP against roughly 0.95% in the OECD, finds per-capita
+collections varying by as much as 44 times between the best- and worst-performing cities,
+and attributes the gap largely to administration and policy design rather than to income
+alone ([Chen & Goyal, ADB 2026](/wiki/adb-chen-goyal-india-property-tax-performance/)).
+
 ## Relation to the Georgist Case
 
 India is a case study in a familiar wiki pattern: a government-issued, well-designed menu
 of value-capture instruments that remains under-adopted not for lack of theoretical
 soundness but for lack of administrative capacity and political mandate — the same
-tension this wiki documents in [Franzsen & McCluskey's African property-tax
+tension documented in [Franzsen & McCluskey's African property-tax
 survey](/wiki/franzsen-mccluskey-property-tax-africa/) and the [World Bank's cross-country
 determinants study](/wiki/world-bank-property-tax-determinants/). India's case is
 distinctive for its scale: the largest population and among the largest urbanization
-programs of any country the wiki covers, set against one of the lowest property-tax
-takes as a share of GDP the wiki documents anywhere. The Delhi Metro and Bandra-Kurla
+programs of any large country, set against one of the lowest property-tax
+takes as a share of GDP recorded anywhere. The Delhi Metro and Bandra-Kurla
 Complex cases are useful, working counter-examples showing individual large infrastructure
 authorities *can* successfully self-fund through value capture even where the general
 municipal tax base cannot.
@@ -109,8 +115,8 @@ municipal tax base cannot.
   framework's own text and any government evaluation of its nine-year track record have
   not been consulted here.
 - **Scope note.** This page is scoped narrowly to the VCF Framework and its
-  implementation record, not a full India country profile — the wiki has no general
-  places/ page for India yet; a future, more comprehensive country profile (covering
+  implementation record, not a full India country profile — there is no general
+  country page for India yet; a future, more comprehensive country profile (covering
   broader property-tax history, land reform, and Georgist reception) remains an open gap
   this page does not attempt to fill.
 
@@ -124,9 +130,10 @@ municipal tax base cannot.
 
 - [Land Value Capture](/wiki/land-value-capture/)
 - [Land Pooling / Readjustment](/wiki/land-pooling/)
+- [Property-Tax Performance in 30 Indian Cities (Chen & Goyal, ADB 2026)](/wiki/adb-chen-goyal-india-property-tax-performance/) — the administrative drivers behind India's thin property-tax base
 - [Franzsen & McCluskey: Property Tax in Africa](/wiki/franzsen-mccluskey-property-tax-africa/)
 - [World Bank: Determinants of Property Tax Revenue](/wiki/world-bank-property-tax-determinants/)
-- [Hong Kong](/wiki/hong-kong/) · [Singapore](/wiki/singapore/) — the wiki's other major Asian land-value-capture case studies
+- [Hong Kong](/wiki/hong-kong/) · [Singapore](/wiki/singapore/) — the other major Asian land-value-capture case studies
 - [Danandjojo, Ramezani & Woltjer (2026): Layered Land Rights and LVC in Jakarta](/wiki/danandjojo-jakarta-lvc-governance/) — a comparable developing-Asia LVC-implementation case study, with a different (decentralized-governance) primary obstacle
 - [Telangana's CURE Bill (2026)](/wiki/telangana-cure-bill-hyderabad/) — a 2026 Indian proposal to shift a major metropolitan property tax from annual rental value onto a land-value base, against the weak national property-tax capacity this page documents
 

@@ -5,7 +5,7 @@ tags: [objections, assessment, valuation, lvt, critique]
 stub: false
 status: "Addressed — assessment is a known, solvable problem"
 excerpt: "The most common practical objection to LVT — that you can't separate land value from building value — and the empirical and methodological responses to it."
-last_reviewed: 2026-11-08
+last_reviewed: 2026-12-10
 ---
 
 ## The Objection
@@ -54,6 +54,7 @@ Assessment difficulty raises the **cost and care** of implementing LVT well; it 
 
 ## See Also
 
+- [Chen & Goyal (ADB, 2026): Property-Tax Performance in 30 Indian Cities](/wiki/adb-chen-goyal-india-property-tax-performance/) — what assessment capacity looks like in practice (surveys, GIS, integrated records) in a country where most cities still tax annual rental value; silent on separating land from buildings
 - [Howard & Wong: Commercial Property Tax Misvaluation](/wiki/howard-wong-commercial-property-tax-misvaluation/) — thin-market assessment error measured nationally for commercial property; does not test land values
 - ["LVT Enables Corrupt Assessors and Will Be Gamed"](/wiki/lvt-invites-assessment-corruption/) — the companion political-economy objection: not whether land value can be measured, but whether the measurer can be trusted
 - [Domesday Book (1086)](/wiki/domesday-book/) — an 11th-century nationwide land-value survey showing large-scale land assessment is not a modern invention requiring modern tools.

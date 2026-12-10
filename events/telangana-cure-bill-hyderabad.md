@@ -4,12 +4,12 @@ category: events
 tags: [events, india, telangana, hyderabad, property-tax, land-value, urban-governance, transition-design]
 stub: false
 excerpt: "A 2026 bill before the Telangana Assembly would replace Hyderabad's annual-rental-value property tax with rates struck on land value, 0.10–0.50% residential and 0.50% on vacant plots, phased in at 20% a year: one of the largest land-value-based municipal tax bases in India."
-last_reviewed: 2026-10-21
+last_reviewed: 2026-12-10
 ---
 
 ## Overview
 
-The **Core Urban Region (CURE) Bill 2026**, introduced in the Telangana Legislative Assembly in September 2026, proposes replacing the Greater Hyderabad Municipal Corporation Act 1955 with a single legal and administrative framework for the Hyderabad metropolitan area.[1] Most of the bill concerns urban governance — consolidating agencies under "one city, one administration, one law" across the GHMC, Malkajgiri and Cyberabad municipal corporations within the Outer Ring Road.[1] But buried inside its 319 sections is a proposal of direct interest to this wiki: **Hyderabad's property tax would move from an annual-rental-value base to a land-value base.**
+The **Core Urban Region (CURE) Bill 2026**, introduced in the Telangana Legislative Assembly in September 2026, proposes replacing the Greater Hyderabad Municipal Corporation Act 1955 with a single legal and administrative framework for the Hyderabad metropolitan area.[1] Most of the bill concerns urban governance — consolidating agencies under "one city, one administration, one law" across the GHMC, Malkajgiri and Cyberabad municipal corporations within the Outer Ring Road.[1] But buried inside its 319 sections is a proposal of direct interest to the land-value-tax debate: **Hyderabad's property tax would move from an annual-rental-value base to a land-value base.**
 
 The bill has been introduced, not passed. Everything below describes a legislative proposal.
 
@@ -25,7 +25,7 @@ India's municipal property taxes are predominantly struck on **annual rental val
 
 Two features are worth drawing out. First, **vacant plots are taxed at 0.50%** — at or above the top of the residential band, so an undeveloped site in a residential area would face a higher rate than a built one. That is a [speculative vacancy](/wiki/speculative-vacancy/) instrument in substance, whether or not it is framed as one. Second, the non-residential ceiling of 2% is four times the residential ceiling, so the proposal is not a uniform land tax but a land-value base with class-differentiated rates.
 
-For the wiki's purposes the significant point is the *base*, not the rates: a metropolitan property tax struck on land value rather than on rental value of structures is uncommon at this scale in India, where [the national property-tax take runs under 0.2% of GDP](/wiki/india-mohua-value-capture-framework/) against an OECD average of 1.1%.
+The significant point is the *base*, not the rates: a metropolitan property tax struck on land value rather than on rental value of structures is uncommon at this scale in India, where [the national property-tax take runs under 0.2% of GDP](/wiki/india-mohua-value-capture-framework/) against an OECD average of 1.1%. In an Asian Development Bank sample of 30 Indian cities, 16 levied property tax on annual rental value, 9 on the unit area method and 5 on a capital-value basis, and 17 had not revised their rates for more than five years ([Chen & Goyal, ADB 2026](/wiki/adb-chen-goyal-india-property-tax-performance/)).
 
 ## The Phase-In, and Its Ratchet
 
@@ -33,7 +33,7 @@ The bill proposes a capped transition rather than an immediate switch, and the d
 
 The asymmetry is the part worth noting. Where the new calculation would *lower* a bill — the reported example is an existing ₹20,000 against a computed benchmark of ₹15,000 — the bill proposes that **the existing ₹20,000 continues as the benchmark instead of the tax being reduced**.[1] So increases are phased in and decreases are not passed on at all. This is a revenue-protective ratchet, and it means the transition is not a neutral glide toward the new base: over the phase-in period the effective base is "the higher of old and new," which will collect more than either system would on its own. Anyone reading this as a clean natural experiment in switching tax bases should account for that.
 
-The phase-in design is nonetheless a real-world instance of the gradualism the wiki's [transition wealth shock](/wiki/lvt-transition-wealth-shock/) coverage treats as the standard answer to switching costs — here applied to a base change rather than a rate increase.
+The phase-in design is nonetheless a real-world instance of the gradualism that the [transition wealth shock](/wiki/lvt-transition-wealth-shock/) literature treats as the standard answer to switching costs — here applied to a base change rather than a rate increase.
 
 ## What the "No Water or Power" Provision Actually Is
 
@@ -45,12 +45,12 @@ The bill's enforcement provisions against unauthorised buildings run in parallel
 
 The draft was put out for public feedback between 4 and 24 July 2026, drawing 4,107 online submissions and around 400 objections by email. **Property tax was the largest single concern, with 2,465 submissions opposing an increase** — a clear majority of all submissions received.[1] The government states that some suggestions were incorporated into the introduced bill. Opposition parties filed suggestions (MIM 18, BJP five, with BJP MP Raghunandan Rao filing six individually).[1]
 
-That reception is itself a data point for the wiki's [homevoter](/wiki/homevoters-will-block-lvt/) coverage: a shift toward land-value assessment drew organised objection at the consultation stage, before any bill had passed, and objections concentrated on the tax rather than on the far more intrusive utility-disconnection and demolition powers in the same bill.
+That reception is itself a data point for the [homevoter](/wiki/homevoters-will-block-lvt/) objection: a shift toward land-value assessment drew organised objection at the consultation stage, before any bill had passed, and objections concentrated on the tax rather than on the far more intrusive utility-disconnection and demolition powers in the same bill.
 
 ## Limits and Open Questions
 
 - **Not law.** The bill was introduced in September 2026. Its final form, passage and commencement are all unresolved, and property tax was the most-objected-to element during consultation.
-- **"Land value" is undefined here.** The source does not state how land value would be assessed, by whom, on what cycle, or against what evidence base — the questions the wiki's [mass appraisal](/wiki/mass-appraisal-methods/) page treats as decisive. A land-value base is only as good as the valuation apparatus behind it, and none is described.
+- **"Land value" is undefined here.** The source does not state how land value would be assessed, by whom, on what cycle, or against what evidence base — the questions that [mass appraisal](/wiki/mass-appraisal-methods/) practice treats as decisive. A land-value base is only as good as the valuation apparatus behind it, and none is described.
 - **Single-source.** This page rests on one regional news report of a bill text not read directly. Section numbers and rate bands should be checked against the bill itself before being relied on.
 - **Not a Georgist proposal.** Nothing in the reporting suggests the drafters are working from a land-value-taxation rationale; the change appears within a broad urban-governance consolidation, and the stated motivations are administrative. The page records what the instrument *is*, not an intent.
 
@@ -66,4 +66,4 @@ That reception is itself a data point for the wiki's [homevoter](/wiki/homevoter
 
 ## Sources
 
-1. Newsmeter Network, "Value-based property tax, no water or power: What Telangana's CURE law means for Hyderabad," *Newsmeter*, 12 September 2026. [newsmeter.in](https://newsmeter.in/hyderabad/value-based-property-tax-no-water-or-power-what-telanganas-cure-law-means-for-hyderabad-775392) — fetched via curl with a browser user-agent and read in full 2026-09-18, with all figures verified against the fetched article text — used for the CURE 2026 Bill's introduction and its replacement of the GHMC Act 1955, the "one city, one administration, one law" framing and the GHMC/Malkajgiri/Cyberabad ORR coverage, the bill's structure (five parts, 43 chapters, 319 sections, nine schedules), the shift from annual-rental-value to land-value-based property tax and the three rate bands, the 20%-per-year phase-in worked example and the benchmark-retention rule where the new calculation would be lower, the Section 164/165/167 enforcement provisions and the 100–300% penalty range, the Section 22-A(1)(a) registration prohibition, and the July 2026 consultation figures (4,107 submissions, ~400 email objections, 2,465 opposing a property-tax increase). A single regional news report describing a bill; the bill text itself was not read, and the section numbers and rates above are as reported (B-claim). The observation that the phase-in operates as a one-way ratchet is this wiki's reading of the described rule, not a characterisation made by the source.
+1. Newsmeter Network, "Value-based property tax, no water or power: What Telangana's CURE law means for Hyderabad," *Newsmeter*, 12 September 2026. [newsmeter.in](https://newsmeter.in/hyderabad/value-based-property-tax-no-water-or-power-what-telanganas-cure-law-means-for-hyderabad-775392) — fetched via curl with a browser user-agent and read in full 2026-09-18, with all figures verified against the fetched article text — used for the CURE 2026 Bill's introduction and its replacement of the GHMC Act 1955, the "one city, one administration, one law" framing and the GHMC/Malkajgiri/Cyberabad ORR coverage, the bill's structure (five parts, 43 chapters, 319 sections, nine schedules), the shift from annual-rental-value to land-value-based property tax and the three rate bands, the 20%-per-year phase-in worked example and the benchmark-retention rule where the new calculation would be lower, the Section 164/165/167 enforcement provisions and the 100–300% penalty range, the Section 22-A(1)(a) registration prohibition, and the July 2026 consultation figures (4,107 submissions, ~400 email objections, 2,465 opposing a property-tax increase). A single regional news report describing a bill; the bill text itself was not read, and the section numbers and rates above are as reported (B-claim). The observation that the phase-in operates as a one-way ratchet is an editorial reading of the described rule, not a characterisation made by the source.

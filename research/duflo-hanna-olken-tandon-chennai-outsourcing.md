@@ -7,7 +7,7 @@ authors:
 bears_on_objections: [land-cannot-be-assessed, lvt-invites-assessment-corruption]
 category: research
 excerpt: "A randomized experiment in Chennai, India finds government tax inspectors raised nearly double the property-tax revenue of outsourced contractors and were verified as more accurate — rigid lowest-bid procurement, not weak incentives, drove private firms' underperformance."
-last_reviewed: 2026-09-02
+last_reviewed: 2026-12-10
 source_url: https://www.nber.org/papers/w35610
 stub: false
 subcategory: wiki-research-lvt
@@ -29,7 +29,7 @@ year: 2026
 "The Limits of Government Outsourcing: Property Tax Re-Assessments in India," by **Esther
 Duflo** (MIT & University of Zurich), **Rema Hanna** (Harvard Kennedy School), **Benjamin A.
 Olken** (MIT), and **Shreya Tandon** (Cornerstone Research), is NBER Working Paper 35610
-(August 2026). It adds a direct answer to a question the wiki's [assessment feasibility
+(August 2026). It adds a direct answer to a question the [assessment feasibility
 objection](/wiki/land-cannot-be-assessed/) treats mostly as a methodology problem: when a
 government outsources land/property assessment to private firms, who actually does it
 better?
@@ -81,14 +81,14 @@ government outsourcing may go beyond multitasking issues" — the classic Hart, 
 
 ## Relation to the Georgist Case
 
-This is a genuinely new dimension for the wiki's assessment-quality coverage: not *whether*
+This is a distinct dimension of assessment quality: not *whether*
 land or property value can be measured accurately (the [assessment
 objection](/wiki/land-cannot-be-assessed/)'s usual frame), but *who* should do the measuring
 when a government's own capacity is stretched. The finding cuts against a common
 implementation instinct — that outsourcing to the private sector improves administrative
 capacity — and instead identifies a specific, fixable mechanism (rigid lowest-bid procurement
 discouraging skilled firms from bidding) rather than a general claim that government is
-inherently better. It is also indirectly relevant to the wiki's [assessment-corruption
+inherently better. It is also indirectly relevant to the [assessment-corruption
 objection](/wiki/lvt-invites-assessment-corruption/): the same anti-corruption
 procurement rule (no discretion to favor higher-quality, higher-priced bidders) that is meant
 to limit bribery here produced a *different* failure mode — driving away the more competent
@@ -118,6 +118,7 @@ firms entirely.
 - [Objection: Land Value Can't Be Assessed Accurately](/wiki/land-cannot-be-assessed/)
 - [Objection: LVT Enables Corrupt Assessors and Will Be Gamed](/wiki/lvt-invites-assessment-corruption/)
 - [Bergeron, Tourek & Weigel: DRC Property Tax](/wiki/bergeron-tourek-weigel-drc-property-tax/)
+- [Chen & Goyal (ADB, 2026): Property-Tax Performance in 30 Indian Cities](/wiki/adb-chen-goyal-india-property-tax-performance/) — a 30-city survey locating India's constraints in enumeration, GIS mapping and collection rather than in valuation method
 - [Tourek: DRC Progressive Property Tax](/wiki/tourek-drc-progressive-property-tax/)
 - [Franzsen & McCluskey: Property Tax in Africa](/wiki/franzsen-mccluskey-property-tax-africa/)
 - [India MoHUA Value Capture Financing Framework](/wiki/india-mohua-value-capture-framework/)

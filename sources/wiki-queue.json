@@ -1,16 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://www.adb.org/publications/property-tax-performance-evidence-india",
-      "title": "Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: NEW Asian Development Bank research report published 10 December 2026 (today). Analyses property tax performance across 30 Indian cities via regression on growth drivers — GIS-based property mapping, integrated databases, regular valuation updates, digital billing, effective incentives — and argues comprehensive property tax reform would strengthen municipal finances, service delivery and urban creditworthiness. Tier 2 institutional report, CC BY 3.0 IGO. Verified absent 12-10: registry, inventory, consumed, live queue, buckets, wiki content and #progressdotorg history (496 msgs, 0 needle hits). Enriches thin India coverage (BACKLOG lead notes only Gujarat TPS, MoHUA value capture, Chennai RCT, Telangana CURE, 2024 mineral-royalty ruling). Distinct from the referenced MoHUA/NIPFP study.",
-      "context": "Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India — Asian Development Bank research report, Manila, published 10 December 2026 (42 pp.; institutional authorship, no named byline; CC BY 3.0 IGO license; scan published_date 2026-12-10; page dataLayer DateUploaded 10-Dec-2026). Data analytics from 30 Indian cities; contents include framework and methodology, key findings, quantifying growth drivers via regression, collection benchmarking by economic conditions, policy implications. Live URL verified 2026-12-10 via web_extract and curl (HTTP 200, full content served; no bot wall). Scan title carried a \" | Asian Development Bank\" suffix — the entry title is the real page H1. Queued under its scan-URL form, byte for byte from the scan JSON.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-10T12:03:52.121350+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7043,6 +7032,20 @@
       "wiki_page": "events/2026-wellington-rating-policies-review.md",
       "triage_date": "2026-12-09",
       "notes": "superseded 2026-12-09 — the Scoop page returned HTTP 202 with an empty body to the one ordinary request (not retried; the scanner's 'use extraction tooling' suggestion is outside policy). wellington.govt.nz listing pages returned 403, and meetings.wellington.govt.nz is a script-only shell. The same facts were obtained from Radio New Zealand (Ellen O'Dwyer, 8 Dec 2026, served in full): 4,794 submissions on the rating-base question, 79% opposed / 19% in support, 84% / 14% among business owners; committee decision 10 December. Carried as a new 'Consultation Outcome' section and timeline/overview updates on the Wellington events page (source 13) and a sentence on the New Zealand page (source 19), both attributed to RNZ with a note to re-source to the council's own release and staff report when reachable. Scanner premise checks: the 5,686 total-submissions figure, the Option A/B framing, the $600k–$2m estimate and the February 2027 date were NOT verified (Scoop unread) and were not written; RNZ's 4,794 is the count on the land-value question. T0 recommended DEFER; T1 located an open public-broadcaster source instead. BACKLOG VERIFY for the 10 December decision and the staff report."
+    },
+    {
+      "url": "https://www.adb.org/publications/property-tax-performance-evidence-india",
+      "title": "Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW Asian Development Bank research report published 10 December 2026 (today). Analyses property tax performance across 30 Indian cities via regression on growth drivers — GIS-based property mapping, integrated databases, regular valuation updates, digital billing, effective incentives — and argues comprehensive property tax reform would strengthen municipal finances, service delivery and urban creditworthiness. Tier 2 institutional report, CC BY 3.0 IGO. Verified absent 12-10: registry, inventory, consumed, live queue, buckets, wiki content and #progressdotorg history (496 msgs, 0 needle hits). Enriches thin India coverage (BACKLOG lead notes only Gujarat TPS, MoHUA value capture, Chennai RCT, Telangana CURE, 2024 mineral-royalty ruling). Distinct from the referenced MoHUA/NIPFP study.",
+      "context": "Key Drivers and Policy Pathways for Enhancing Property Tax Performance: Evidence from India — Asian Development Bank research report, Manila, published 10 December 2026 (42 pp.; institutional authorship, no named byline; CC BY 3.0 IGO license; scan published_date 2026-12-10; page dataLayer DateUploaded 10-Dec-2026). Data analytics from 30 Indian cities; contents include framework and methodology, key findings, quantifying growth drivers via regression, collection benchmarking by economic conditions, policy implications. Live URL verified 2026-12-10 via web_extract and curl (HTTP 200, full content served; no bot wall). Scan title carried a \" | Asian Development Bank\" suffix — the entry title is the real page H1. Queued under its scan-URL form, byte for byte from the scan JSON.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-10T12:03:52.121350+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "research/adb-chen-goyal-india-property-tax-performance.md",
+      "triage_date": "2026-12-10",
+      "notes": "Publication page and PDF served openly (200, CC BY 3.0 IGO; 48 PDF pages, not 42; named authors Liming Chen and Chinmaya Goyal, not institutional). NEW research page written by a Sonnet writer from the T0 brief and reviewed by T1: every figure grep-verified in the saved text (0.15% vs 0.95% of GDP; 44× spread; ₹1,438 average, Pune ₹5,104; 56%/71%/57%/41% conversion; Mumbai 46.5 m² exemption, Jaipur 63–66% and ₹2,020m; 10 of 30 ULBs without survey mandate, 23 with GIS mostly one-time; GIS 54%/57% vs 18%/5%; coefficients 0.77 (116%) and 0.22 (25%, s.e. 0.14); 16 ARV/9 UAM/5 CVM; 17 ULBs unrevised >5 years; 32–94% collection efficiency; 24–27% digital billing; ₹634 per capita / ₹53bn; 'emerging structural relationships rather than causal estimates'). The report is base-agnostic and never splits land from improvements; the page says so and frames it as evidence on administrative preconditions. Inbound links added on the MoHUA VCF page, the Telangana CURE page, the Chennai outsourcing page and the mass-appraisal page (with self-reference cleanups on all four). Scanner premise errors: 'Tier 2 institutional' (ADB is Tier 1, with the authors' disclaimer); 'regressions across 30 cities' (20, 17 for collections); 'regular valuation updates' as a tested driver (only a tax-rate-revision dummy, insignificant). BACKLOG leads for Roy (CSEP 2026) and the World Bank 2020 India property-tax paper."
     }
   ],
   "last_updated": "2026-12-10T12:03:52.121350+00:00",
