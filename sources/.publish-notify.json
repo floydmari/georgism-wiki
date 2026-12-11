@@ -2724,7 +2724,7 @@
         "rentier"
       ],
       "action": "updated",
-      "published_at": "2026-10-31T11:33:55.000Z",
+      "published_at": "2026-12-11T11:13:57.000Z",
       "notified": false
     },
     {
@@ -3466,6 +3466,25 @@
       ],
       "action": "updated",
       "published_at": "2026-12-10T19:18:44.000Z",
+      "notified": false
+    },
+    {
+      "slug": "taxing-tech-rents",
+      "title": "Taxing Tech Rents — an Instrument Comparison",
+      "url": "https://www.progress.org/wiki/taxing-tech-rents/",
+      "category": "concepts",
+      "tags": [
+        "concepts",
+        "data-rents",
+        "platform-economy",
+        "rent-targeting-taxes",
+        "digital-services-tax",
+        "interoperability",
+        "geoism",
+        "quasi-rent"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-11T11:13:54.000Z",
       "notified": false
     }
   ]
