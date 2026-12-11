@@ -1,0 +1,293 @@
+[
+ {
+  "url": "https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno",
+  "title": "Plan G: Avoiding Permanent Techno Feudalism",
+  "subtitle": "Land Value Return is necessary for AI alignment and “Plan A” is doomed without it",
+  "authors": [
+   "Jeremy L. Amadé Hill Edwards",
+   "Lars Doucet"
+  ],
+  "date": "2026-12-07",
+  "access": {
+   "request": "One ordinary GET, curl -sSL, default user agent, no retry",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "saved_paths": [
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11/fetched/plan-g.html",
+    "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11/fetched/plan-g.txt"
+   ],
+   "extractor": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11/scripts/extract.py (python3 -I, path arguments)",
+   "html_bytes": 388670,
+   "text_characters": 33106,
+   "paywall_stub_status": "Open: page metadata says audience 'everyone'; full body served (about 4,500 words per page metadata wordcount 4531; extracted text 33,106 characters including tweet embeds and footnotes). No subscriber stub. A subscribe prompt sits inside the body but does not truncate it. The first extraction attempt cut at the subscribe widget and was redone with a different end marker; no second request was made.",
+   "note_on_embeds": "Charts and tweet images are not in the text; embedded social posts are reproduced as text but are third-party and unchecked."
+  },
+  "tier_judgement": {
+   "Lars Doucet": "Tier 2 on sources/audit/people-tiers.json (listed). Practitioner-author and founder of the Center for Land Economics; origin/proponent only.",
+   "Jeremy L. Amadé Hill Edwards": "Not on the tiers list and unknown to the wiki. The Substack profile in the saved page describes him as 'Geoist, anarchist, constitutionalist. Secretary of the American Journal of Philosophy, Politics & Economics'. That is a movement writer and journal officer, with no academic post or published economics research shown on the page. Judged Tier 2 (advocate/practitioner) by the rubric; not Tier 1. Floyd should confirm before the name is added to the list.",
+   "genre": "Tier 2 regardless of author: an advocacy organisation's blog essay (Center for Land Economics / Progress and Poverty Substack), a policy proposal rather than research. Cite only as the origin of the argument."
+  },
+  "essay_summary": "Locators are the first words of the paragraph. The essay opens with Demis Hassabis's epigraph and 'An increasing number of people sincerely believe…', then names 'Plan A', the AI Futures Project's AI 2040 proposal ('The most prominent AI safety plan…'), and claims that even if alignment is solved 'by default, humanity will be doomed to permanent techno-feudalism' ('Assuming AI radically transforms the world…'). 'AI safety advocates warn…' sets out the mechanism: AI undercuts labour and capital returns while land and natural resources stay scarce. A tweet-laden section on AI safety going mainstream follows. 'Scarcity in an automated future' invokes the Baumol effect and says 'In the long term, capital’s share will eventually shrink and land will capture the majority of the gains' ('AI is capital…'); 'This outcome is scary…' adds irreversibility. 'The Way Out' answers Hassabis's question with 'Geoism'. The longest part summarises Plan A (permit auctions funding a Citizen's Dividend; $1m per American by 2035) and argues that 30-50 percent of dividend dollars end up with landowners ('Plan A’s 2035 figures…'). 'Plan G modifies Plan A…' adds an LVT and severance taxes replacing income, sales and capital taxes, plus space-resource leases ('The Geoist design…'), and claims this slows the race. 'We want to emphasize…' concedes everything is contingent on Plan A's AI assumptions.",
+  "factual_claims": [
+   {
+    "text": "AI and robots would start outcompeting humans for every job from programmer to dentist to babysitter, driving down the return to labor.",
+    "locator": "AI safety advocates warn that AI...",
+    "sourced_in_essay": false,
+    "note": "asserted as consequence of safety advocates' premise; no source"
+   },
+   {
+    "text": "robotic manufacturing would create more and more of everything, including other robots, driving down the return to capital.",
+    "locator": "AI safety advocates warn that AI...",
+    "sourced_in_essay": false,
+    "note": "no source"
+   },
+   {
+    "text": "one category of thing would remain scarce—natural resources and land.",
+    "locator": "AI safety advocates warn that AI...",
+    "sourced_in_essay": false,
+    "note": "no source"
+   },
+   {
+    "text": "AI is capital, so in an AI-transformed world, labor’s share of the pie will shrink and capital’s will grow",
+    "locator": "AI is capital, so in an...",
+    "sourced_in_essay": false,
+    "note": "no source; no labour-share data cited"
+   },
+   {
+    "text": "In the long term, capital’s share will eventually shrink and land will capture the majority of the gains, because locations and natural resources are the only things that are fundamentally scarce.",
+    "locator": "AI is capital, so in an...",
+    "sourced_in_essay": false,
+    "note": "no source; compare Korinek & Stiglitz on wiki"
+   },
+   {
+    "text": "This counterintuitive phenomenon is the “Baumol Effect” and it’s why daycare and healthcare keep getting more expensive even as once-pricey consumer electronics like big screen TVs continue to plummet in price",
+    "locator": "If AI only gets good enough...",
+    "sourced_in_essay": true,
+    "note": "illustrated with a HowMuch.net chart (price changes in US 1998-2018) via Wikimedia Commons; no economist named"
+   },
+   {
+    "text": "aggregate land value rapidly shifted from agricultural fields to urban lots over the last hundred years",
+    "locator": "Those who suppose that land will...",
+    "sourced_in_essay": true,
+    "note": "illustrated with a figure credited to Blanco, Bauluz and Martínez-Toledano, 'Wealth in Spain, 1900-2014: A Country of Two Lands' (wiki has research/blanco-spain-two-lands)"
+   },
+   {
+    "text": "With the human sector deprived of personal income, corporate income, and sales, tax bases would wither, and governments with them.",
+    "locator": "This outcome is scary not just...",
+    "sourced_in_essay": false,
+    "note": "no source"
+   },
+   {
+    "text": "human violence also depends on human labor and human capital. Once the takeover is complete, revolution is no longer possible.",
+    "locator": "Into this power vacuum would step...",
+    "sourced_in_essay": false,
+    "note": "speculative; no source"
+   },
+   {
+    "text": "a US–China agreement in 2029 establishes international oversight",
+    "locator": "In the scenario, a US–China agreement...",
+    "sourced_in_essay": true,
+    "note": "describes AI 2040 Plan A (Larsen, Dean, Halstead, Lifland, Greenblatt; AI Futures Project); no URL or page cites in the saved text except footer 'AI 2040, supra, at 17'"
+   },
+   {
+    "text": "The scenario projects an annual, inflation-adjusted Citizen’s Dividend of roughly $1,000,000 per American annually by 2035 and $10,000,000 per American by 2040.",
+    "locator": "How much will everyone get? The...",
+    "sourced_in_essay": true,
+    "note": "attributed to Plan A scenario; no page locator"
+   },
+   {
+    "text": "By 2034, Plan A projects that permit fees will capture the entire revenue of the United States: $180 trillion—74 percent from robot permits and 26 percent from compute permits",
+    "locator": "The production cap is implemented for...",
+    "sourced_in_essay": true,
+    "note": "footnote 6: AI 2040, supra, at 17 (figure 'US Tax Revenue Sources')"
+   },
+   {
+    "text": "on default settings thirty cents of every dividend dollar goes to land; in the author’s rough model, fifty cents of every dollar.",
+    "locator": "The problem is that much of...",
+    "sourced_in_essay": true,
+    "note": "attributed to a simulation in Plan A; no locator; sentence is garbled in the original"
+   },
+   {
+    "text": "Plan A’s 2035 figures thus project a domestic dividend budget of $300 trillion a year, of which $90 to $150 trillion per annum will ultimately be captured by private landowners.",
+    "locator": "Plan A’s 2035 figures thus project...",
+    "sourced_in_essay": false,
+    "note": "derived by the essay's authors from Plan A figures (30-50% of $300T); the derivation is not shown"
+   },
+   {
+    "text": "If all you do is give everyone $1,000,000 to buy a house, the main effect is that the price of houses rises by $1,000,000.",
+    "locator": "Just giving everyone money doesn’t, by...",
+    "sourced_in_essay": false,
+    "note": "stylised illustration; no source (the wiki's citizens-dividend page has the rent-absorption argument)"
+   },
+   {
+    "text": "We should note something like this is already happening in San Francisco and Seoul, South Korea.",
+    "locator": "Under Plan A, anyone who bids...",
+    "sourced_in_essay": false,
+    "note": "no source"
+   },
+   {
+    "text": "with the rest of the world’s adults receiving an average of $1,200 a year in 2032, rising toward $10,000 by 2035",
+    "locator": "Plan A already includes an international...",
+    "sourced_in_essay": true,
+    "note": "attributed to Plan A; no locator"
+   },
+   {
+    "text": "Moses and Brigham call this regulatory rent",
+    "locator": "Although the numbers are out of...",
+    "sourced_in_essay": true,
+    "note": "Jonathon Moses and Anne Margrethe Brigham, The Natural Dividend; no page cites; wiki has no page, listed in sources/wanted-books.md as priority"
+   },
+   {
+    "text": "Far from sanctioning “I called dibs first”, the Outer Space Treaty forbids national appropriation of celestial bodies.",
+    "locator": "It’s also worth stating that Geoism...",
+    "sourced_in_essay": false,
+    "note": "legal claim, no article cited (treaty is named)"
+   },
+   {
+    "text": "Notably, seven of these countries have nuclear weapons.",
+    "locator": "Even if we can “align” AI...",
+    "sourced_in_essay": false,
+    "note": "no source"
+   },
+   {
+    "text": "Even if we solve these hard technical challenges",
+    "locator": "Even if we solve these hard...",
+    "sourced_in_essay": true,
+    "note": "epigraph attributed to Demis Hassabis, 'A Framework for Frontier AI and the Dawning of a New Age'; no link in saved text"
+   },
+   {
+    "text": "I think most value in the future will flow to companies and land, and we should consider adapting our system to tax those assets",
+    "locator": "I think most value in the...",
+    "sourced_in_essay": true,
+    "note": "embedded post attributed to Sam Altman, 6:36 PM Mar 16, 2021 (an embedded social post, not independently checked)"
+   }
+  ],
+  "plan_labels": {
+   "Plan A": "The AI Futures Project's 'AI 2040 Plan A' (authors Thomas Larsen, Romeo Dean, Brendan Halstead, Eli Lifland, Ryan Greenblatt): US-China agreement in 2029, monitored compute, delay of superhuman AI to 2040, capped robot and compute permits auctioned to fund a Citizen's Dividend ('Plan A' paragraphs).",
+   "Plan G": "The essay authors' own modification of Plan A: add comprehensive LVT and Natural Dividend-style severance taxes, replacing income/sales/capital taxes, per-capita dividend, auctioned space leases.",
+   "Plans B-F": "Not defined or mentioned anywhere in the essay. The scanner's 'Plan A through Plan G' framing is not supported."
+  },
+  "policy_proposed": "Plan G: keep Plan A's permit auction and Citizen's Dividend, but add a comprehensive land value tax and severance taxes on natural resources, replacing income, sales and capital taxes in the transition; lease space resources (mining sites, orbital slots, lunar real estate) by term auctions re-priced at renewal, with capital investment and R&D deductions ('Plan G modifies Plan A…'; 'The rental value of durable exclusive access…'; 'Gaining initial access to space…'); distribute through an equal per-capita 'vested, inalienable common stake' including an equal global dividend.",
+  "existing_coverage": {
+   "concepts/technofeudalism.md (191 lines, read in full)": "Covers platform technofeudalism only: Lanier, Varoufakis, Durand, Morozov, Norris & Espinosa, Saito & Sasaki, Sheppard, Wainwright, Gane, Garrod, Swyngedouw. Sources 1-13; next number is 14. Nothing on AI automation driving returns to labour and capital toward zero, or on land enclosure after AI. The essay uses 'techno-feudalism' in a different sense (AI owners cornering land and resources), so it should not be dropped into the platform-rent debate without that distinction.",
+   "people/lars-doucet.md (44 lines)": "Biography and works only (ACX review, Does Georgism Work?, Land Is a Big Deal, CLE founding). Nothing on AI. Sources 1-5.",
+   "organizations/center-for-land-economics.md (42 lines)": "Assessment tools; one AI mention is LVTShift's AI-agent commands (source 7). No AI-economics or Plan G content. Sources 1-9.",
+   "concepts/taxing-tech-rents.md": "Best anchor. §6 AI-Specific Taxes (compute, token, robot), §7 public equity stakes, and 'The AI Coda' (line 392) already carry Korinek & Stiglitz (2017) 'the owners of non-reproducible factors absorb all the rents' and Korinek & Lockwood (2026) on taxing fixed factors such as land. Sources run to 22; next is 23. Robot and compute permit taxes are graded D (provisional).",
+   "research/korinek-stiglitz-ai-rents.md": "Tier 1 (NBER-level economics). Observation 3 'Return of Scarcity': human real wages fall and owners of non-reproducible factors absorb all rents; Observation 4: taxes on non-reproducible factors are non-distortionary. Directly addresses the essay's central empirical-style claim (land captures the gains as labour and capital returns fall), as a model result under stated assumptions, and the page notes the result is conditional and long-run.",
+   "research/korinek-lockwood-ai-public-finance.md; research/korinek-vipra-ai-concentration.md": "Tier 1. Tax instrument mapping incl. robot and compute taxes (the Plan A permit analogue) and fixed-factor taxation; whether AI profit is rent is narrowed, not resolved.",
+   "concepts/citizens-dividend.md §Why the Funding Source Matters": "Dramé (Henry George School policy brief, 2023): AI and robotics 'exercise an upward pressure on land values'; a land-funded dividend avoids rent absorption. Already carried as an advocacy statement. Source 7 there.",
+   "research/carney-future-of-work.md; research/leduc-liu-automation-bargaining.md; research/barkai-declining-shares.md; research/giovannoni-labor-share-decomposition.md; research/autor-superstar-firms.md; research/imf-gen-ai-future-of-work.md": "Tier 1 labour-share and automation evidence. None shows a labour share going toward zero; they treat current declines and automation risk. The essay's zero-limit is a thought experiment.",
+   "research/blanco-spain-two-lands.md": "Already on the wiki; it is the source of the essay's land-value-shift figure.",
+   "grep results": "No wiki page mentions AI alignment, superintelligence, 'AI Futures Project', 'AI 2027', 'Plan A', or the essay's earlier post 'Is AI Like Petroleum or Like Pens?'. 'The Natural Dividend' (Moses & Brigham) is only on sources/wanted-books.md as a priority, with no page."
+  },
+  "novelty_assessment": "Low-to-moderate. The core economic logic (automation lowers labour and capital returns, land is the residual scarce factor, tax it non-distortionarily) is already on the wiki from Tier 1 sources (Korinek & Stiglitz; Korinek & Lockwood) and from Dramé. New to the wiki: (1) a Georgist proposal tailored to a named AI-governance scenario (Plan A), (2) the argument that permit-auction revenues leak to landowners, so a dividend alone is absorbed by rent, (3) the geopolitical-race argument that a global land dividend reduces incentive to defect, and (4) space resources as land. All four are proponent claims with no empirical backing in the essay.",
+  "recommendation": {
+   "decision": "ENRICH concepts/taxing-tech-rents.md",
+   "reasoning": "The essay is a Tier 2 advocacy blog and can only be cited as a proponent position; it makes no sourced empirical claim of its own about the labour share, land rents or AI (the figures are all Plan A's, taken from a document the wiki has not read), so there is nothing here to support a factual sentence. The wiki already has the Tier 1 economics it leans on, which gives a natural way to place it: in 'The AI Coda' as a short, labelled proponents paragraph, after the Korinek & Stiglitz and Korinek & Lockwood text, with a hedge that the model result is conditional. The anchor is taxing-tech-rents rather than technofeudalism, because the essay's 'techno-feudalism' is a different thing from platform rent. concepts/technofeudalism.md should only get a one-line See Also cross-link (no new source) noting that the term has also been used for an AI-era land-enclosure scenario. Do not create a NEW page for a single blog essay. Do not edit Lars Doucet or CLE pages unless T1 judges the essay notable enough for one clause there. Not DEFER: access is open and complete."
+  },
+  "proposed_edits": {
+   "page": "concepts/taxing-tech-rents.md",
+   "section": "The AI Coda — Where the Whole File Is Heading (insert a new final paragraph, labelled in bold 'A Georgist proposal in the AI-governance debate (proponents):', after the paragraph ending 'records where their classification of the DST converges with the wiki's own.')",
+   "next_source_number": 23,
+   "draft_text": "**A Georgist proposal in the AI-governance debate (proponent position).** The practitioner-authors Jeremy L. Amadé Hill Edwards and [Lars Doucet](/wiki/lars-doucet/) of the [Center for Land Economics](/wiki/center-for-land-economics/) argue in a December 2026 advocacy essay that the AI Futures Project's \"Plan A\" dividend would be bid into land rents, because \"land will capture the majority of the gains\" as returns to labour and capital fall. Their \"Plan G\" adds a land value tax and severance taxes in place of income, sales and capital taxes.[23] They state that this is \"contingent on all of Plan A’s assumptions\"; the economic result it leans on is the conditional model in Korinek & Stiglitz above, not evidence from the essay.",
+   "draft_word_count": 113,
+   "draft_locators": {
+    "land will capture the majority of the gains": "'AI is capital, so in an AI-transformed world…' (Scarcity in an automated future)",
+    "Plan G modifies Plan A…": "'Plan G modifies Plan A by not just taxing AI permits…' (The Necessity of Geoism)",
+    "contingent on all of Plan A's assumptions": "'We want to emphasize that all of this is contingent…' (Geoism Helps Slow the Race)",
+    "leases space resources by auction": "'The Geoist design is the same on Earth as in space…' (Fully-Automated Luxury Space Geoism)",
+    "bid into land rents": "paraphrase of 'Just giving everyone money doesn’t, by itself, change the underlying scarcity…' and 'If all you do is give everyone $1,000,000 to buy a house…' (You'll own ??? and be happy)"
+   },
+   "sources_entry": "23. Jeremy L. Amadé Hill Edwards & Lars Doucet (7 December 2026), \"Plan G: Avoiding Permanent Techno Feudalism,\" *Progress and Poverty* / Center for Land Economics blog. [blog.landeconomics.org](https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno) — read in full, 2026-12-11 (open access). Advocacy essay by the Center's founder and a co-author; Tier 2 (proponent position only): used solely for what Plan G proposes and the authors' claims about Plan A, not as evidence that the claims are true (B-claim; the essay's figures come from the AI Futures Project's \"AI 2040 Plan A\", which this wiki has not read).",
+   "secondary_edit": {
+    "page": "concepts/technofeudalism.md",
+    "section": "See Also",
+    "text": "- [Taxing Tech Rents — Instrument Comparison](/wiki/taxing-tech-rents/) — includes a proponent-labelled note on a different, AI-era use of \"techno-feudalism\" (a land-enclosure scenario after automation)",
+    "new_source": "none"
+   }
+  },
+  "verified_quotes": [
+   {
+    "text": "by default, humanity will be doomed to permanent techno-feudalism",
+    "locator": "Assuming AI radically transforms the world,...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "AI is capital, so in an AI-transformed world, labor’s share of the pie will shrink and capital’s will grow",
+    "locator": "AI is capital, so in an...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "In the long term, capital’s share will eventually shrink and land will capture the majority of the gains, because locations and natural resources are the only things that are fundamentally scarce.",
+    "locator": "AI is capital, so in an...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "Plan G modifies Plan A by not just taxing AI permits, but also enacting a comprehensive Land Value Tax (LVT) and Natural Dividend-style natural resource taxes (such as severance taxes), whose revenues are distributed via the Citizen’s Dividend.",
+    "locator": "Plan G modifies Plan A by...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "These new taxes replace existing income, sales, and capital tax systems during the transition period as transformative AI causes the old tax bases to wither away",
+    "locator": "Plan G modifies Plan A by...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "any plan for “solving alignment” that has no plan for sharing nature’s bounty with everyone will fail.",
+    "locator": "We should remain wary of such...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "We want to emphasize that all of this is contingent on all of Plan A’s assumptions about AI’s transformative potential being granted.",
+    "locator": "We want to emphasize that all...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "The default outcome of aligned AGI under Plan A is not necessarily certain doom, but permanent hereditary inequality, both here on Earth and in the stars above.",
+    "locator": "Plan A is among the better...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "even though Land Value Return is necessary for an AI-transformed future to “go well,” it is by no means sufficient by itself.",
+    "locator": "We should remain wary of such...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "The rental value of durable exclusive access to mining sites, orbital slots, and lunar real estate is collected by the coordinating body through leases auctioned for a term and re-priced at renewal, and distributed through the same per capita dividend as other rents.",
+    "locator": "The Geoist design is the same...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "Capital investment and research and development receive generous deductions, while access to sites and extraction of resources are heavily taxed.",
+    "locator": "Gaining initial access to space during...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "Geoism is synonymous with Land Value Return, the principle that scarce non-created assets, such as land and natural resources, rightly belong to everyone.",
+    "locator": "The answer to Hassabis’ question regarding...",
+    "verified_verbatim_in_saved_text": true
+   },
+   {
+    "text": "Those who suppose that land will go to zero are mistaken",
+    "locator": "Those who suppose that land will...",
+    "verified_verbatim_in_saved_text": true
+   }
+  ],
+  "scanner_premise_errors": [
+   "The scanner's context implies a family of plans 'A through G'; the essay defines only Plan A (AI Futures Project's AI 2040 Plan A, not the authors') and Plan G (the authors'). No Plans B-F exist in the text.",
+   "The scanner presents the claim that AI drives labour and capital returns toward zero as the essay's thesis. The essay states it as a premise borrowed from 'AI safety advocates' and Plan A, and says 'all of this is contingent on all of Plan A’s assumptions'. It also softens in the conclusion: 'not necessarily certain doom, but permanent hereditary inequality'.",
+   "The scanner's 'default endpoint is permanent techno-feudalism' matches the opening, but the essay's 'techno-feudalism' means AI owners cornering land and natural resources, not the platform-rent sense the wiki's technofeudalism page documents.",
+   "The scanner's context is cut off ('New essay by wik…'); nothing in the essay text supports whatever followed. Authorship in the saved page is Edwards and Doucet.",
+   "The scanner lists no empirical findings, but the essay cites none of its own; its figures ($180T, $1m dividend, $300T) are Plan A's, reported second-hand."
+  ],
+  "backlog_leads": [
+   "AI Futures Project, 'AI 2040 Plan A' (Larsen, Dean, Halstead, Lifland, Greenblatt) and its predecessor 'AI 2027' (April 2025): the primary source for every number in the essay; worth a research page (Tier 1 status to be judged: an AI forecasting nonprofit, not peer-reviewed). Read it before any numbers are repeated.",
+   "Moses & Brigham, The Natural Dividend (Agenda Publishing, 2023): already a priority on sources/wanted-books.md; the essay's 'regulatory rent' idea comes from it.",
+   "Blanco, Bauluz & Martínez-Toledano, 'Wealth in Spain, 1900-2014': the wiki already has research/blanco-spain-two-lands; the essay uses it as a figure for land-value shifts.",
+   "Doucet's earlier essay 'Is AI Like Petroleum or Like Pens?' (Progress and Poverty): not yet seen; may state the labour-and-capital-to-land argument with more detail. Tier 2 again.",
+   "Tier 1 follow-up: look for empirical work on land's share of wealth under automation (Rognlie; Kerspien-Madsen-Strulik on the wiki) and on whether AI is raising land rents near data centres or in San Francisco, which the essay asserts without a source.",
+   "Hassabis, 'A Framework for Frontier AI and the Dawning of a New Age' (epigraph) and the 2021 Sam Altman post on taxing land and companies: Altman's 2021 statement has an essay 'Moore's Law for Everything' as likely origin; Tier 3 own-statement only.",
+   "Sheet for T1: people-tiers.json has no entry for Jeremy L. Amadé Hill Edwards; add as Tier 2 after Floyd confirms."
+  ]
+ }
+]

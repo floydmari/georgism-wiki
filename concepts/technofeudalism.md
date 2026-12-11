@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, technofeudalism, platform-economy, data-rents, rentier]
 stub: false
 excerpt: "The framing of dominant digital platforms as feudal rent-lords rather than capitalist firms — from Jaron Lanier's 'siren servers' (2013) to Yanis Varoufakis's 'technofeudalism' and 'cloud capital' (2023) — a contested extension of the rent concept to the platform economy."
-last_reviewed: 2026-10-31
+last_reviewed: 2026-12-11
 ---
 
 ## Overview
@@ -117,6 +117,7 @@ itself, not just between rent-skeptics and rent-proponents.
 
 ## See Also
 
+- [Taxing Tech Rents](/wiki/taxing-tech-rents/) — includes a proponent-labelled note on a different, AI-era use of "techno-feudalism": land capturing the gains once automation erodes labour and capital returns
 - [Platform and Data Rents](/wiki/data-rents/) — the wiki's main treatment of the underlying contested-rent question this framing dramatizes
 - [Jaron Lanier](/wiki/jaron-lanier/) — originator of the "siren servers" concept this framing echoes
 - [Radical Markets (book scan)](/wiki/posner-weyl-radical-markets/) — the data-as-labor programme developed from Lanier's diagnosis

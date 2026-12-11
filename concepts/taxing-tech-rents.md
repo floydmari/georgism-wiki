@@ -4,7 +4,7 @@ excerpt: 'How would you actually capture platform and data rents? Five instrumen
   families graded — rent-targeting corporate taxes (ACE/DBCFT), digital services taxes,
   Romer''s progressive ad tax, data dividends, and rent-dissolution via antitrust/DMA
   — against one hard prior: whether big-tech profit is rent.'
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-11
 stub: false
 tags:
 - concepts
@@ -43,7 +43,7 @@ Five families are in play, and they split across the two poles the
 5. **Rent dissolution via antitrust, the DMA and interoperability** — destroy the moat
    instead of capturing what it throws off.
 
-*A 145-year-old antecedent:* the automation-concentrates-rent worry this page addresses is
+*A 145-year-old antecedent:* the automation-concentrates-rent worry addressed here is
 not new. George reasoned through the limiting case in 1879: "as we can assign no limits to
 the progress of invention, neither can we assign any limits to the increase of rent, short
 of the whole produce. For, if labor-saving inventions went on until perfection was
@@ -78,7 +78,7 @@ page carries both readings at strength:
   "superstar firm" account reads concentration partly as efficient firms winning share
   ([Autor et al. 2020](/wiki/autor-superstar-firms/)).[7][8]
 
-No one has a clean rent/quasi-rent decomposition for platforms of the kind the wiki has for
+No one has a clean rent/quasi-rent decomposition for platforms of the kind that exists for
 land. Every instrument below therefore also runs into the innovation-incentive objection the
 wiki steelmans at
 [Taxing quasi-rents kills innovation](/wiki/taxing-quasi-rents-kills-innovation/) — *the
@@ -94,8 +94,8 @@ shows up there: [Kremer's patent-buyout mechanism](/wiki/prizes-vs-patents/) is 
 state buys the rent at auction-revealed value and puts the invention in the public domain),
 and [Boldrin & Levine's abolitionist case](/wiki/boldrin-levine-against-intellectual-monopoly/)
 is dissolve (deny the monopoly ever needed granting). It is tempting to fold IP into the table
-below as another instrument family; this page's judgment is not to. **What generates the rent
-differs in kind.** Platform rent (this page) comes from a *structural* moat — network effects,
+below as another instrument family; the judgment here is not to. **What generates the rent
+differs in kind.** Platform rent (the subject here) comes from a *structural* moat — network effects,
 accumulated data, gatekeeping — that exists whether or not government acts on it; that is why
 antitrust and interoperability can dissolve it without touching a statute. Patent rent exists
 *only because a government grants an exclusive right*: without the statute there is no monopoly
@@ -121,7 +121,7 @@ which both domains answer to but in different ways).
 | **AI-specific taxes (compute / token / robot)** | Capture | No — they tax inputs and machines, not realized rent | Input taxes are the classic pass-through case | Proposals only; no enactment anywhere | **D provisional — input taxes in rent-tax clothing, deferred even by their friendliest analysts** |
 | **Public equity stakes (SWF / windfall clause / UBC)** | Capture via ownership | Source-blind, like ACE — dividends catch whatever profit materialises | Cannot be passed through — an equity claim reprices nothing | Alaska Permanent Fund as the non-tech precedent; no tech implementation | **B-minus — incidence-proof by construction, fair-value acquisition unsolved** |
 
-The grades are the wiki's analysis, not a source's ranking. They read the instruments
+The grades are an editorial assessment, not a source's ranking. They read the instruments
 against the Geoist ideal — reach the rent, leave the incentive — and none clears it the way
 an [LVT](/wiki/land-value-tax/) does on land. One independent cross-check now exists:
 [Korinek & Lockwood (2026)](/wiki/korinek-lockwood-ai-public-finance/) map the same
@@ -166,7 +166,7 @@ corporate tax progressive.[11]
   the German corporate-tax burden reaches workers through **rent-sharing in wage bargaining** —
   so even a tax that falls only on surpluses can be partly shifted, and no direct wage-incidence
   study of an actual ACE exists.[13] Verdict: [rent-targeting corporate taxes reduce debt
-  bias](/wiki/rent-targeting-taxes-reduce-debt-bias/) is graded on the wiki as real but mixed.
+  bias](/wiki/rent-targeting-taxes-reduce-debt-bias/) is assessed as real but mixed.
 
 ## 2. Digital Services Taxes — D
 
@@ -193,7 +193,7 @@ pushes the burden onto whichever side is less elastic. The record is explicit �
   amount of the digital service tax," and sellers "largely passed these increased fees on to
   consumers," so "large digital firms thus bear only a small part of the tax burden."[3]
 
-This is the wiki's cleanest **badly-aimed rent tax**: a tax *intended* to fall on rent,
+This is the cleanest **badly-aimed rent tax**: a tax *intended* to fall on rent,
 *designed* to fall on revenue, that does not behave like a rent tax. It is why the DST grades
 D — not because platform rents are uncapturable, but because taxing *revenue* is not taxing
 *rent*, and the [LVT contrast](/wiki/land-value-tax/) is exact: a fixed factor's owner cannot
@@ -220,7 +220,7 @@ country-by-country revenue and incidence record this synthesis draws on.
 **An independent framework lands in the same place.** Korinek & Lockwood's optimal-taxation
 primer classifies the DST not as a rent tax at all but as functioning like a **consumption
 tax** — reasonably efficient *as such*, precisely because the burden ends up on users rather
-than the platform.[22] That is convergent with, not contrary to, this page's D: both readings
+than the platform.[22] That is convergent with, not contrary to, the D grade given here: both readings
 say the platform does not bear it. Whether that is acceptable depends entirely on what the tax
 was for — as revenue-raising it is defensible; as *rent capture*, the stated purpose of every
 DST enacted, it fails by the friendliest available account as well as by the empirical one.
@@ -239,7 +239,7 @@ targeted ads for subscriptions escapes the tax entirely. Romer frames the harm a
 Acemoglu & Johnson (2024) recast a flat-rate-above-a-threshold variant as a public-health
 "sin tax."[R3]
 
-**Why it grades C as a rent instrument.** On the wiki's own reading, Romer's tax is only
+**Why it grades C as a rent instrument.** Romer's tax is only
 *incidentally* a rent-capture device. Romer does not especially mind if it is passed through,
 because the *point* is behavioural — to make the ad model unattractive relative to
 subscriptions. That reframes it as closer to [Pigouvian](/wiki/pigouvian-taxation/)
@@ -358,7 +358,7 @@ like a consumption tax (tolerable), while taxes on compute or robot **ownership*
 taxes that discourage exactly the investment they sit on, which even these authors — writing
 sympathetically about redistribution in an AI economy — recommend deferring unless and until
 labour's share collapses in an AGI-dominated economy.[22] When a proposal's own best-case
-academic treatment says "not yet, and not in this form," the wiki has no basis to grade higher.
+academic treatment says "not yet, and not in this form," there is no basis to grade higher.
 The rent these taxes are gestured at — the moat [Korinek & Vipra](/wiki/korinek-vipra-ai-concentration/)
 specify — had, on their own market evidence, not yet produced realized monopoly pricing.[21]
 Taxing the inputs *before* the rent arrives is the reverse of the Georgist sequence, which
@@ -369,7 +369,7 @@ taxes the realized surplus of a fixed factor and leaves inputs alone.
 The last family is not a tax: the public takes an **ownership share** and receives whatever
 dividends materialise. Korinek & Lockwood treat sovereign-wealth funds, "windfall clauses"
 (pre-commitments by AI firms to share extreme profits), and Universal Basic Capital —
-distributing equity claims broadly — as a distinct instrument class, and this page's judgment
+distributing equity claims broadly — as a distinct instrument class, and the judgment here
 is to include it, because it alone dissolves the problem that sank the DST.[22]
 
 **Why it grades B-minus.** An equity stake is **incidence-proof by construction**: a levy
@@ -379,7 +379,7 @@ rent or quasi-rent alike. It is source-blind in the same way as an ACE (a limit 
 virtue for administrability), and it has the family's only strong real-world precedent in the
 [Alaska Permanent Fund](/wiki/alaska-permanent-fund/) — resource rent converted into a
 diversified public endowment paying a [citizen's dividend](/wiki/citizens-dividend/) for four
-decades, the wiki's best-evidenced capture success outside land. The deductions are equally
+decades, the best-evidenced capture success outside land. The deductions are equally
 real: **no tech implementation exists**; a fund that *buys* platform equity at market price
 captures no rent at all (the price already capitalises the expected profits — the public pays
 full value for what it receives, the same trap as buying land at market price to "capture" its
@@ -415,13 +415,25 @@ labs — "close to Bertrand competition" — meaning the rent the mechanism coul
 as of their evidence, arrived. And [Korinek & Lockwood (2026)](/wiki/korinek-lockwood-ai-public-finance/)
 supply the instrument-design mirror: an optimal-taxation framework whose central efficiency
 principle — tax the rents of fixed factors "such as unimproved land, spectrum rights, unique
-datasets" heavily, exempt the normal return — is the wiki's own [law of rent](/wiki/law-of-rent/)
+datasets" heavily, exempt the normal return — is the [law of rent](/wiki/law-of-rent/)
 logic, arrived at independently, and mapped directly onto the live AI-tax proposals (compute,
-token, robot, digital-services taxes) this page grades. **Neither paper resolves the is-it-rent
+token, robot, digital-services taxes) graded here. **Neither paper resolves the is-it-rent
 question; both narrow it** — one by pinning down the mechanism and showing it has not yet fired,
-the other by supplying the tax-design vocabulary this page's instrument table now uses: §§6–7
+the other by supplying the tax-design vocabulary the instrument table here now uses: §§6–7
 above grade the AI-specific tax family and the public-equity-stake family against it, and §2
-records where their classification of the DST converges with the wiki's own.
+records where their classification of the DST agrees with the D grade given there.
+
+**A Georgist proposal in the AI-governance debate (proponent position).** The
+practitioner-authors Jeremy L. Amadé Hill Edwards and [Lars Doucet](/wiki/lars-doucet/), writing
+for the [Center for Land Economics](/wiki/center-for-land-economics/) in December 2026, argue
+that the AI Futures Project's "Plan A", which auctions robot and compute permits and pays the
+proceeds out as a citizen's dividend, would see that dividend bid away into land prices,
+because "land will capture the majority of the gains" once automation erodes the returns to
+labour and capital. Their "Plan G" adds a land value tax and natural-resource severance taxes,
+paid out through the same dividend, to replace income, sales and capital taxes during the
+transition.[23] They state that the argument is "contingent on all of Plan A’s assumptions"
+about AI's transformative potential; the long-run claim it rests on is the conditional result in
+Korinek & Stiglitz above, and the essay itself offers no evidence for it.
 
 ## Counter-Evidence and Honest Limits
 
@@ -444,7 +456,7 @@ records where their classification of the DST converges with the wiki's own.
   deferred even by their friendliest analysts; and the equity-stake family, though
   incidence-proof, has no solved mechanism for acquiring the stake below the rent-inclusive
   market price.[9][15][22]
-- **No instrument here approaches the land case.** For land the wiki can point to fixed supply,
+- **No instrument here approaches the land case.** For land one can point to fixed supply,
   non-shiftable incidence, and a century of evidence. For platforms it can point to a durable
   position (well evidenced), a disputed rent share (unresolved), and instruments that are
   either badly aimed (DST), untested (ACE-on-platforms, ad tax, data dividends), or unproven
@@ -469,8 +481,8 @@ records where their classification of the DST converges with the wiki's own.
 
 ## Sources
 
-*(Empirical and design claims are cited to the external sources below; the wiki pages linked
-inline are navigation to the wiki's own treatment, which carries the same citations. Several
+*(Empirical and design claims are cited to the external sources below; the pages linked
+inline are navigation to fuller treatments, which carries the same citations. Several
 sources were fetched and read in the sessions that built the research pages this synthesis
 draws on; DST and DMA figures come from working papers and primary legislation as noted.)*
 
@@ -576,3 +588,4 @@ draws on; DST and DMA figures come from working papers and primary legislation a
     — used for the fixed-factor rent-taxation principle (land, spectrum, datasets) and the
     compute/token/robot/DST instrument mapping. Via [Korinek & Lockwood — Public Finance in the
     Age of AI](/wiki/korinek-lockwood-ai-public-finance/).
+23. Jeremy L. Amadé Hill Edwards & Lars Doucet (7 December 2026), "Plan G: Avoiding Permanent Techno Feudalism," Center for Land Economics blog (*Progress and Poverty*). [blog.landeconomics.org](https://blog.landeconomics.org/p/plan-g-avoiding-permanent-techno) — read in full 2026-12-11. Advocacy essay by the Center's founder and a co-author (Tier 2, proponent position only): used solely for what Plan G proposes and for the authors' characterisation of Plan A, not as evidence that either is right (C-claim). The essay's figures for Plan A are taken from the AI Futures Project's "AI 2040" document, which is not cited here.

@@ -6704,3 +6704,20 @@ via Roy (CSEP) and the World Bank's 2020 India paper.
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 560 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-11 — "Plan G" carried as a proponent note in the tech-rents AI Coda
+
+One item from the internet scan: Edwards & Doucet, "Plan G: Avoiding Permanent Techno Feudalism"
+(Center for Land Economics blog, 7 Dec), open and read in full. Tier 2 throughout (Doucet listed;
+Edwards judged by the rubric and added to tier2; advocacy-blog genre). T0 recommended the AI Coda
+of concepts/taxing-tech-rents.md rather than the technofeudalism page, because the essay uses the
+term for land enclosure after automation, not the platform-rent sense; T1 agreed. One labelled
+proponent paragraph (source 23) quotes the essay's thesis and its own caveat, and points to the
+conditional Tier 1 result it leans on; a See Also cross-link added on the technofeudalism page.
+Eleven "the wiki" and seven "this page" self-references removed from the tech-rents page while there. Also merged a
+Hugh AI queue re-serialisation commit (nothing resurrected). Earlier today: the census workflow's
+push step was made tolerant of concurrent pushes to main after two failed runs (8 and 10 Dec),
+at Floyd's request.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 561 consumed. Merged to main
+and Ghost-synced.
