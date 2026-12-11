@@ -1,16 +1,5 @@
 {
-  "queue": [
-    {
-      "url": "https://doi.org/10.26599/CJE.2026.9300314",
-      "title": "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective",
-      "source": "lvt-paper-scanner",
-      "reason": "lvt-paper-scanner: NEW peer-reviewed paper, China Journal of Economics 13(3), Tsinghua University Press, September 2026. Production-network model with competitive rent-seeking estimates the social cost of markups in China: aggregate TFP cut 19.55% (2007), 28.68% (2012), 38.20% (2017) vs optimal allocation; ignoring rent-seeking understates the markup cost by about a third. Monopoly rent + rent-seeking (GEORGIST_STRONG). Verified absent 12-11: registry, inventory, consumed, live queue, buckets, wiki content greps (author needles only hit Wei Cui DST paper and Shenzhen substrings) and #progressdotorg history (0 needle hits). Queued under canonical doi.org form, built from the scan URL at runtime.",
-      "context": "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective — Jing Hang, Guangjun Shen, Yanxian Cui, Lingnan College, Sun Yat-Sen University. China Journal of Economics 13(3): 230-248, Tsinghua University Press, September 2026. Chinese-language article with English abstract. Crossref-verified journal-article (issued 2026-09); EXA surfaced the sciopen.com landing page (scan published_date 2026-12-08); canonical DOI form queued per the 2026-10-17/12-05 rules. Content-verified via web_extract: markups lower allocative efficiency two ways — resource misallocation and resource waste from rent-seeking activity; calibrated to Chinese data; ignoring rent-seeking underestimates the efficiency cost of markups by around 1/3.",
-      "author": "lvt-paper-scanner",
-      "queued_at": "2026-12-11T12:03:46.140636+00:00",
-      "reported": false
-    }
-  ],
+  "queue": [],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7071,6 +7060,20 @@
       "wiki_page": "concepts/taxing-tech-rents.md",
       "triage_date": "2026-12-11",
       "notes": "Open post (audience 'everyone'), read in full on one request. Tier 2 advocacy essay (Doucet Tier 2; Edwards judged Tier 2 by rubric). Carried as one proponent-labelled paragraph in the AI Coda of the tech-rents page (source 23), with the essay's own caveat ('contingent on all of Plan A’s assumptions') and a pointer to the Tier 1 conditional result (Korinek & Stiglitz) it leans on; quotes verified ('land will capture the majority of the gains'; 'Plan G modifies Plan A…'). Not placed on the technofeudalism page because the essay uses the term for an AI-era land-enclosure scenario, not the platform-rent sense covered there; a See Also cross-link added instead. Scanner premise corrections: there is no Plan A–G family (Plan A is the AI Futures Project's 'AI 2040' plan, Plan G the authors' modification); the labour-and-capital-to-zero claim is a borrowed premise, and the essay concludes 'not necessarily certain doom'. Eleven 'the wiki' self-references removed from the tech-rents page. T1 followed the T0 brief."
+    },
+    {
+      "url": "https://doi.org/10.26599/CJE.2026.9300314",
+      "title": "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed paper, China Journal of Economics 13(3), Tsinghua University Press, September 2026. Production-network model with competitive rent-seeking estimates the social cost of markups in China: aggregate TFP cut 19.55% (2007), 28.68% (2012), 38.20% (2017) vs optimal allocation; ignoring rent-seeking understates the markup cost by about a third. Monopoly rent + rent-seeking (GEORGIST_STRONG). Verified absent 12-11: registry, inventory, consumed, live queue, buckets, wiki content greps (author needles only hit Wei Cui DST paper and Shenzhen substrings) and #progressdotorg history (0 needle hits). Queued under canonical doi.org form, built from the scan URL at runtime.",
+      "context": "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective — Jing Hang, Guangjun Shen, Yanxian Cui, Lingnan College, Sun Yat-Sen University. China Journal of Economics 13(3): 230-248, Tsinghua University Press, September 2026. Chinese-language article with English abstract. Crossref-verified journal-article (issued 2026-09); EXA surfaced the sciopen.com landing page (scan published_date 2026-12-08); canonical DOI form queued per the 2026-10-17/12-05 rules. Content-verified via web_extract: markups lower allocative efficiency two ways — resource misallocation and resource waste from rent-seeking activity; calibrated to Chinese data; ignoring rent-seeking underestimates the efficiency cost of markups by around 1/3.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-11T12:03:46.140636+00:00",
+      "reported": false,
+      "verdict": "used",
+      "wiki_page": "concepts/rent-seeking.md",
+      "triage_date": "2026-12-11",
+      "notes": "DOI resolved to SciOpen (200); Crossref abstract (English) and OpenAlex (bronze OA) open; the 19-page Chinese PDF read in full on one request. Figures verified in the English abstract and Table 1: TFP cost of markups vs optimal allocation 19.55% (2007), 28.68% (2012), 38.20% (2017); ignoring rent-seeking understates the cost by around 1/3. One attributed paragraph added to 'The Growth Cost' on the rent-seeking page (source 17), stated as model estimates; See Also link to De Loecker–Eeckhout–Unger; seven self-references reworded. T1 trimmed the T0 draft: the paper never cites Tullock or Posner by name, so the 'extends Tullock and Posner' framing was dropped, as was an unverified cost-equals-rent detail. Scanner premise correction: 'GEORGIST_STRONG' overstates it — the paper never mentions land; it belongs to the broader rent theme. T1 followed the T0 ENRICH recommendation otherwise."
     }
   ],
   "last_updated": "2026-12-11T12:03:46.140636+00:00",

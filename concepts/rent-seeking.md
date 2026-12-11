@@ -3,6 +3,7 @@ title: "Rent-Seeking"
 category: concepts
 tags: [concepts, rent-seeking, tullock, krueger, economic-rent]
 stub: false
+last_reviewed: 2026-12-11
 excerpt: "The use of economic or political power to capture existing wealth rather than create new value — a concept rooted in the analysis of land rent."
 ---
 
@@ -22,7 +23,9 @@ The development economist **Jean Drèze** made the same causal point compactly i
 
 ## The Growth Cost
 
-Tullock's original 1967 insight was that the resources spent *competing* for a monopoly rent or privilege — lobbying, litigation, lawyering — are themselves a social loss over and above the standard deadweight loss of the privilege itself: a bid for a $1 million licence can rationally absorb close to $1 million in real resources with nothing produced in return. The wiki's [rent-seeking drags economic growth](/wiki/rent-seeking-drags-growth/) page assembles the mainstream — not Georgist — literature on this: [Murphy, Shleifer & Vishny (1991)](/wiki/murphy-shleifer-vishny-allocation-talent/) find that where a society's rules of the game reward capture, its ablest people become rent-seekers rather than entrepreneurs, at a measurable cost to innovation; [Baumol (1990)](/wiki/baumol-unproductive-entrepreneurship/) documents historical cases (Ancient Rome, Medieval China) where inventive societies stagnated once payoff structures rewarded office and litigation over enterprise. The evidence is graded Moderate rather than Strong: the mechanism and historical pattern are well established, but direct cross-country magnitude estimates are fragile, and measured political rent-seeking spending in the US is surprisingly small relative to the rents at stake ([Ansolabehere et al. 2003](/wiki/ansolabehere-money-in-politics/)) — a genuine counter-data-point the wiki's problem page treats as the reason for the Moderate grade rather than Strong.
+Tullock's original 1967 insight was that the resources spent *competing* for a monopoly rent or privilege — lobbying, litigation, lawyering — are themselves a social loss over and above the standard deadweight loss of the privilege itself: a bid for a $1 million licence can rationally absorb close to $1 million in real resources with nothing produced in return. The wiki's [rent-seeking drags economic growth](/wiki/rent-seeking-drags-growth/) page assembles the mainstream — not Georgist — literature on this: [Murphy, Shleifer & Vishny (1991)](/wiki/murphy-shleifer-vishny-allocation-talent/) find that where a society's rules of the game reward capture, its ablest people become rent-seekers rather than entrepreneurs, at a measurable cost to innovation; [Baumol (1990)](/wiki/baumol-unproductive-entrepreneurship/) documents historical cases (Ancient Rome, Medieval China) where inventive societies stagnated once payoff structures rewarded office and litigation over enterprise. The evidence is graded Moderate rather than Strong: the mechanism and historical pattern are well established, but direct cross-country magnitude estimates are fragile, and measured political rent-seeking spending in the US is surprisingly small relative to the rents at stake ([Ansolabehere et al. 2003](/wiki/ansolabehere-money-in-politics/)) — a genuine counter-data-point that the linked problem page treats as the reason for the Moderate grade rather than Strong.
+
+A 2026 quantitative estimate puts numbers on the combined loss for one economy. [Hang, Shen and Cui](https://doi.org/10.26599/CJE.2026.9300314), economists at Sun Yat-sen University writing in the *China Journal of Economics*, build a production-network model in which price-cost markups lower allocative efficiency in two ways, through resource misallocation and through "resource waste due to rent-seeking activity", and calibrate it to Chinese firm tax-survey data and input-output tables. On their estimates, markups reduced China's aggregate total factor productivity relative to the optimal allocation by 19.55% in 2007, 28.68% in 2012 and 38.20% in 2017, and ignoring rent-seeking would understate that cost by around one third.[17] The figures are model estimates resting on the authors' assumptions, not direct measurements, and the paper concerns industry markups generally rather than land.
 
 ## A Development-Economics Qualification: Not All Rents Are Alike
 
@@ -30,7 +33,7 @@ The Tullock–Krueger tradition treats rent-seeking as waste by definition. The 
 
 For Georgist readers the qualification cuts in a specific direction. Khan's growth-compatible rents are temporary, conditional and attached to learning or investment; the rents he treats as most damaging are those that accrue to holding power alone. Land rent in the classical sense is the purest case of the second kind: it rewards ownership of a fixed, unproduced asset and carries no learning or investment condition, so Khan's framework does not rescue it. The paper itself does not discuss land rent; its one observation on natural resources is that "the availability of aid rents and natural resource rents further weakens the incentives of the ruling coalition to develop the politically weak productive sector," a mechanism noted on the [resource rents](/wiki/resource-rents/) page.[15]
 
-A national-scale test of the same qualification is the economist Seeraj Mohamed's 2026 reading of post-apartheid South Africa. [Mohamed (2026)](/wiki/mohamed-south-africa-systemic-corruption-rents/) applies Khan's own framework to argue that South African state capture is a symptom of a state that, unlike Amsden's South Korea, never made corporate elites' access to rents conditional on productive investment — with the country's minerals-and-land-based rents standing as close to the "no learning condition" case this section describes as any the wiki has documented.[16]
+A national-scale test of the same qualification is the economist Seeraj Mohamed's 2026 reading of post-apartheid South Africa. [Mohamed (2026)](/wiki/mohamed-south-africa-systemic-corruption-rents/) applies Khan's own framework to argue that South African state capture is a symptom of a state that, unlike Amsden's South Korea, never made corporate elites' access to rents conditional on productive investment — with the country's minerals-and-land-based rents standing as close to the "no learning condition" case this section describes as any documented case.[16]
 
 ## Fresh State-Level Evidence
 
@@ -54,7 +57,7 @@ into a system marked by institutional weakness and state capture," with public r
 intended to support sustainable development instead "funneled into private hands" through
 oligarchic influence. This is Tullock/Krueger-tradition rent-seeking over a state-created
 subsidy rather than land rent specifically, but it illustrates the same underlying dynamic
-this page documents: wherever government creates a valuable, scarce entitlement, resources
+described here: wherever government creates a valuable, scarce entitlement, resources
 will be spent competing to capture it rather than to produce.
 
 ## Technology and the Allocation Toward Rent-Seeking
@@ -69,7 +72,7 @@ automatically translate into more genuine production; it can just as easily make
 itself more efficient, tilting firms' internal resource allocation toward capture rather than
 creation. This is general corporate-finance rent-seeking theory, not land-specific, but it
 supplies a modern mechanism — technological improvement in the *tools* of rent-seeking, not
-just in production — worth adding alongside this page's classical Tullock/Krueger framing.
+just in production — worth adding alongside the classical Tullock/Krueger framing.
 
 ## Fragmented Regulation as a Rent Channel (Texas, 2026)
 
@@ -100,7 +103,7 @@ particular official, which is a different and more tractable problem than the on
 Assessment and valuation institutions are frequently split across levels of government in
 exactly this way — a locally elected assessor, a state equalisation authority, a separate
 appeals tribunal — and Carter's result is evidence that the seams between such bodies are
-themselves places where value leaks out. It is also a caution to read alongside the wiki's
+themselves places where value leaks out. It is also a caution to read alongside the
 [BC natural-gas royalty](/wiki/british-columbia/) case, where a rent-capture failure was
 discovered by an outside party rather than by the overlapping bodies nominally responsible.
 
@@ -122,7 +125,7 @@ more productive careers, the latter being the main driver of entrepreneurship an
 growth."[14]
 
 That is a genuine addition to the [Baumol](/wiki/baumol-unproductive-entrepreneurship/)
-framework this page already carries: Baumol explains why the *allocation* of talent between
+framework set out above: Baumol explains why the *allocation* of talent between
 productive and unproductive activity responds to the relative payoffs, and this paper suggests
 one observable consequence is that a brain-drain statistic can look reassuring for exactly
 the wrong reason. The limits are substantial. It is an abstract-level reading of an
@@ -146,7 +149,7 @@ campaign as public-health regulation; it culminated in a 1920 antitrust consent 
 forcing vertical disintegration of the large packers. The authors' causal claim: "this
 rent-seeking behavior by one coalition of entrepreneurs then results in state interventions
 that undermine... the institutional arrangements that other entrepreneurs developed to
-create wealth out of waste." It is a useful complement to this page's classical
+create wealth out of waste." It is a useful complement to the classical
 Tullock/Krueger framing of rent-seeking as wasted competitive expenditure: here, the waste is
 the destruction of an existing productive arrangement, not merely the cost of competing for
 one.
@@ -157,6 +160,7 @@ Two public-finance papers extend rent-seeking theory into optimal-tax design. [R
 
 ## See Also
 
+- [De Loecker, Eeckhout & Unger: The Rise of Market Power](/wiki/de-loecker-eeckhout-unger-markups/) — the markup evidence that quantified estimates of rent-seeking losses build on
 - [Government-Granted Licences and Privileges](/wiki/government-granted-privileges/) — the umbrella concept tying land titles, banking charters, spectrum, and taxi medallions together as one rent-generating structure
 - [Objection: the public-choice critique](/wiki/public-choice-critique/) — rent-seeking theory turned on Georgism itself: Leviathan, assessment discretion, and the transitional-gains trap
 
@@ -218,3 +222,4 @@ Two public-finance papers extend rent-seeking theory into optimal-tax design. [R
 14. Louis Jaeck & Hajer Kratou (2026), "Rent-seeking, Income Inequality and Brain Drain: An Empirical Investigation for the MENA Region," *Atlantic Economic Journal*, published online 15 September 2026, DOI 10.1007/s11293-026-09861-7. [link.springer.com](https://link.springer.com/article/10.1007/s11293-026-09861-7) — abstract read in full, 2026-09-17, with the quoted phrases verified verbatim against it — used for the nine-MENA-origin/twenty-destination 1995–2020 panel, the World Bank WDI and Fraser Institute Economic Freedom Index data sources, the OLS and two-way fixed-effects methods, the "unproductive inequalities... negatively related to high-skilled emigration" finding and its direction, and the institutional-reform/talent-allocation conclusion (B-claim; abstract-level only, and observational rather than causally identified).
 15. Mushtaq H. Khan (2010), "Political Settlements and the Governance of Growth-Enhancing Institutions," SOAS, University of London, research paper (Governance and Growth series). [eprints.soas.ac.uk/9968](https://eprints.soas.ac.uk/9968/) — used for the damaging/essential/productive distinction among rents (p. 31), the South Korea and South Asia comparison (pp. 72–73), the "not necessarily damaging" conclusion (pp. 72–73), and the aid-and-resource-rents sentence on Tanzania (p. 75) (B-claim; a widely cited working paper by an established academic, read from an author-posted mirror because the SOAS repository was unreachable; Khan's fuller rent typology in Khan & Jomo, eds., *Rents, Rent-Seeking and Economic Development*, Cambridge University Press, 2000, has not yet been consulted and is not cited here).
 16. Seeraj Mohamed (2026), "A Heterodox Developmental Economics Understanding of Systemic Corruption: The Case of South Africa," *Strategic Review for Southern Africa* 48(1): 45–53, DOI [10.35293/srsa.v48i1.7468](https://doi.org/10.35293/srsa.v48i1.7468) — used for the South African state-capture application of Khan's rent framework (§"A Development-Economics Qualification" above). Full treatment on [Mohamed (2026)](/wiki/mohamed-south-africa-systemic-corruption-rents/) (B-claim; interpretive synthesis, not primary empirical research).
+17. Jing Hang, Guangjun Shen & Yanxian Cui (2026), "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective" (in Chinese, with English abstract), *China Journal of Economics* 13(3): 230–248, Tsinghua University Press. [DOI](https://doi.org/10.26599/CJE.2026.9300314) — used for the production-network estimate of the TFP cost of markups with and without rent-seeking (B-claim: peer-reviewed article, model estimates as stated by the authors, not independently replicated; figures as given in the English abstract and Table 1; open-access PDF read 2026-12-11).

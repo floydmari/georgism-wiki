@@ -1,0 +1,116 @@
+[
+ {
+  "url": "https://doi.org/10.26599/CJE.2026.9300314",
+  "title": "The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective (Chinese title: 生产网络下垄断的社会成本:基于寻租视角)",
+  "authors": [
+   "Jing Hang",
+   "Guangjun Shen",
+   "Yanxian Cui"
+  ],
+  "venue": "China Journal of Economics (经济学报) 13(3): 230–248, Tsinghua University Press, September 2026 (online 2026-12-08); authors at Lingnan College, Sun Yat-sen University",
+  "access": {
+   "requests": [
+    {
+     "n": 1,
+     "url": "https://doi.org/10.26599/CJE.2026.9300314",
+     "status": 200,
+     "content_type": "text/html;charset=UTF-8",
+     "note": "redirected to https://www.sciopen.com/article/10.26599/CJE.2026.9300314 (SciOpen landing page); curl followed the DOI redirect within the one request",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11b/fetched/doi.html"
+    },
+    {
+     "n": 2,
+     "url": "https://api.crossref.org/works/10.26599/CJE.2026.9300314",
+     "status": 200,
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11b/fetched/crossref.json"
+    },
+    {
+     "n": 3,
+     "url": "https://api.openalex.org/works/doi:10.26599/CJE.2026.9300314",
+     "status": 200,
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11b/fetched/openalex.json"
+    },
+    {
+     "n": 4,
+     "url": "https://www.sciopen.com/local/article_pdf/10.26599/CJE.2026.9300314.pdf",
+     "status": 200,
+     "content_type": "application/pdf",
+     "note": "one request, to the PDF URL the landing page cites as citation_pdf_url and OpenAlex lists as oa_url (bronze OA); 19 pages, 1,393,446 bytes; no paywall or challenge. Parsed with pdftotext (-layout) to a text file outside fetched/",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11b/fetched/paper.pdf",
+     "text_extract": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-11b/paper.txt"
+    }
+   ],
+   "language": "Chinese full text with English abstract (Crossref/SciOpen carry the English abstract; the PDF carries the Chinese abstract with the same figures)",
+   "full_text_or_abstract_only": "FULL TEXT obtained (Chinese). Appendices 1-2 (tables, markup estimation method) are on CNKI enhanced publication and were not obtained.",
+   "english_abstract": "Improving allocative efficiency is a major theme of China’s high quality development. Market power, manifested as a price-cost markup is an important source of resource misallocation. This paper develops a production network model with competitive rent-seeking to estimate the social cost of markups. Markups lower allocative efficiency in two ways: resource misallocation and resource waste due to rent-seeking activity. A quantitative analysis calibrated to Chinese data shows, markups reduces China’s aggregate TFP relative to optimal allocation by 19.55% in 2007, 28.68% in 2012, and 38.20% in 2017. Ignoring rent-seeking will underestimate the efficiency cost of markups by around 1/3.",
+   "abstract_source": "Crossref JSON 'abstract' field, identical to SciOpen og:description (saved in fetched/crossref.json and fetched/doi.html)"
+  },
+  "tier_judgement": "Plausibly Tier 1 under EDITORIAL §4c (peer-reviewed article in an established economics journal, by university economists, on the topic). Reasons: China Journal of Economics (经济学报) is a long-running Tsinghua University Press journal (ISSN 2095-7254), OpenAlex flags it as CWTS core; authors are Sun Yat-sen University economists (Hang and Shen publish on China's allocative efficiency, cited in the paper as Hang and Shen 2024); the model builds on standard literature (Tullock 1967, Krueger 1974, Posner 1975, Baqaee-Farhi, Edmond et al. 2023, De Loecker et al. 2020). Caveats: very new (online 2026-12-08), zero citations in Crossref, not a top-5 or flagship journal, Chinese-language, so judge as B-claim (single peer-reviewed estimate, unreplicated, assumption-dependent), not settled consensus.",
+  "paper_summary": "The paper builds a multi-sector production-network general-equilibrium model (Cobb-Douglas production in capital, labour and intermediate inputs, final demand across N industries; eq. 1-8, pp. 232-233) in which each industry sets a markup over marginal cost and rent-seeking is competitive: rent-seeking cost equals the industry rent (citing Krueger 1974, Posner 1975; p. 233). Markup costs split into resource misallocation and resource waste in rent-seeking (Table 1 columns 5-6, p. 243). Markups are estimated from the National Tax Survey Database, 2007-2016 firm data covering all sectors including services (p. 240); the input-output tables for 2007, 2012, 2017 (135, 139, 149 sectors; p. 241) calibrate production and rent-seeking input shares. Mean markup rises from 0.99 (2007) to 1.14 (2012) to 1.20 (2017) (p. 241); markups below 1 are set to 1, which the authors call conservative. Headline: TFP falls 19.55%, 28.68%, 38.20% below the no-markup optimum; without rent-seeking the estimates are 12.66%, 19.24%, 24.71% (Table 1, p. 243), i.e. understated by about a third. About half of the loss comes from rent-seeking waste (p. 243). Robustness checks pp. 244-246.",
+  "verified_figures": [
+   {
+    "claim": "TFP loss 19.55% (2007), 28.68% (2012), 38.20% (2017) relative to optimal allocation (no markups)",
+    "status": "CONFIRMED",
+    "where": "English abstract (Crossref); Chinese abstract p. 230; intro p. 231; text p. 243; conclusion p. 246; Table 1 'overall efficiency' column 'with rent-seeking' = 80.45%, 71.32%, 61.80% of optimal, footnote 1 p. 243: 'loss = 1 minus this ratio' (my translation). Arithmetic: 100-80.45=19.55; 100-71.32=28.68; 100-61.80=38.20.",
+    "exact_text": "markups reduces China’s aggregate TFP relative to optimal allocation by 19.55% in 2007, 28.68% in 2012, and 38.20% in 2017 (abstract)"
+   },
+   {
+    "claim": "Ignoring rent-seeking understates the markup cost by about 1/3",
+    "status": "CONFIRMED, with nuance",
+    "where": "abstract; p. 243: '不考虑寻租仅导致我们低估总体效率损失约1/3' (translation: 'Ignoring rent-seeking leads us to underestimate the overall efficiency loss by only about one third'). Table 1 'without rent-seeking' overall = 87.34%, 80.76%, 75.29%, giving losses 12.66%, 19.24%, 24.71% (text p. 243, footnote 1). Check: 12.66/19.55=65%, 19.24/28.68=67%, 24.71/38.20=65%, so the loss is understated by 33-35%. Nuance: the paper says ignoring rent-seeking also OVERSTATES misallocation (Table 1 misallocation column, 2007: 87.34% without rent-seeking vs 89.71% with, i.e. a larger misallocation loss when rent-seeking is ignored, partially offsetting the omitted waste), so the one-third is a net figure, and the authors say this partly rests on the assumption that rent-seeking and production use the same input mix (p. 243)."
+   },
+   {
+    "claim": "About half of the loss comes from rent-seeking waste",
+    "status": "CONFIRMED as printed on p. 243 ('有约一半的损失是源自寻租所带来的资源浪费'; my translation: 'about half of the loss comes from resource waste due to rent-seeking'). Table 1, 2007: misallocation 89.71% x waste 89.68% = 80.45% overall, so the two losses are nearly equal. Not used in the draft.",
+    "where": "p. 243"
+   },
+   {
+    "claim": "Mean markup 0.99 (2007), 1.14 (2012), 1.20 (2017)",
+    "status": "AS PRINTED p. 241 (pdftotext splits digits; read as 0.99, 1.14, 1.20); 2017 uses 2016 estimates because data end in 2016 (footnote 3, p. 241). Not in abstract; not for draft.",
+    "where": "p. 241"
+   },
+   {
+    "claim": "Comparison with Edmond et al. (2023): eliminating all monopoly distortions raises US consumption-equivalent welfare by 7.5%",
+    "status": "AS PRINTED in footnote 2, p. 243 (digit split '7 .5%'); the authors call their 19.55%-38.20% 'at the high end' but note different models and Chinese administrative-monopoly context. Not used in draft.",
+    "where": "p. 243 fn. 2"
+   }
+  ],
+  "existing_coverage": {
+   "concepts/rent-seeking.md": "220 lines. Sections: Definition; Origins; Connection to Georgism; The Growth Cost (line 23, Tullock 1967 insight about rent-seeking costs beyond deadweight loss, then MSV and Baumol); A Development-Economics Qualification; Fresh State-Level Evidence; A Case Study: Subsidy Rent-Seeking; Technology and the Allocation Toward Rent-Seeking; Fragmented Regulation as a Rent Channel (Texas, 2026) with sub-section Where Talent Goes; A Historical Case; Tax-Design Implications; See Also; Sources. Sources run 1-16 (16 = Mohamed 2026); next number is 17. Source 5 is Tullock 1967; Posner 1975 and Krueger 1974 (source 1) appear without any quantified estimate.",
+   "concepts/deadweight-loss.md": "109 lines. Sections: Definition; Why Most Taxes Create Deadweight Loss (with Holding Taxes and Sales Taxes); Why LVT Has Zero Deadweight Loss (Smith, Pigou); An Attributed Critique (Gaffney); The Excess Burden of the Current Tax System; See Also; Sources 1-9. Source 5 is Gross & Klein 2026 on partial-equilibrium welfare effects of market power and taxes. Concerns taxation excess burden, not monopoly markups; poor fit.",
+   "research/murphy-shleifer-vishny-rent-seeking-growth.md": "93 lines: Summary; The Two Mechanisms; Standing and Limits; Why It Matters for Geoism; See Also; Sources (1 = MSV 1993). Growth/talent mechanism only, no static welfare-cost estimate; poor fit.",
+   "research/rothschild-scheuer-rent-seeking.md": "41 lines: Summary; Key Finding; Bears On; Sources (1 item). Optimal income taxation with rent-seeking; no fit.",
+   "adjacent_pages": "research/de-loecker-eeckhout-unger-markups.md (markup rise in US/world, 295 lines; the paper cites De Loecker et al. 2020 as motivation and its 2007-2017 mean markup rise parallels it); research/de-loecker-eeckhout-mongey-market-power-dynamism.md (2026 GE market-power model); research/gross-klein-partial-equilibrium-welfare-market-power-taxes.md; research/kaplow-market-power.md; research/barkai-declining-shares.md; concepts/superstar-firms.md; problems/rent-seeking-drags-growth.md (the 'evidence page' linked from rent-seeking.md); research/hsieh-moretti-spatial-misallocation.md and concepts/spatial-misallocation.md (land-use misallocation of TFP, a different mechanism). Greps of the digest and content dirs: 'production network' 0 hits, 'Klenow' 0, 'China Journal' 0, 'Harberger' hits only on land/tax pages (Harberger tax, LVT, deadweight-loss), none on a monopoly-triangle estimate; no page quantifies the social cost of monopoly with rent-seeking; no page cites Chinese TFP/markup work (China hits relate to land policy, e.g. research/xu-huang-li-china-hcrs-george.md)."
+  },
+  "novelty_assessment": "New to the wiki: the only quantified, economy-wide estimate of the Tullock-Posner 'rent-seeking on top of deadweight loss' idea, and the only China markup-cost estimate. Georgist relevance is modest and indirect: it is about monopoly markups (price over marginal cost) and competitive rent-seeking in a produced-goods economy, part of the wiki's broader rent theme, not land. The full text never mentions land (zero hits for 土地 in the extracted text; no George, Georgism or land-rent reference). Policy conclusion is conventional (stronger antimonopoly enforcement, market-oriented reform of natural-monopoly competitive segments, anti-rent-seeking governance; p. 246). Useful as one quantified illustration that unproductive rent competition can be a large share of monopoly's cost, and as a counterpart to Tullock. Strong caveats: full-dissipation assumption (rent-seeking cost = rent) is the upper-bound end of the rent-seeking literature and drives the 'about half' result; markups are estimated (production-function method), with sub-1 markups truncated; Cobb-Douglas; the authors themselves flag strong assumptions (p. 246). Not a Georgist source and should not be presented as supporting LVT.",
+  "recommendation": "ENRICH concepts/rent-seeking.md. Reasoning: full text is in hand and the abstract figures are confirmed against Table 1, so an attributed 60-130 word paragraph with locator-checked figures is safe. The best home is the 'The Growth Cost' section (line 23), which already states Tullock's rent-seeking-adds-to-deadweight-loss insight in prose with no quantification; a short paragraph after the Tullock/Posner passage, flagged as one model-based estimate, fits there better than the deadweight-loss page (taxation excess burden) or the MSV/Rothschild pages (growth and income-tax mechanisms). It is a low-priority, B-claim enrichment, and it must be framed as the broader rent theme rather than land: no Georgist claims should be built on it. A NEW research page is not warranted (a one-paragraph illustration; appendices not seen, no land content). Optionally cross-link to the De Loecker-Eeckhout-Unger markups page in See Also. Not DEFER or REJECT because access and tier are fine.",
+  "proposed_edits": {
+   "page": "concepts/rent-seeking.md",
+   "section": "The Growth Cost (append as a new final paragraph of the section, after the Tullock/MSV/Baumol material)",
+   "next_source_number": 17,
+   "draft_text": "Hang, Shen and Cui (2026) extend Tullock's and Posner's argument that resources spent competing for monopoly rents are themselves a social loss. They build a production-network general-equilibrium model in which firms with price-cost markups attract competitive rent-seeking, assumed to absorb resources equal to the industry rent, and calibrate it to Chinese tax-survey firm data and input-output tables. In their estimates, markups lower aggregate total factor productivity relative to an allocation without markups by 19.55% in 2007, 28.68% in 2012 and 38.20% in 2017; omitting rent-seeking understates the loss by about one third. The results depend on strong model assumptions, which the authors acknowledge, and rest on markups estimated from production-function methods rather than observed directly.",
+   "draft_word_count": 115,
+   "sources_entry": "17. Jing Hang, Guangjun Shen & Yanxian Cui (2026), \"The Social Cost of Monopoly under Production Networks: A Rent-Seeking Perspective\" (in Chinese; English abstract), *China Journal of Economics* 13(3): 230–248, DOI 10.26599/CJE.2026.9300314. [sciopen.com](https://www.sciopen.com/article/10.26599/CJE.2026.9300314) — used for the quantified social cost of markups with and without rent-seeking (§\"The Growth Cost\" above) (B-claim: peer-reviewed article; model and figures as stated by the authors, not independently replicated; text read from the openly available PDF at last review (2026-12-11)).",
+   "see_also_optional": "Add [De Loecker, Eeckhout & Unger (2020) — markups](/wiki/de-loecker-eeckhout-unger-markups/) if not already listed on rent-seeking.md See Also (it is not).",
+   "figures_check": "Every number in the draft (19.55%, 28.68%, 38.20%, about one third) appears in the English abstract saved in fetched/crossref.json and in Table 1 / p. 243 of the full text. 'Rent-seeking assumed to absorb resources equal to the industry rent' is from p. 232-233 (cost equals rent). 'Tax-survey firm data and input-output tables' from pp. 240-241."
+  },
+  "scanner_premise_errors": [
+   "None of the three TFP figures or the 'about a third' claim is wrong; all confirmed (abstract and Table 1).",
+   "Scanner says the TFP reduction is from 'markups' alone; precisely it is relative to a no-markup optimal allocation, and it combines misallocation and rent-seeking waste, with about half from rent-seeking waste (p. 243).",
+   "The 'about one third' is a net figure: ignoring rent-seeking omits the waste but also overstates the estimated misallocation (the two partly offset), and the result depends on the assumption of identical input mixes in rent-seeking and production (p. 243).",
+   "Scanner context described the paper as 'Chinese-language with English abstract' and implied only the abstract was in hand; in fact the full text PDF is openly available (bronze OA) and was read.",
+   "Georgist relevance flagged GEORGIST_STRONG by the scanner is overstated: the paper is about monopoly markups and rent-seeking, never mentions land, George, or land value taxation; relevance is only the wiki's broader rent theme.",
+   "Pdftotext garbles decimals (e.g. '19 .68%' appearing near '19 ... .55%'); the apparent 19.68% in the intro is an extraction artefact of digit interleaving, not a conflicting figure (abstract and Table 1 give 19.55%)."
+  ],
+  "backlog_leads": [
+   "Appendices 1-2 (markup estimation, Appendix Table 6 sensitivity) are on CNKI enhanced publication; not obtained, not needed for the draft.",
+   "Edmond, Midrigan & Xu (2023), 'How Costly Are Markups?' (JPE): the US benchmark (7.5% consumption-equivalent, p. 243 fn. 2); a possible research page for the quantified-cost-of-markups thread.",
+   "Baqaee & Farhi (2020) 'Productivity and misallocation in general equilibrium' and Liu (2019) 'Industrial policies in production networks': production-network misallocation literature absent from wiki.",
+   "Posner (1975) 'The social costs of monopoly and regulation' (JPE): the full-dissipation assumption the paper uses; absent as a wiki page.",
+   "Hang & Shen (2024) in Journal of Financial Research on China's manufacturing allocative efficiency (production-network approach): prior work by the same authors.",
+   "Hsieh & Klenow (2009) misallocation in China and India: not in the wiki (0 Klenow hits)."
+  ]
+ }
+]

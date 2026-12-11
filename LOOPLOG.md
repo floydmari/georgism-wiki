@@ -6721,3 +6721,20 @@ at Floyd's request.
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 561 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-11 (evening) — A Chinese production-network estimate of markup and rent-seeking costs
+
+One scanner item: Hang, Shen & Cui, *China Journal of Economics* 13(3) (Sept 2026), Chinese text
+with an English abstract, open access via SciOpen and read in full. Its headline figures (TFP
+cost of markups 19.55%/28.68%/38.20% for 2007/2012/2017; about one third understated if
+rent-seeking is ignored) are verbatim in the English abstract and Table 1. T0 recommended an
+attributed paragraph in "The Growth Cost" on the rent-seeking page; T1 agreed but trimmed two
+unsupported phrases from the draft (the paper never cites Tullock or Posner by name; a
+cost-equals-rent detail could not be checked in the text), stated the figures as model
+estimates, and said plainly that the paper concerns industry markups, not land — the scanner's
+"GEORGIST_STRONG" label overstated it. Seven self-references on the rent-seeking page reworded;
+See Also link to the De Loecker–Eeckhout–Unger markups page; the page gained a last_reviewed
+field. BACKLOG LEAD for Posner, Baqaee–Farhi, Edmond–Midrigan–Xu and Hsieh–Klenow.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 562 consumed. Merged to main
+and Ghost-synced.
