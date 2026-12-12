@@ -1,5 +1,46 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "url": "https://doi.org/10.3390/urbansci10120726",
+      "title": "Land-Use Planning, Land-Value Capitalization, and the Risk of Perverse Incentives: Multiscale Evidence from Bogotá, Colombia",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed paper, Urban Science 10(12), article 726, MDPI, published 11 Dec 2026, open access. Official reference land values in Bogota — 41,884 block-level records for 2025 plus a 2017-2026 series (2022 excluded); cadastral sectors explain 75.8% of the variation in log reference values; social-housing zones score 53.1% above basic-services neighborhoods citywide but only 7.7% above nearby blocks in the same sector (non-significant) — planning categories largely mark where official values were already high; public facilities stay linked to higher values within sectors; paper sets priorities for tracking who keeps planning gains and how much returns to the city. Land-value capitalization and planning-gain capture — squarely Georgist; journal has wiki precedent (consumed urbansci Arnona paper). Verified absent 12-12: registry, inventory, consumed, live queue, buckets, wiki content (Bogota mentions are the valorizacion narrative only) and #progressdotorg history (0 same-work needle hits). Crossref-verified DOI and authors; DOI HEAD-checked (302 to the MDPI landing page). Queued under canonical doi.org form, built from the scan URL at runtime.",
+      "context": "Land-Use Planning, Land-Value Capitalization, and the Risk of Perverse Incentives: Multiscale Evidence from Bogota, Colombia — Cristhian Ortega Avila; Carlos Humberto Gonzalez Escobar. Urban Science 10(12), article 726, MDPI, 11 December 2026, open access. Content-verified via web_extract: urban plans raise land values and, when landowners keep the gain without returning a fair part through charges, public works, or affordable housing, plans reward behavior against their own goals (risk of perverse incentives). Enriches the community-creates-land-value narrative (already cites Bogota contribucion de valorizacion) and the land-value-capture cluster.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-12T12:04:55.548765+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.48399/imist.prsm/amjau-vi.70293",
+      "title": "Land Speculation and Its Impact on the Evolution of the Land Market in Taourirt (Northeastern Morocco)",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed article, African and Mediterranean Journal of Architecture and Urbanism (AMJAU) Issue 16 (V.8 N.2), IMIST platform, published 8 December 2026. Land speculation (GEORGIST_STRONG, 2026-10-17 list) shaping Taourirt land market 1975-2022: descriptive-analytical and historical methods, 377 field questionnaires, GIS analysis of spatial price disparities; speculation found to be a key factor raising prices and widening disparities, driven by economic, spatial, institutional, legal and cultural factors; calls for monitoring, regulation and accurate land data. French-language article with English abstract (PDF is French), CC BY-NC-ND. First Moroccan case study for the wiki. Verified absent 12-12: registry, inventory, consumed, live queue, buckets, wiki content and #progressdotorg history (0 needle hits). OpenAlex-verified DataCite DOI; DOI HEAD-checked (302 to the journal article page). Queued under canonical doi.org form, art id derived from the scan URL at runtime.",
+      "context": "Land Speculation and Its Impact on the Evolution of the Land Market in Taourirt (Northeastern Morocco) — Abdellatif Amirou; Khadija Benrbia, DYMADER Lab, FLSH, Mohammed First University, Oujda, Morocco. AMJAU Issue 16 (V.8 N.2, 2026), IMIST, published 8 December 2026. French original: La speculation fonciere et son impact sur l'evolution du marche foncier a Taourirt. Content-verified via web_extract (English abstract on the landing page): land commodification intensifies speculation; speculation poses challenges for land-market management and for balancing real-estate investment with housing needs. Enriches land-speculation coverage with a new geography.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-12T12:04:55.548765+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.15826/jtr.2026.12.4.280",
+      "title": "Taxing Windfall Profits in Extractive Industries: A Differentiated Framework for Shock Rent Capture",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed paper, Journal of Tax Reform 12(4), pages 859-878, Ural Federal University, published 17 November 2026. Two-stage framework for taxing windfall profits in extractive industries: a sector-level price trigger activates the levy, then a taxpayer/project-level normal-profit filter isolates the shock component from normal resource rent — Russian fiscal context where current taxes do not isolate the shock component through a predetermined rule. Resource rent and windfall profits are core scanner scope. Verified absent 12-12: registry, inventory, consumed (the Baunsgaard/Vernon IMF energy-windfall note is a different work), live queue, buckets, wiki content and #progressdotorg history (0 needle hits). Crossref-verified DOI, journal, volume, pages and authors. Queued under canonical doi.org form from the scan URL.",
+      "context": "Taxing Windfall Profits in Extractive Industries: A Differentiated Framework for Shock Rent Capture — Mikhail M. Yumaev; Dmitriy I. Ryakhovsky; Aleksandr V. Gurnak. Journal of Tax Reform 12(4), pages 859-878, 17 November 2026, open access. Crossref-verified. Content basis from the published abstract: commodity-price shocks generate excess profits distinct from normal resource rent; a sector-level price trigger plus a normal-profit filter is proposed as a predetermined rule. Enriches the windfall-profit and resource-rent coverage alongside the existing baunsgaard-vernon-windfall-profits page.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-12T12:04:55.548765+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://cepr.org/publications/dp22210",
+      "title": "The Effect of Market Power on the Risk-free Rate",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW CEPR Discussion Paper DP22210, CEPR Press, published 25 November 2026. Continuous-time model with heterogeneous households: market power affects the risk-free rate through monopoly profits capitalized into risky equity — higher markups reduce labor-income-risk exposure but increase equity-risk exposure, generating opposing precautionary effects on safe-asset demand. Quantified to US moments 1984-2020: rising market power contributes 2.91 of the 5.43 percentage-point decline in the risk-free rate; household risk and heterogeneity amplify the welfare cost of markups (14.51% consumption-equivalent loss vs 5.63% representative-household benchmark). Market power / monopoly rent is core scanner scope (GEORGIST_STRONG 2026-10-13). Jan Eeckhout is already wiki-cited (eeckhout-profit-paradox, de-loecker-eeckhout-unger-markups) — new work by a wiki-cited expert, queued per the no-dedup-by-author rule. Genre precedent: NBER w36058 (OPEC market power) was used on organizations/opec.md. Verified absent 12-12: registry, inventory, consumed (Eeckhout hits are other works), live queue, buckets, wiki content and #progressdotorg history (0 same-work needle hits). CEPR DP URL is the canonical citation form per the page citation block.",
+      "context": "The Effect of Market Power on the Risk-free Rate — Shubhdeep Deb; Jan Eeckhout; Jose Lores-Diz. CEPR Discussion Paper No. DP22210, CEPR Press, Paris and London, 25 November 2026. Content-verified via web_extract (full abstract on the DP page; PDF download is paywalled at the CEPR page but the abstract level is what the agent needs). Enriches the markup/market-power cluster (de-loecker-eeckhout-unger-markups, the-rentier-economy, superstar-firms) with the risk-free-rate channel and a household-risk-amplified welfare-cost estimate.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-12T12:04:55.548765+00:00",
+      "reported": false
+    }
+  ],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7076,7 +7117,7 @@
       "notes": "DOI resolved to SciOpen (200); Crossref abstract (English) and OpenAlex (bronze OA) open; the 19-page Chinese PDF read in full on one request. Figures verified in the English abstract and Table 1: TFP cost of markups vs optimal allocation 19.55% (2007), 28.68% (2012), 38.20% (2017); ignoring rent-seeking understates the cost by around 1/3. One attributed paragraph added to 'The Growth Cost' on the rent-seeking page (source 17), stated as model estimates; See Also link to De Loecker–Eeckhout–Unger; seven self-references reworded. T1 trimmed the T0 draft: the paper never cites Tullock or Posner by name, so the 'extends Tullock and Posner' framing was dropped, as was an unverified cost-equals-rent detail. Scanner premise correction: 'GEORGIST_STRONG' overstates it — the paper never mentions land; it belongs to the broader rent theme. T1 followed the T0 ENRICH recommendation otherwise."
     }
   ],
-  "last_updated": "2026-12-11T12:03:46.140636+00:00",
+  "last_updated": "2026-12-12T12:04:55.548765+00:00",
   "_readme": "Wiki queue — URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 1
+  "total": 4
 }
