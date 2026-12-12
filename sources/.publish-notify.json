@@ -51,7 +51,7 @@
         "infrastructure"
       ],
       "action": "updated",
-      "published_at": "2026-12-08T11:13:05.000Z",
+      "published_at": "2026-12-12T19:15:05.000Z",
       "notified": false
     },
     {
@@ -1130,7 +1130,7 @@
         "resource-curse"
       ],
       "action": "updated",
-      "published_at": "2026-11-28T19:18:58.000Z",
+      "published_at": "2026-12-12T19:15:07.000Z",
       "notified": false
     },
     {
@@ -3485,6 +3485,24 @@
       ],
       "action": "updated",
       "published_at": "2026-12-11T11:13:54.000Z",
+      "notified": false
+    },
+    {
+      "slug": "baunsgaard-vernon-windfall-profits",
+      "title": "Taxing Windfall Profits in the Energy Sector",
+      "url": "https://www.progress.org/wiki/baunsgaard-vernon-windfall-profits/",
+      "category": "research",
+      "tags": [
+        "research",
+        "resource-rents",
+        "windfall-tax",
+        "excess-profits",
+        "energy",
+        "imf",
+        "rent-targeting-taxation"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-12T19:15:09.000Z",
       "notified": false
     }
   ]
