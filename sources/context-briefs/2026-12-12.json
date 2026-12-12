@@ -1,0 +1,380 @@
+[
+ {
+  "url": "https://doi.org/10.3390/urbansci10120726",
+  "title": "Land-Use Planning, Land-Value Capitalization, and the Risk of Perverse Incentives: Multiscale Evidence from Bogotá, Colombia",
+  "authors": "Cristhian Ortega Ávila; Carlos Humberto González Escobar (CIMAD, Universidad de Manizales, Colombia, per Crossref)",
+  "venue_date": "Urban Science 10(12), art. 726, MDPI; Crossref date 2026-12-11; CC BY 4.0",
+  "access": {
+   "requests": [
+    {
+     "url": "https://doi.org/10.3390/urbansci10120726",
+     "status": "403 (redirected to www.mdpi.com/2413-8851/10/12/726; Akamai 'Access Denied')",
+     "content_type": "text/html",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i1/landing.html (401-byte denial page, no content)"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.3390/urbansci10120726",
+     "status": "200",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i1/crossref.json"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.3390/urbansci10120726",
+     "status": "200",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i1/openalex.json"
+    }
+   ],
+   "language": "English",
+   "extent": "ABSTRACT ONLY (Crossref and OpenAlex carry the same full abstract). Publisher page refused; per policy no retry, and the PDF was not requested because the article page was never reached (Crossref lists a /pdf link only for similarity-checking; OpenAlex lists no pdf_url).",
+   "abstract_exact": "Urban plans decide what can be built where, which can raise land values. When landowners keep that gain without returning a fair part of it to the city through charges, public works, or affordable housing, plans can reward behavior that works against their own goals; we call this a risk of perverse incentives. We examined official reference land values in Bogotá, Colombia, an administrative estimate of land value rather than a sale price, using 41,884 block-level records for 2025 and values from 2017 to 2026, excluding 2022. Cadastral sectors, groups of neighboring blocks, explained 75.8% of the variation in the logarithm of the 2025 reference value. Zones designated for social housing had reference values 53.1% higher than neighborhoods receiving basic services across the city, but 7.7% higher than nearby blocks in the same sector, a non-significant difference. This gap was already present in 2017 and did not widen significantly after the 2021 plan. Planning categories were thus largely associated with where official values were already high. Public facilities, and less consistently public space, remained linked to higher values within sectors. We identify priorities for tracking who keeps these gains and how much returns to the city."
+  },
+  "tier_judgement": "Peer-reviewed, open-access MDPI journal (DOAJ-listed, CWTS core) — venue quality variable; MDPI fast-turnaround peer review. Authors are unknown to the rubric (Universidad de Manizales environment/economics centre; no established-academic record verified), so Tier 1 cannot be assumed. Defensible as an attributed single-study finding at abstract level, not as lead support for a general claim. The study measures official (cadastral) reference values, not sale prices — the abstract says so itself.",
+  "summary": "Abstract-level only. The study asks whether Bogotá's urban plan categories (e.g. zones designated for social housing, public facilities, public space) create land-value gains or merely coincide with them, as a test of the 'risk of perverse incentives' when landowners keep planning gains. Data: official reference land values, 41,884 block-level records for 2025, plus values 2017–2026 excluding 2022 (Abstract). Cadastral sector (groups of neighbouring blocks) explains 75.8% of variation in log 2025 reference value. Social-housing zones are 53.1% above basic-services neighbourhoods citywide but 7.7% above nearby blocks in the same sector (non-significant); the gap predates 2017 and did not widen significantly after the 2021 plan. Planning categories are 'largely associated with where official values were already high'; public facilities (and less consistently public space) stay linked to higher values within sectors. Closes by identifying priorities for tracking who keeps gains and how much returns to the city. The abstract reports no measure of how much value capture actually occurred, and nothing on the valorización levy itself.",
+  "verified_figures": [
+   {
+    "scanner_figure": "41,884 block-level records for 2025",
+    "status": "confirmed",
+    "exact_text": "using 41,884 block-level records for 2025 and values from 2017 to 2026, excluding 2022",
+    "locator": "Abstract (Crossref/OpenAlex), sentence 4"
+   },
+   {
+    "scanner_figure": "2017-2026 series, 2022 excluded",
+    "status": "confirmed",
+    "exact_text": "values from 2017 to 2026, excluding 2022",
+    "locator": "Abstract, sentence 4"
+   },
+   {
+    "scanner_figure": "75.8% of variation in log reference values",
+    "status": "confirmed (specifically the 2025 value)",
+    "exact_text": "explained 75.8% of the variation in the logarithm of the 2025 reference value",
+    "locator": "Abstract, sentence 5"
+   },
+   {
+    "scanner_figure": "53.1% above basic-services neighbourhoods citywide",
+    "status": "confirmed",
+    "exact_text": "reference values 53.1% higher than neighborhoods receiving basic services across the city",
+    "locator": "Abstract, sentence 6"
+   },
+   {
+    "scanner_figure": "7.7% above nearby blocks in same sector, non-significant",
+    "status": "confirmed",
+    "exact_text": "but 7.7% higher than nearby blocks in the same sector, a non-significant difference",
+    "locator": "Abstract, sentence 6"
+   },
+   {
+    "scanner_figure": "public facilities stay linked to higher values within sectors",
+    "status": "confirmed",
+    "exact_text": "Public facilities, and less consistently public space, remained linked to higher values within sectors.",
+    "locator": "Abstract, sentence 9"
+   },
+   {
+    "scanner_figure": "(not relayed by scanner) timing",
+    "status": "additional abstract finding",
+    "exact_text": "This gap was already present in 2017 and did not widen significantly after the 2021 plan.",
+    "locator": "Abstract, sentence 7"
+   }
+  ],
+  "existing_coverage": "No places/bogota.md. Bogotá appears only in concepts/valorization-tax.md (Overview, 'The Bogotá model', Sources 1 Borrero 2011, 2 Harrison 1983), concepts/betterment-levy.md (See Also line 119) and narratives/community-creates-land-value.md ('Modern transit value capture', line ~139, one clause). Zero hits for Ortega/Ávila/González Escobar/Urban Science in concepts/places/research/narratives. No hits for 'plusvalía' beyond betterment-levy.md. Closest topical anchor with a dated recent-studies list: concepts/land-value-capture.md, section '## Recent Case Studies and Critiques (2025–26)' (Maulat & Aveline-Dubach, CaCHE England, Muntinlupa, Johannesburg entries). Precedent for MDPI/Urban Science: research/zimmerman-anderson-realpage-algorithmic-rent.md cites Urban Science 9(8):315 (scanner's 'Arnona paper' was not found in the wiki).",
+  "novelty_assessment": "New geography and a new empirical angle: Bogotá planning categories vs pre-existing official values. It supports a cautious reading — plan designations track where value already was, so 'planning creates the gain' is not demonstrated for these categories — rather than a straightforward Georgist confirmation. Bears on land and location value directly (land values, planning gains, capture), so it is on-topic. Does not evaluate the contribución de valorización, so it should not be used to enrich valorization-tax.md beyond a see-also.",
+  "recommendation": "ENRICH concepts/land-value-capture.md (Recent Case Studies and Critiques) with one abstract-level attributed bullet. A NEW page is out: only the abstract is open and the publisher refused access, so there is nothing to build a 600–900-word page on. Weight: single-study, MDPI, unfamiliar authors, administrative values — attribute it and do not use it in a lead or as support for the community-creates-land-value claim. Optional later step: if the full text becomes openly available, revisit for a valorización cross-link.",
+  "proposed_edits": {
+   "page": "concepts/land-value-capture.md",
+   "section": "## Recent Case Studies and Critiques (2025–26) — append after the Faboye & Musonda (Johannesburg) bullet / before any later bullets",
+   "next_source_number": 25,
+   "draft": "- **Bogotá (Colombia).** Ortega Ávila and González Escobar (2026), in *Urban Science*, study Bogotá's official reference land values — an administrative estimate, not a sale price — using 41,884 block-level records for 2025 and values for 2017–2026 (2022 excluded). Cadastral sectors explain 75.8% of the variation in the logarithm of the 2025 reference value. Zones designated for social housing had values 53.1% higher than basic-services neighborhoods citywide, but only 7.7% higher than nearby blocks in the same sector, a non-significant difference that was already present in 2017 and did not widen significantly after the 2021 plan. The authors read planning categories as largely marking where official values were already high, and call for tracking who keeps planning gains and how much returns to the city.[25]",
+   "draft_words": 121,
+   "sources_entry": "25. Cristhian Ortega Ávila & Carlos Humberto González Escobar (2026), \"Land-Use Planning, Land-Value Capitalization, and the Risk of Perverse Incentives: Multiscale Evidence from Bogotá, Colombia,\" *Urban Science* 10(12): 726, MDPI, 11 December 2026. [DOI: 10.3390/urbansci10120726](https://doi.org/10.3390/urbansci10120726) — used for the figures above; abstract retrieved from the Crossref record on 12 December 2026, full text not obtained. Open access (CC BY 4.0); peer-reviewed.",
+   "optional_see_also": "Add '[Land value capture](/wiki/land-value-capture/)' nowhere else needed; at most a See Also line in concepts/valorization-tax.md is not warranted by the abstract."
+  },
+  "scanner_premise_errors": [
+   "'Enriches the community-creates-land-value narrative': the abstract's central result is that planning categories mostly coincide with pre-existing high values, which does not directly support (and partly qualifies) a planning-creates-value story; it is not evidence on the valorización levy that narrative cites.",
+   "'Content-verified via web_extract' — the publisher page returned Access Denied to an ordinary request; only the Crossref/OpenAlex abstract is verifiable here.",
+   "'consumed urbansci Arnona paper' — no Arnona or Jerusalem paper found by grep in wiki content; the only Urban Science precedent found is zimmerman-anderson-realpage-algorithmic-rent.md (Urban Science 9(8):315).",
+   "'Verified absent... wiki content (Bogota mentions are the valorizacion narrative only)' — slightly under-stated: Bogotá is also in concepts/valorization-tax.md and betterment-levy.md, no places page."
+  ],
+  "backlog_leads": [
+   "Retry full text only if MDPI later serves it openly (do not retry now).",
+   "Borrero Ochoa 2011 (already Source 1 on valorization-tax) and other Lincoln Institute Colombia betterment-levy work are better Tier-1 anchors for a possible places/bogota.md.",
+   "Reference list of the paper (if full text ever accessible) for Latin American planning-gain literature."
+  ]
+ },
+ {
+  "url": "https://doi.org/10.48399/imist.prsm/amjau-vi.70293",
+  "title": "Land Speculation and Its Impact on the Evolution of the Land Market in Taourirt (Northeastern Morocco) [French original: La spéculation foncière et son impact sur l'évolution du marché foncier à Taourirt (nord-est du Maroc)]",
+  "authors": "Abdellatif Amirou; Khadija Benrbia (DYMADER Lab, FLSH, Mohammed First University, Oujda — per scanner; OpenAlex gives names only)",
+  "venue_date": "African and Mediterranean Journal of Architecture and Urbanism (AMJAU), V.8 N.2 / Issue 16, IMIST platform; CC BY-NC-ND (OpenAlex). Date: scanner says 8 Dec 2026; OpenAlex publication_date is 2026-09-10 (discrepancy, unresolved).",
+  "access": {
+   "requests": [
+    {
+     "url": "https://doi.org/10.48399/imist.prsm/amjau-vi.70293",
+     "status": "302 to https://revues.imist.ma/index.php/AMJAU/article/view/70293; transfer then failed (curl error 92, HTTP/2 framing error), no body saved",
+     "content_type": "text/html; charset=utf-8",
+     "saved": "none"
+    },
+    {
+     "url": "https://revues.imist.ma/index.php/AMJAU/article/download/70293/36120 (PDF link taken from the OpenAlex record, since the landing page was not obtained)",
+     "status": "302 then curl error 92 (same HTTP/2 error); no body saved",
+     "content_type": "text/html; charset=utf-8",
+     "saved": "none"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.48399/imist.prsm/amjau-vi.70293",
+     "status": "200",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i2/openalex.json"
+    }
+   ],
+   "language": "French (title/abstract in French in OpenAlex; PDF reportedly French; the English abstract the scanner cites was NOT obtained)",
+   "extent": "ABSTRACT ONLY, French, from OpenAlex. No full text, no English abstract. One request per URL used; not retried.",
+   "abstract_exact": "Au cours des dernières décennies, le marché foncier de Taourirt a connu de rapides mutations économiques, démographiques et spatiales, dans un contexte de demande croissante et de disparités de l'offre, favorisant l'émergence de pratiques de spéculation foncière influençant les dynamiques du marché local. Cette étude analyse l'impact de la marchandisation des terres sur l'intensification de cette spéculation, retrace l'évolution du marché foncier de Taourirt entre 1975 et 2022 selon les quartiers résidentiels, et identifie les facteurs qui l'alimentent. La recherche mobilise l'approche descriptive-analytique propre à la géographie, complétée par la méthode historique et par des approches juridiques et économiques, et s'appuie sur 377 questionnaires de terrain ainsi que sur des systèmes d'information géographique pour analyser les disparités spatiales des prix et les configurations du marché foncier. L'étude montre que la spéculation foncière constitue un facteur déterminant de la dynamique du marché foncier à Taourirt, contribuant à la hausse des prix et à leurs disparités spatiales ; elle est influencée par des facteurs économiques, spatiaux, institutionnels, juridiques et culturels, faisant de l'évolution du marché foncier le résultat de l'interaction de plusieurs mécanismes dépassant la simple relation entre l'offre et la demande. L'étude conclut que l'essor de la spéculation foncière pose des défis pour la gestion du marché foncier et l'équilibre entre investissement immobilier et besoins en logement, appelant à renforcer le suivi et la régulation, et à produire des données foncières précises pour la planification et la gestion urbaine à Taourirt."
+  },
+  "tier_judgement": "Peer-reviewed status is plausible (DOAJ-listed journal, ISSN 2665-7953) but unconfirmed from material in hand; the journal is new/regional, not 'core' in OpenAlex, and the authors are unknown to the rubric — do not assume Tier 1. At best Tier-2-adjacent regional evidence usable only as an attributed, abstract-level description. The abstract is qualitative: its one number is the sample size.",
+  "summary": "Abstract-level (my English rendering of the French abstract; the French is exact in access.abstract_exact). Taourirt's land market changed rapidly in recent decades amid rising demand and uneven supply, favouring speculative practice. The study analyses how land commodification ('marchandisation des terres') intensifies speculation, traces the market's evolution 1975–2022 by residential neighbourhood, and identifies drivers. Methods: descriptive-analytical geography plus historical, legal and economic approaches, 377 field questionnaires, and GIS analysis of spatial price disparities. Conclusion (translation): land speculation is a determining factor in the market's dynamics, raising prices and spatial disparities, shaped by economic, spatial, institutional, legal and cultural factors — market evolution is the product of several interacting mechanisms beyond simple supply and demand. It calls for stronger monitoring and regulation and accurate land data. No price figures, no measure of the speculative share of price, and no tax or rent-capture content appear in the abstract.",
+  "verified_figures": [
+   {
+    "scanner_figure": "377 field questionnaires",
+    "status": "confirmed",
+    "exact_text": "s'appuie sur 377 questionnaires de terrain",
+    "locator": "Abstract (French), sentence 3"
+   },
+   {
+    "scanner_figure": "1975-2022 period",
+    "status": "confirmed",
+    "exact_text": "retrace l'évolution du marché foncier de Taourirt entre 1975 et 2022 selon les quartiers résidentiels",
+    "locator": "Abstract, sentence 2"
+   },
+   {
+    "scanner_figure": "GIS analysis of spatial price disparities",
+    "status": "confirmed",
+    "exact_text": "systèmes d'information géographique pour analyser les disparités spatiales des prix",
+    "locator": "Abstract, sentence 3"
+   },
+   {
+    "scanner_figure": "drivers: economic, spatial, institutional, legal, cultural",
+    "status": "confirmed",
+    "exact_text": "facteurs économiques, spatiaux, institutionnels, juridiques et culturels",
+    "locator": "Abstract, sentence 4"
+   },
+   {
+    "scanner_figure": "published 8 Dec 2026",
+    "status": "differs in metadata",
+    "exact_text": "OpenAlex publication_date 2026-09-10",
+    "locator": "i2/openalex.json"
+   },
+   {
+    "scanner_figure": "English abstract on landing page; PDF is French",
+    "status": "not found (landing page and PDF not retrievable)",
+    "exact_text": "",
+    "locator": ""
+   }
+  ],
+  "existing_coverage": "Zero hits for Taourirt, Morocco, Maroc, Amirou, Benrbia in the digest and in concepts/places/research/events/narratives/objections; no Morocco or North Africa page. Anchor: concepts/land-speculation.md (sections: Definition; The Economics of Speculative Holding [Option Value, Carrying Costs, Appreciation Expectations]; Historical Pattern; Why It Matters; Book Findings; See Also; Sources 1–8 — next number 9). The page has no 'recent case studies' section, so an addition would need a new subsection. Related: narratives/land-speculation-causes-cycles.md, concepts/speculative-vacancy.md.",
+  "novelty_assessment": "Genuinely new geography (first Moroccan case) and relevant to land. But with only a qualitative abstract, it adds a country example and the claim that speculation is a determinant of price levels and spatial disparities, with no quantified result and no mechanism that would let the wiki say anything beyond the abstract. Land speculation here is a descriptive-geography term; the abstract does not evaluate taxation.",
+  "recommendation": "DEFER. Access to the landing page and PDF failed at the transport level on the single permitted request each, so the full text and English abstract are not in hand; the French abstract alone is qualitative, from an unverified-tier venue and authors, and contains one number (377 questionnaires). A one-sentence abstract-level mention in land-speculation.md would be permissible under the rule but adds little and risks stating more than the evidence supports; hold until the PDF or English abstract is available through an ordinary request on a later date or the authors/journal repository supplies it. If the editor wants something now, the fallback sentence is in proposed_edits.",
+  "proposed_edits": {
+   "page": "concepts/land-speculation.md (only if the editor overrides DEFER)",
+   "section": "new short subsection '## Recent Case Studies' before '## See Also'",
+   "next_source_number": 9,
+   "draft": "Amirou and Benrbia (2026), in the *African and Mediterranean Journal of Architecture and Urbanism*, study the land market of Taourirt in north-eastern Morocco over 1975–2022 using 377 field questionnaires and GIS analysis of spatial price disparities. They conclude that land speculation is a determining factor in the market's dynamics, contributing to rising prices and spatial price disparities alongside economic, spatial, institutional, legal and cultural factors, and call for stronger monitoring, regulation and accurate land data. [Abstract-level; English rendering of the French abstract.]",
+   "draft_words": 75,
+   "sources_entry": "9. Abdellatif Amirou & Khadija Benrbia (2026), \"La spéculation foncière et son impact sur l'évolution du marché foncier à Taourirt (nord-est du Maroc)\" [Land Speculation and Its Impact on the Evolution of the Land Market in Taourirt (Northeastern Morocco)], *African and Mediterranean Journal of Architecture and Urbanism* 8(2), IMIST. [DOI: 10.48399/imist.prsm/amjau-vi.70293](https://doi.org/10.48399/imist.prsm/amjau-vi.70293) — French-language article; used for the abstract-level summary only (abstract retrieved from the OpenAlex record, 12 December 2026; full text not obtained). The English rendering of the abstract is the wiki's translation. Open access (CC BY-NC-ND)."
+  },
+  "scanner_premise_errors": [
+   "'Content-verified via web_extract (English abstract on the landing page)': the landing page was not retrievable on an ordinary request; the only abstract in hand is the French one from OpenAlex.",
+   "Publication date 8 Dec 2026 vs OpenAlex 2026-09-10.",
+   "'Peer-reviewed' is asserted but not verifiable from material in hand.",
+   "'GEORGIST_STRONG' framing: the abstract has no rent, tax or land-value-capture content; 'speculation' is used descriptively."
+  ],
+  "backlog_leads": [
+   "Re-try the journal PDF on a later date through an ordinary single request (the failure was an HTTP/2 transport error, not a refusal) — only if policy permits a new attempt in a later run.",
+   "If full text is obtained: Moroccan land-regime context (collective lands, melk, urban-planning law) could support a places/morocco.md; needs Tier 1 sources (World Bank, Lincoln Institute, Moroccan official bodies)."
+  ]
+ },
+ {
+  "url": "https://doi.org/10.15826/jtr.2026.12.4.280",
+  "title": "Taxing Windfall Profits in Extractive Industries: A Differentiated Framework for Shock Rent Capture",
+  "authors": "Mikhail M. Yumaev; Dmitriy I. Ryakhovsky; Aleksandr V. Gurnak (Financial University under the Government of the Russian Federation, Moscow — per article and Crossref; the journal, not the authors, is at Ural Federal University)",
+  "venue_date": "Journal of Tax Reform 12(4): 859–878, 17 Nov 2026 (Crossref); eISSN 2414-9497; CC BY 4.0",
+  "access": {
+   "requests": [
+    {
+     "url": "https://doi.org/10.15826/jtr.2026.12.4.280",
+     "status": "200 (redirected to https://taxreform.ru/en/archive/journal/320/article/2964/)",
+     "content_type": "text/html; charset=utf-8",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i3/landing.html"
+    },
+    {
+     "url": "https://taxreform.ru/fileadmin/user_upload/site_15907/2026/08-Yumaev_et_al-859-878.pdf (linked from article page)",
+     "status": "200",
+     "content_type": "application/pdf",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i3/article.pdf; text via pdftotext: /tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i3/article.txt"
+    },
+    {
+     "url": "https://api.crossref.org/works/10.15826/jtr.2026.12.4.280",
+     "status": "200",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i3/crossref.json"
+    },
+    {
+     "url": "https://api.openalex.org/works/doi:10.15826/jtr.2026.12.4.280",
+     "status": "200",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i3/openalex.json"
+    }
+   ],
+   "language": "English",
+   "extent": "FULL TEXT (20 pages, 859–878) plus abstract.",
+   "abstract_exact": "Commodity-price shocks can generate excess profits in extractive industries distinct from normal resource rent, but Russian taxes do not isolate this shock component through a predetermined rule. A two-stage approach is proposed: a sector-level price trigger and a taxpayer- or project-level normal-profit filter. Activation thresholds are calibrated using 63 sector-year observations for Brent oil, European gas, and metals over 2005–2025 against an externally documented event chronology. Classification uses type I and type II errors and balanced accuracy. Robustness covers 3-, 5-, 7-, and 10-year mean and median benchmarks and an upper-quartile screen. Six observations are examined: Tatneft and Tomskneft VNK; Yamal LNG and Arctic LNG 2; GRK Bystrinskoye and Lebedinsky GOK. Under the five-year mean benchmark, the maximum-fit threshold intervals are 120–125% for oil, 125–165% for European gas, and 120–130% for metals. These are in-sample ranges, not uniquely identified structural breakpoints. Cases show that sector-level activation is necessary but not sufficient to identify shock rent: an active macro trigger may coexist with losses, investment-stage accounting profit, or profitable operations whose realised conditions do not track the external benchmark one-for-one. The normal-profit filter, the ring-fenced accounting perimeter, and project-specific price transmission materially affect the resulting analytical base. Company- and project-level calculations therefore remain conditional where historical normal profit, invested capital, or realised-price transmission cannot be fully reconstructed from public data. Results support the framework as an analytically testable methodological rule rather than an empirically established tax mechanism; statutory application would require broader project-level evidence and further validation."
+  },
+  "tier_judgement": "Peer-reviewed (journal listed in DOAJ, ERIH PLUS, Russian 'white list'; not OpenAlex 'core'); newer regional public-finance journal, quality moderate and variable. Authors are public-finance academics at a Russian government-linked university, unknown to the rubric as established resource-rent scholars, so not assumed Tier 1; the reference list does cite Tier-1 canon (Garnaut & Clunies Ross 1983, Boadway & Keen 2010, Lund 2009, Fane 1987, World Bank, IEA). The authors themselves limit the claim: 'an analytically testable methodological rule rather than an empirically established tax mechanism'. Weight: attributed single proposal, never support for a general claim that triggers work; in-sample, six non-representative cases.",
+  "summary": "Proposes a two-stage rule to tax 'shock rent' — the part of resource income from a persistent external price deviation from its normal range (§1, p.860) — in Russian extractive sectors, where the MET, the additional income tax (AIT), corporate profit tax and one-off surcharges do not isolate it (Table 2, p.862). Stage 1: a sector price trigger calibrated on 21 annual observations per sector, 2005–2025 (§4.1, Table 3, p.869) — 63 in total; five-year-mean maximum-fit intervals 120–125% (oil), 125–165% (gas), 120–130% (metals), policy-testing values 125/150/120%, with perfect in-sample fit the authors warn may reflect small sample (p.869). Stage 2: a project-level normal-profit filter. Six cases (§4.2, Table 5): Tomskneft's 2022 loss eliminates the base despite macro activation; Yamal LNG yields a RUB 531.9 bn base and RUB 119.7 bn conditional amount, falling to RUB 326.0 bn / 73.4 bn after a price-transmission diagnostic (λ≈0.613, p.870). A fiscal-scale illustration puts a conditional levy at 1.08–2.85% of reported 2024 MET and AIT receipts (Table 7, p.873), explicitly not a forecast. Conclusion recommends sunset clauses, ring-fencing and a periodically updated normal-return allowance (p.875). Bears on natural-resource rent (rent-gradient 'clean-ish' end), not on land.",
+  "verified_figures": [
+   {
+    "scanner_figure": "two-stage framework: sector price trigger + project-level normal-profit filter",
+    "status": "confirmed",
+    "exact_text": "A two-stage approach is proposed: a sector-level price trigger and a taxpayer- or project-level normal-profit filter.",
+    "locator": "Abstract; §3.2"
+   },
+   {
+    "scanner_figure": "Russian taxes do not isolate shock through a predetermined rule",
+    "status": "confirmed",
+    "exact_text": "Russian taxes do not isolate this shock component through a predetermined rule",
+    "locator": "Abstract, sentence 1"
+   },
+   {
+    "scanner_figure": "pp. 859–878; 17 Nov 2026",
+    "status": "confirmed",
+    "exact_text": "Journal of Tax Reform. 2026;12(4):859–878; Crossref issued 2026-11-17",
+    "locator": "article header; crossref.json"
+   },
+   {
+    "scanner_figure": "Ural Federal University",
+    "status": "differs/partly: journal host yes; authors are at Financial University under the Government of the RF",
+    "exact_text": "Financial University under the Government of the Russian Federation, Moscow, Russian Federation",
+    "locator": "Article header, p.859; Crossref affiliations"
+   },
+   {
+    "scanner_figure": "(new) 63 sector-year observations",
+    "status": "confirmed; equals 3 sectors x 21 years",
+    "exact_text": "Activation thresholds are calibrated using 63 sector-year observations for Brent oil, European gas, and metals over 2005–2025",
+    "locator": "Abstract; Table 3 (21 observations per sector), p.869"
+   },
+   {
+    "scanner_figure": "(new) threshold intervals",
+    "status": "confirmed",
+    "exact_text": "maximum-fit intervals are 120–125% for oil, 125–165% for gas, and 120–130% for metals; policy-testing values are 125%, 150%, and 120% (Table 3)",
+    "locator": "§4.1, p.869"
+   },
+   {
+    "scanner_figure": "(new) not structural breakpoints",
+    "status": "confirmed",
+    "exact_text": "These are calibrated policy parameters, not empirically identified structural breakpoints.",
+    "locator": "§4.1, p.869"
+   },
+   {
+    "scanner_figure": "(new) Yamal LNG",
+    "status": "confirmed",
+    "exact_text": "applying the 70.3% shock share and λ = 1 gives a RUB 531.9 bn base and RUB 119.7 bn conditional amount ... lowers the central base to RUB 326.0 bn and the conditional amount to RUB 73.4 bn",
+    "locator": "§4.2, p.870"
+   },
+   {
+    "scanner_figure": "(new) fiscal scale",
+    "status": "confirmed",
+    "exact_text": "The conditional levy equals 1.08–2.85% of reported 2024 MET and AIT receipts under the assumed hydrocarbon and metals shock envelopes.",
+    "locator": "§4.4, p.872; Table 7, p.873 (RUB 157.5 / 265.8 / 416.5 bn); shock shares 12–25% and 8–18% are assumptions, not findings"
+   }
+  ],
+  "existing_coverage": "research/baunsgaard-vernon-windfall-profits.md (IMF Note 2022; sections Summary; Core Argument/Findings; Relation to the Georgist Case; Nuances and Limits; Bears On; See Also; Sources 1–2 — next number 3) — notes that windfall is inseparable from rent; this paper is a more operational attempt to separate them. concepts/resource-rents.md (Definition; Capturing Resource Rent; Resource Curse; Gaffney sections; 'US Federal Onshore Oil and Gas Royalties, 2022–2025'; Book Findings; See Also; Sources 1–17 — next number 18). places/russia-post-soviet-transition.md covers only 1990s privatization and Lvov's land-rent proposal (Sources 1–7); no hits for MET, NDPI, Yumaev, Journal of Tax Reform, Ryakhovsky anywhere in wiki or digest ('extraction tax' appears only in research/palmon-smith-capitalization.md, unrelated). Hits for 'windfall' in concepts/land-value-capture, betterment-levy, sovereign-wealth-fund, seigniorage etc. are generic.",
+  "novelty_assessment": "New within the wiki: the Russian MET/AIT system, an event-based price-trigger calibration, and the normal-profit-filter problem. Complements Baunsgaard & Vernon (IMF, Tier 1 official body) by showing how hard the rent/windfall split is to operationalise — consistent with that page's 'no easy way to distinguish' caveat. It bears on natural-resource rent (a step down the rent gradient from land), not on land rent; it is also a proposal with calibrated-in-sample parameters, not evidence that capture works.",
+  "recommendation": "ENRICH concepts/resource-rents.md with a short attributed section (and a See Also cross-link from research/baunsgaard-vernon-windfall-profits.md). A NEW research page is not warranted: full text is open and it has quantified content (Table 3 thresholds, Yamal LNG, Table 7 scale), but the authors disclaim empirical validity, the sample is six non-representative cases, the quantified findings are in-sample calibration and assumption-driven scenarios, the venue/authors are not Tier 1, and the paper is about extractive-sector profit rather than land. A 600–900-word page would over-weight a methodological proposal. Weight allowed: attributed proposal, caveats stated, never in a lead.",
+  "proposed_edits": {
+   "page": "concepts/resource-rents.md",
+   "section": "new section '## Separating Shock Rent from Normal Profit — Yumaev, Ryakhovsky & Gurnak (2026)' placed after '## US Federal Onshore Oil and Gas Royalties, 2022–2025' and before '## Water as a Resource Rent'",
+   "next_source_number": 18,
+   "draft": "Yumaev, Ryakhovsky and Gurnak (2026), in the *Journal of Tax Reform*, propose a two-stage rule for taxing commodity-price windfalls in Russian extractive industries: a sector-level price trigger, then a project-level normal-profit filter. Calibrating triggers on 63 sector-year observations for Brent oil, European gas and metals over 2005–2025 against a documented chronology of shocks, they report maximum-fit activation intervals of 120–125% for oil, 125–165% for gas and 120–130% for metals relative to a five-year mean benchmark — in-sample ranges that the authors say are not structural breakpoints.[18] Six company and project cases show an active price trigger can coexist with losses or investment-stage accounting profit. The authors describe the framework as an analytically testable rule, not an established tax mechanism; the IMF's [windfall-profits note](/wiki/baunsgaard-vernon-windfall-profits/) makes the same point that windfall and rent are hard to separate.",
+   "draft_words": 127,
+   "sources_entry": "18. Mikhail M. Yumaev, Dmitriy I. Ryakhovsky & Aleksandr V. Gurnak (2026), \"Taxing Windfall Profits in Extractive Industries: A Differentiated Framework for Shock Rent Capture,\" *Journal of Tax Reform* 12(4): 859–878. [DOI: 10.15826/jtr.2026.12.4.280](https://doi.org/10.15826/jtr.2026.12.4.280) — full text consulted 12 December 2026; used for the calibration intervals (Table 3, p. 869), the case diagnostics (§4.2) and the authors' own limits (§6). Open access (CC BY 4.0); peer-reviewed, regional journal.",
+   "also": "research/baunsgaard-vernon-windfall-profits.md: add See Also line '[Yumaev et al. on shock-rent triggers](/wiki/resource-rents/) — a Russian-context attempt to operationalise the rent/windfall split'; no new source number needed there (would be 3 if cited)."
+  },
+  "scanner_premise_errors": [
+   "'Ural Federal University' attached to the paper: UrFU hosts the journal; the authors are at the Financial University under the Government of the RF.",
+   "Context says 'content basis from the published abstract' — full text is in fact open, so the abstract-level limit does not apply.",
+   "Scanner relays no figures; the 120–125/125–165/120–130% intervals and 63 observations are from the abstract and verified.",
+   "'GEORGIST scope: resource rent' accurate, but the paper never invokes land or Georgist rent theory beyond 'normal resource rent'."
+  ],
+  "backlog_leads": [
+   "Cited Tier-1 sources worth mining: Garnaut & Clunies Ross (1983) Taxation of Mineral Rents; Boadway & Keen (2010); Lund (2009) Annual Review of Resource Economics; Fane (1987); Daniel et al. (2010) IMF volume.",
+   "Table 1 (p.861) compares Norway, Australia PRRT, UK and Alberta regimes — could seed a comparison in resource-rents.md using primary sources.",
+   "Ahi et al. (2025) Cogent Business & Management on investment neutrality in Norway's resource rent tax (ref. 11) — possible new research page."
+  ]
+ },
+ {
+  "url": "https://cepr.org/publications/dp22210",
+  "title": "The Effect of Market Power on the Risk-free Rate",
+  "authors": "Shubhdeep Deb; Jan Eeckhout; Jose Lores-Diz (per scanner; not verified from any retrieved record)",
+  "venue_date": "CEPR Discussion Paper DP22210, CEPR Press, 25 Nov 2026 (per scanner; unverified)",
+  "access": {
+   "requests": [
+    {
+     "url": "https://cepr.org/publications/dp22210",
+     "status": "403 (Cloudflare 'Sorry, you have been blocked')",
+     "content_type": "text/html; charset=UTF-8",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i4/dp.html (block page, no content)"
+    },
+    {
+     "url": "https://api.openalex.org/works?filter=title.search:market power risk-free rate,publication_year:2026",
+     "status": "200, zero results",
+     "content_type": "application/json",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-12/fetched/i4/openalex-search.json"
+    }
+   ],
+   "language": "English (per scanner)",
+   "extent": "NOTHING beyond metadata in hand. The CEPR page was blocked; no abstract, no PDF. No author-page request made because nothing retrieved points to one. Crossref/OpenAlex hold no record found for this DP.",
+   "abstract_exact": "NOT OBTAINED"
+  },
+  "tier_judgement": "CEPR discussion papers are unrefereed working papers. Eeckhout is an established academic on market power (already cited in the wiki via De Loecker, Eeckhout & Unger 2020, QJE, and The Profit Paradox), which makes him a Tier-1-type author on markups, but a working paper by him and two co-authors unknown to the rubric cannot be treated as peer-reviewed support, and the risk-free-rate channel is outside the topics the wiki cites him for. Nothing here can be assessed from retrieved material.",
+  "summary": "No retrieved content. All that exists is the scanner's relay: a continuous-time heterogeneous-household model in which market power affects the risk-free rate through monopoly profits capitalised into risky equity, with opposing precautionary effects; calibrated to US 1984–2020. None of this can be summarised from a source in hand.",
+  "verified_figures": [
+   {
+    "scanner_figure": "2.91 of the 5.43 percentage-point decline in the risk-free rate",
+    "status": "not found (no text retrieved)",
+    "exact_text": "",
+    "locator": ""
+   },
+   {
+    "scanner_figure": "14.51% consumption-equivalent loss vs 5.63% representative-household benchmark",
+    "status": "not found (no text retrieved)",
+    "exact_text": "",
+    "locator": ""
+   },
+   {
+    "scanner_figure": "US moments 1984-2020",
+    "status": "not found",
+    "exact_text": "",
+    "locator": ""
+   },
+   {
+    "scanner_figure": "authors, DP number, date 25 Nov 2026",
+    "status": "not found (OpenAlex returns no matching 2026 work)",
+    "exact_text": "",
+    "locator": ""
+   }
+  ],
+  "existing_coverage": "Eeckhout appears in research/de-loecker-eeckhout-unger-markups.md (Sections: Summary; Core Argument and Findings; Relation to the Georgist Case; Nuances and Limits; Bears On; See Also; Sources 1–9, next number 10 — verify), research/eeckhout-profit-paradox.md (Sources 1–4+), research/de-loecker-eeckhout-mongey-market-power-dynamism.md, narratives/the-rentier-economy.md (Sources 1–14, next 15; the markups page is cited at ~line 153), concepts/superstar-firms.md, taxing-tech-rents.md, quasi-rent.md, rent-seeking.md. 'risk-free' appears only in research/barkai-declining-shares.md, fox-liscow-love-tax-business-rents.md, power-frerick-excess-returns.md and objections/taxing-quasi-rents-kills-innovation.md; none covers a market-power-to-interest-rate channel. No hits for Deb, Lores-Diz.",
+  "novelty_assessment": "Cannot be assessed beyond the scanner's description. If accurate, the topic (market power, monopoly profits capitalised into equity, safe-asset demand) concerns the broader rent theme — monopoly/market-power rents — not land or land rent. The wiki's rent gradient would place it at the contested end.",
+  "recommendation": "DEFER. The only source retrieved is a Cloudflare block page; no abstract or metadata is in hand and no open record could be found, so no text can be proposed and none of the scanner's figures can be verified. Never write page text from the scanner relay. Revisit when an open abstract (CEPR page via a normal request on a later date, an NBER/SSRN/author-page version surfaced by a source that points to it, or a published journal version) is available. Even then, expect an abstract-level attributed sentence in research/de-loecker-eeckhout-unger-markups.md at most, flagged as an unrefereed working paper.",
+  "proposed_edits": {
+   "none": "DEFER — no edits proposed. Prospective anchor if later retrievable: research/de-loecker-eeckhout-unger-markups.md, a short 'Later work' note, next source number 10 (verify against the file before editing); cross-link from narratives/the-rentier-economy.md (next source 15) only if the abstract itself ties profits to asset prices."
+  },
+  "scanner_premise_errors": [
+   "'Content-verified via web_extract (full abstract on the DP page)' could not be reproduced: the DP page returns a Cloudflare block to an ordinary request.",
+   "'Genre precedent: NBER w36058 on organizations/opec.md' — not checked here; irrelevant to the access outcome.",
+   "Treat the 2.91/5.43 and 14.51%/5.63% figures as unverified; they must not be used."
+  ],
+  "backlog_leads": [
+   "Look for the paper's open abstract via CEPR email/RSS listing or the authors' pages only if a source in the queue points to one.",
+   "Related Eeckhout work on markups and asset valuation may exist (e.g. markups and equity valuations) — to be identified via OpenAlex author records in a later run, not searched here."
+  ]
+ }
+]

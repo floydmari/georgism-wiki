@@ -6738,3 +6738,24 @@ field. BACKLOG LEAD for Posner, Baqaee–Farhi, Edmond–Midrigan–Xu and Hsieh
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 562 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-12 — Bogotá planning and land values; a Russian windfall-rent rule; two deferrals
+
+Four scanner items, one T0 agent. (1) Ortega Ávila & González Escobar, *Urban Science* (Bogotá
+reference land values): MDPI refused (Akamai 403), but Crossref and OpenAlex carry the full
+abstract, and every scanner figure is verbatim in it. Abstract-level bullet on the
+land-value-capture page (source 25), framed as the paper frames it — planning categories mostly
+marked where values were already high — which qualifies rather than supports a plain
+"plans create value" reading; the scanner had implied it evaluated Bogotá's valorización levy,
+which it does not. (2) Taourirt land speculation (Morocco): transport errors on landing page and
+PDF, French abstract only, qualitative — deferred. (3) Yumaev, Ryakhovsky & Gurnak, *Journal of
+Tax Reform*: open in full; new section on the resource-rents page (source 18) on separating shock
+rent from normal profit, with the authors' own limits quoted; See Also from the IMF windfall
+page; three self-references reworded. T1 dropped the scenario revenue figures (assumptions, not
+findings). (4) CEPR DP22210 (Deb, Eeckhout & Lores-Diz): Cloudflare 403, nothing verifiable in
+hand — deferred, and none of the scanner's figures written. Scanner premise errors recorded in
+the ledger (affiliation of the Russian authors; Taourirt date; "content-verified" claims that
+could not be reproduced). T1 followed all four T0 recommendations.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 566 consumed. Merged to main
+and Ghost-synced.

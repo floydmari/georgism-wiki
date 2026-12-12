@@ -5,7 +5,7 @@ tags: [concepts, land-value-capture, betterment, public-finance, infrastructure]
 stub: false
 excerpt: "The broad family of public-finance tools that recover, for public benefit, the land-value increases created by public investment and community growth."
 pd_quotes: true
-last_reviewed: 2026-12-08
+last_reviewed: 2026-12-12
 ---
 
 ## Definition
@@ -217,6 +217,18 @@ LVC is the pragmatic, widely-adopted face of Georgist ideas: even governments th
   post reports no land-purchase records, station-payment terms or uplift measurements, and the
   arrangement has not been independently evaluated. The [MTR Corporation](/wiki/mtr-corporation/)
   remains the documented case of an operator funding transit from the land it develops.
+- **Bogotá: planning categories and the risk of perverse incentives (Colombia, 2026).**
+  Ortega Ávila and González Escobar, in *Urban Science*, argue that when landowners keep
+  plan-created gains "without returning a fair part of it to the city through charges, public
+  works, or affordable housing", plans risk rewarding behaviour that works against their own
+  goals. Studying Bogotá's official reference land values, an administrative estimate rather
+  than sale prices, across 41,884 block-level records for 2025 and a 2017–2026 series, they find
+  that cadastral sectors explain 75.8% of the variation in log values. Zones designated for
+  social housing were valued 53.1% above basic-services neighbourhoods citywide, but only 7.7%
+  above nearby blocks in the same sector, a non-significant difference already present in 2017
+  that did not widen significantly after the 2021 plan: planning categories largely marked
+  where official values were already high.[25] See [valorization tax](/wiki/valorization-tax/)
+  for Bogotá's betterment levy.
 
 ## Book Findings
 
@@ -293,3 +305,4 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 22. International Transport Forum (2024), *The Future of Public Transport Funding*, ITF Research Reports, OECD Publishing, Paris. [DOI](https://doi.org/10.1787/82a4ba65-en) — Working Group report (principal author Rex Deighton-Smith, with assistance from Corinne Mulley); the ITF states that findings are the authors' and do not necessarily reflect the views of the ITF, the OECD or the World Bank. Full report read 2026-12-05 from the OECD-hosted PDF; used for the Crossrail business rate supplement (p. 48), the 17-source figure (p. 65) and the lessons chapter (pp. 55–56). The 30% and 10%/90% figures are ones the report itself takes from earlier studies (B-claims); its own judgements are A-claims. The underlying background paper, Corinne Mulley, "Land-value capture and public transport funding" (ITF Working Group background paper, 2023), was not openly accessible at last review (2026-12-05) and is not relied on.
 23. Samson Olaoluwa Faboye & Innocent Musonda, "Urban (Re)Densification and Lived Housing Experiences in Johannesburg: Spatial Justice, Land Value Capture, and Resident-Centred Outcomes," *Urban Forum*, published online 1 December 2026, open access (CC BY-NC-ND). [DOI](https://doi.org/10.1007/s12132-026-09573-w) — full text read 2026-12-05; used for the policy parameters as the authors describe them and for their stated methodological limits (B-claims). Fuller treatment on the [South Africa](/wiki/south-africa/) page.
 24. David George, Jamie Sullivan & Michael McGuiness, "The Boring Company & the Future Underground," Andreessen Horowitz (a16z.com), 17 November 2026. [a16z.com](https://a16z.com/the-boring-company-the-future-underground/) — used only as the venture firm's description of the company's funding model and its streetcar comparison (Tier 2, promotional: the post states that a16z participated in the company's September 2026 Series D; the land-purchase claim carries no citation or figures in the post; C/D-claims, attributed). Read in full 2026-12-08.
+25. Cristhian Ortega Ávila & Carlos Humberto González Escobar (2026), "Land-Use Planning, Land-Value Capitalization, and the Risk of Perverse Incentives: Multiscale Evidence from Bogotá, Colombia," *Urban Science* 10(12): 726, MDPI, 11 December 2026 (CC BY 4.0). [DOI](https://doi.org/10.3390/urbansci10120726) — used for the figures and the quoted definition of perverse incentives (B-claims; peer-reviewed). Full text not openly accessible at last review (2026-12-12); the summary rests on the published abstract.

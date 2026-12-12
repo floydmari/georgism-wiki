@@ -4,7 +4,7 @@ authors:
 - Nate Vernon
 category: research
 excerpt: "IMF policy note on taxing 2022's energy windfall profits: capture the rent component with a permanent, well-designed instrument rather than an ad hoc levy, since rent-targeting taxes raise revenue without discouraging investment or worsening inflation."
-last_reviewed: 2026-07-14
+last_reviewed: 2026-12-12
 source_url: https://www.imf.org/-/media/files/publications/imf-notes/2022/english/insea2022002.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -65,7 +65,7 @@ This is not, however, as clean as land itself. The note notes a complication lan
 
 ## See Also
 
-- [Resource Rents](/wiki/resource-rents/)
+- [Resource Rents](/wiki/resource-rents/) — includes a 2026 Russian proposal to separate shock rent from normal profit with a price trigger and a profit filter
 - [Economic Rent](/wiki/economic-rent/)
 - [Resource rent capture works](/wiki/resource-rent-capture-works/)
 - [Rent-targeting taxes reduce debt bias without penalizing marginal investment](/wiki/rent-targeting-taxes-reduce-debt-bias/)

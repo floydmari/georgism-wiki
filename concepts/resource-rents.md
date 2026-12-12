@@ -5,7 +5,7 @@ tags: [concepts, resource-rents, natural-resources, severance-tax, resource-curs
 stub: false
 supports_outcomes: [resource-rent-capture-works]
 excerpt: "The economic rent from natural resources — oil, minerals, spectrum, fisheries — which Georgist analysis treats like land rent: socially capturable without efficiency loss."
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-12
 ---
 
 ## Definition
@@ -157,7 +157,7 @@ Cobb (2018), Corporate Power and Expansive U.S. Military
 Policy](/wiki/gaffney-corporate-power-military/) argues that a large share of
 U.S. military spending functions as a subsidy defending private corporate
 resource tenure abroad, with the "capitalized value of the flag" as the asset
-being protected — extending this page's rent-leakage catalogue from tax and
+being protected — extending the rent-leakage catalogue above from tax and
 leasing design into geopolitics. A much shorter 1988 Gaffney conference
 summary, [Rent-Seeking and Global Conflict](/wiki/gaffney-rent-seeking-global-conflict/),
 states the compressed precursor of the same argument three decades earlier:
@@ -195,9 +195,28 @@ and honest scope caveats.)
 
 The US federal onshore royalty is a fixed percentage of the value of production rather than a charge on rent. Its statutory floor for competitive leases was 12½ percent until the Inflation Reduction Act (Pub. L. 117-169, §50262, August 2022) raised it to 16⅔ percent for new leases; Pub. L. 119-21, §50101(a) (July 2025) repealed that change and restored 12½ percent.[15] The Government Accountability Office's 2017 review of four simulation studies, [GAO (2017)](/wiki/gao-2017-federal-oil-gas-royalty-rates/), found that raising federal royalty rates could decrease production on federal lands while increasing federal revenue, with the two oil-and-gas studies suggesting production would fall by "a small amount or not at all" (p. 16).[16] GAO's caveats are that any change reaches only new leases and takes a decade or more to show, that lower bonus bids may offset part of the revenue gain, and that marginal wells are the exposed margin, which is the point at which a flat royalty and a rent charge diverge.
 
+## Separating Shock Rent from Normal Profit — A Russian Proposal (2026)
+
+Commodity-price spikes raise a design problem that land does not: part of an extractive firm's
+excess profit in a boom is a transient windfall rather than the steady resource rent a royalty
+or severance tax is meant to capture. Yumaev, Ryakhovsky and Gurnak (2026), economists at the
+Financial University under the Government of the Russian Federation writing in the *Journal of
+Tax Reform*, propose a two-stage rule for Russia: a sector-level price trigger that activates a
+windfall levy, followed by a taxpayer- or project-level filter that removes normal profit.
+Calibrating the trigger on 63 sector-year observations for Brent oil, European gas and metals
+over 2005–2025, against a five-year mean benchmark, they report best-fitting activation
+intervals of 120–125% for oil, 125–165% for gas and 120–130% for metals, which they call
+"calibrated policy parameters, not empirically identified structural breakpoints". Across six
+company and project cases, the same price trigger coexisted with losses, positive profit or
+investment-stage income, so they conclude that a price trigger alone is insufficient and the
+profit filter matters. The authors present the scheme as "an analytically testable framework,
+not proof of an empirically optimal tax mechanism".[18] The IMF's [note on windfall
+profits](/wiki/baunsgaard-vernon-windfall-profits/) makes the companion point that windfall and
+rent are hard to separate in practice.
+
 ## Water as a Resource Rent — Gaffney's Kaweah Case Study and Taxable-Surplus Proposal
 
-Water is named in this page's opening definition as a resource-rent domain
+Water is named in the opening definition as a resource-rent domain
 but was previously undeveloped here; two Gaffney essays, read as a pair,
 extend the rent-capture argument to water specifically. His **1961**
 case study of California's Kaweah River system, ["Diseconomies Inherent in
@@ -236,7 +255,7 @@ tragedy (a state revenue-collection duty, not open access, is one way of
 asserting a common right). (These are advocacy and policy essays, not
 econometric studies — see the [full
 page](/wiki/gaffney-water-rent-taxation/) for the complete argument and
-honest scope caveats, including a note on this page's OCR-quality
+honest scope caveats, including a note on the OCR-quality
 limitation for the 1961 essay.)
 
 ## Book Findings
@@ -308,3 +327,4 @@ Daly's concept of "uneconomic growth" — growth that costs more in sacrificed e
 15. 30 U.S.C. §226 with amendment notes, Cornell Legal Information Institute, [law.cornell.edu/uscode/text/30/226](https://www.law.cornell.edu/uscode/text/30/226) — used for the 12½ percent competitive-lease royalty floor, the 2022 change to 16⅔ percent (Pub. L. 117-169, §50262) and its 2025 repeal (Pub. L. 119-21, §50101(a)) (A-claim; statute text and codifier's notes).
 16. U.S. Government Accountability Office (2017), *Oil, Gas, and Coal Royalties: Raising Federal Rates Could Decrease Production on Federal Lands but Increase Federal Revenue*, GAO-17-540, [gao.gov/products/gao-17-540](https://www.gao.gov/products/gao-17-540) — [wiki summary](/wiki/gao-2017-federal-oil-gas-royalty-rates/) — used for the production-versus-revenue finding and its caveats (p. 16 and passim) (B-claim; official audit-body review of simulation studies, not observed rate changes).
 17. Paul Forrester (2026), "Land Value Tax Enables Green Growth," *Erasmus Journal for Philosophy and Economics* 19(1), DOI [10.23941/ejpe.v19i1.1038](https://doi.org/10.23941/ejpe.v19i1.1038), pp. 10, 13 — used for the annual-rent versus severance distinction as the author's argument (B-claim; peer-reviewed; Tier 1; read in full).
+18. Mikhail M. Yumaev, Dmitriy I. Ryakhovsky & Aleksandr V. Gurnak (2026), "Taxing Windfall Profits in Extractive Industries: A Differentiated Framework for Shock Rent Capture," *Journal of Tax Reform* 12(4): 859–878 (CC BY 4.0). [DOI](https://doi.org/10.15826/jtr.2026.12.4.280) — full text read 2026-12-12; used for the two-stage design, the calibration intervals (Table 3), the case diagnostics and the authors' stated limits (B-claims; peer-reviewed regional journal, uncited at last review; the intervals are in-sample calibrations and the cases are not a representative sample, as the authors state).
