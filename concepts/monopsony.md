@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, monopsony, labor-market, market-power, rent-gradient]
 stub: false
 excerpt: "Buyer-side market power — most commonly an employer's power to hold wages below the competitive level — that lets firms extract a rent from workers, extending rent analysis from sellers (land, monopoly) to a channel on the buying side of a market."
-last_reviewed: 2026-09-17
+last_reviewed: 2026-12-13
 ---
 
 ## Overview
@@ -60,17 +60,27 @@ labor regulation, immigration policy, and macroeconomics — closing with the au
 list of open research priorities, i.e. this remains an active, unsettled measurement
 frontier rather than a solved one.
 
+A December 2026 structural estimate by Pierre Cahuc, Sara Signorelli, Antonin Bergeaud and
+Clément Malgouyres pushes the other way on the question of how much employer concentration
+itself costs. Modelling local labour markets in which a finite number of firms post vacancies
+strategically, and estimating the model on 64,270 French occupation-by-commuting-zone markets,
+they find that "workers' bargaining power is low in every occupational group", but that
+eliminating market power "raises wages and lowers profits but has only second-order effects on
+efficiency". On their reading the lever that matters is workers' share of the match surplus,
+which a uniform minimum wage moves "only bluntly, since a uniform floor cannot target
+firm-specific distortions". The paper is an unrefereed discussion paper.[6]
+
 ## Relevance to the Rent Debate
 
-Monopsony matters to this wiki because it is a **buyer-side** rent channel, distinct
-from the seller-side monopoly rents the wiki already covers under
+Monopsony matters to the rent debate because it is a **buyer-side** rent channel, distinct
+from the seller-side monopoly rents covered under
 [superstar firms](/wiki/superstar-firms/) and rising markups
 ([De Loecker, Eeckhout & Unger](/wiki/de-loecker-eeckhout-unger-markups/)). Where those
 pages ask whether firms extract rent by charging consumers more than a competitive
 price would allow, monopsony asks whether firms extract rent by paying *workers* less
 than a competitive wage would require — a mechanism that can coexist with, or
 substitute for, seller-side market power in explaining the falling labor share.
-Per the wiki's rent-gradient rule, monopsony sits well out on the contested frontier:
+On the rent gradient, monopsony sits well out on the contested frontier:
 unlike land, which is fixed in supply, labor markets are not literally scarce in the
 same sense, and the size of monopsony's aggregate effect on wages remains an active
 empirical dispute rather than a settled fact — a judgment the Caldwell-Dube-Naidu survey
@@ -107,7 +117,7 @@ predetermined local employment shares, they find greater electoral monopsony pow
 Republican voter turnout, with counterfactual estimates implying that reducing it "could have
 narrowly changed the outcomes of the 2016 and 2024 presidential elections."[5]
 
-Two reasons this belongs on the wiki rather than only in a labour-economics reading list.
+Two reasons it matters beyond labour economics.
 First, it is a mechanism by which concentrated economic power *reproduces the political
 conditions that sustain it* — the structural analogue, on the labour side, of the
 [homevoter](/wiki/homevoters-will-block-lvt/) dynamic on the land side, where those holding
@@ -117,8 +127,8 @@ inequality in property taxation, and the two findings share a structure: a marke
 institution that looks technical produces a distributional outcome that then entrenches
 itself politically.
 
-The caveats are real and this page states them rather than the paper's headline. This is an
-unpublished working paper summarised here from its abstract, not a full read; the
+The caveats are real. This is an
+unpublished working paper known from its abstract; the
 shift-share identification rests on the usual exclusion assumption that national
 industry-concentration shocks affect local voting only through local labour-market exposure;
 and a counterfactual that "narrowly" flips two presidential elections is, by construction,
@@ -132,7 +142,7 @@ conclusion.
 - [Data as Labor](/wiki/data-as-labor/) — the Radical Markets Ch. 5 proposal built directly on platforms' monopsony power over user data
 - [Superstar Firms](/wiki/superstar-firms/) — the seller-side market-power account of the falling labor share, for contrast
 - [De Loecker, Eeckhout & Unger — markups](/wiki/de-loecker-eeckhout-unger-markups/) — the parallel seller-side rent evidence
-- [Radical Markets (book page)](/wiki/posner-weyl-radical-markets/) — the discovery source for this page
+- [Radical Markets (book page)](/wiki/posner-weyl-radical-markets/) — where the monopsony argument is introduced
 - [Rent-Seeking](/wiki/rent-seeking/) — the general concept of capturing rather than creating wealth
 - [Objection: homevoters will block LVT](/wiki/homevoters-will-block-lvt/) — the land-side analogue of the political-entrenchment mechanism electoral monopsony describes
 - [Narrative: Land and the Black-White Wealth Gap](/wiki/land-and-the-black-white-wealth-gap/) — the assessment-gap work by the same lead author
@@ -163,3 +173,4 @@ conclusion.
    depth: abstract only (B-claim); the full survey was not independently obtained this
    session.
 5. Carlos Fernando Avenancio-León, Adelina Barbalau, Cyndi Hou & Alessio Piccolo (2026), "Firms as Electoral Monopsonies," NBER Working Paper 35676, August 2026, DOI 10.3386/w35676. [nber.org/papers/w35676](https://www.nber.org/papers/w35676) — abstract read in full (2026-09-17), with all quoted phrases verified verbatim against it — used for the "electoral monopsonies" coinage, the survey evidence on employer political communication, the passive/active channel distinction, the polarisation/platform-constraint/campaign-spending-substitution claims, the shift-share design and the Republican-turnout result, and the 2016/2024 counterfactual (B-claim; abstract-level only — the full working paper was not accessible at last review, and no figures beyond those the abstract itself states are reported here).
+6. Pierre Cahuc, Sara Signorelli, Antonin Bergeaud & Clément Malgouyres (2026), "Oligopsony and minimum wage in frictional labor markets," Centre for Economic Performance Discussion Paper No. 2239, London School of Economics, December 2026; also listed as a CEPR discussion paper. [LSE Research Online](https://researchonline.lse.ac.uk/id/eprint/142541/) — full text read 2026-12-13 from the open repository copy; used for the estimation sample and the three quoted findings, all from the abstract (B-claims; unrefereed, the authors' own structural estimates). In the paper's blue-collar experiments, full competition lowers aggregate net output slightly, by 1.5 per cent.

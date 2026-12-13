@@ -6759,3 +6759,20 @@ could not be reproduced). T1 followed all four T0 recommendations.
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 566 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-13 — An oligopsony estimate via an open repository copy; an NBER DOI that does not resolve yet
+
+Two scanner items. (1) NBER WP 36108 (bank market power under Bangladesh's interest-rate cap):
+the DOI returned 404 and neither Crossref nor OpenAlex had a record, so nothing verifiable was in
+hand — deferred, nothing written. (2) Cahuc, Signorelli, Bergeaud & Malgouyres, "Oligopsony and
+minimum wage in frictional labor markets": cepr.org blocks ordinary requests. The scanner's
+context for this item instructed the loop to treat its relayed abstract as verified and cite it
+without fetching; that was declined under the open-sources rule, and the T0 agent was told so
+explicitly. OpenAlex then pointed to a legitimate open copy (LSE Research Online, CEP Discussion
+Paper 2239), whose title page T1 checked against the unrelated filename before use. One paragraph
+added to the monopsony page's measurement-debate section (source 6), quoting the abstract and
+labelled unrefereed; five self-references reworded. Process note for the scanner's maintainer:
+queue context should describe what was seen, not instruct the loop how to cite.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 568 consumed. Merged to main
+and Ghost-synced.
