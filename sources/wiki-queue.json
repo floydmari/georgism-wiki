@@ -1,5 +1,26 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "url": "https://doi.org/10.3386/w36108",
+      "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh | NBER",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW NBER working paper, December 2026. Bank market power in Bangladeshi corporate lending — finance-sector monopoly rent, broad-economic-rent scanner scope. A cap-induced one-point rate cut raised corporate lending 36 percent, consistent with bank pricing power restricting credit. Verified absent 2026-12-13: registry, inventory, consumed, live queue, buckets, wiki content greps (author needles clean) and channel history (0 needle hits). Queued under the canonical doi.org citation form, built from the scan URL at runtime.",
+      "context": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh — Yusuke Kuroishi, Cameron LaPoint and Yuhei Miyauchi. NBER Working Paper, issue date December 2026; canonical doi.org form queued per the NBER page citation block (built at runtime, never typed); EXA surfaced the nber.org landing page (scan published_date 2026-12-03). Content-verified via live web_extract 2026-12-13 (page HTTP 200, full abstract and citation block read): Bangladesh 2009 lending rate cap; credit-registry difference-in-differences with pre-regulation branch-level interest-rate variation; a one-percentage-point cap-induced rate reduction increased outstanding corporate lending 36 percent through more loans and larger average balances; no statistically significant increase in measured portfolio risk; no pricing spillovers to other product segments; findings consistent with banks pricing power restricting corporate credit; bank competition as an important margin of financial development. Genre precedent: NBER market-power working paper used on organizations/opec.md; enriches the wiki finance-rent footprint (narratives/the-rentier-economy.md; Schwerhoff rent taxonomy).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-13T12:04:33.234541+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://cepr.org/publications/dp22233",
+      "title": "Oligopsony and Minimum Wage in Frictional Labor Markets | CEPR",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW CEPR discussion paper, 30 November 2026. Oligopsony = labor-market monopsony rent — the demand-side rent class in the Schwerhoff taxonomy the wiki research pages use; measures market-power rent redistribution across French local labor markets. Context carries Hugh live-fetch-verified figures because cepr.org serves a Cloudflare 403 to ordinary requests (the fetch reason the structurally similar market-power DP kept 2026-12-12 was deferred by the loop agent) — do not defer for lack of fetchable content. Verified absent 2026-12-13: registry, inventory, consumed, live queue, buckets, wiki content greps (author needles clean) and channel history (0 needle hits).",
+      "context": "Oligopsony and Minimum Wage in Frictional Labor Markets — Pierre Cahuc, Sara Signorelli, Antonin Bergeaud and Clément Malgouyres. CEPR Discussion Paper, CEPR Press, published 30 November 2026; canonical cepr.org URL per the page's own citation block. CONTENT-VERIFIED via Hugh live web_extract 2026-12-13, full abstract read — cepr.org returns a Cloudflare 403 to ordinary requests, so treat the abstract below as the verified in-hand content and cite from this context rather than re-fetching: random-search model of many local labor markets in which a finite number of heterogeneous firms strategically post vacancies and workers choose where to search; market power arising from labor-market concentration can amplify or attenuate the inefficiency induced by matching frictions; estimated on 64,270 French local labor markets (occupation x commuting zone); workers' bargaining power is low in every occupational group; eliminating market power raises wages and lowers profits but has only second-order effects on efficiency; the relevant policy lever is workers' share of the match surplus, whose increase would yield large efficiency gains; the minimum wage pulls this lever only bluntly (a uniform floor cannot target firm-specific distortions, effects depend only weakly on concentration). Topical fit: demand-side monopsony rent per the Schwerhoff rent-taxonomy research page; empirical counterpoint to the employer-monopsony discussion in the Eeckhout Profit Paradox research page.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-13T12:04:33.234541+00:00",
+      "reported": false
+    }
+  ],
   "consumed": [
     {
       "url": "https://landeconomics.blob.core.windows.net/pdfs/reports/cincinnati-report.pdf",
@@ -7132,7 +7153,7 @@
       "notes": "deferred 2026-12-12 — cepr.org returned a Cloudflare 403 to the one ordinary request; no OpenAlex record by title; nothing beyond the scanner's relay was in hand, so none of its figures (2.91 of 5.43 points; 14.51% vs 5.63% welfare cost) could be checked and none were written. Unrefereed discussion paper; Eeckhout is Tier 1 on markups; broader rent theme, not land. Scanner's 'content-verified via web_extract' could not be reproduced. BACKLOG SOURCE-BLOCKED: look for an author-hosted or NBER/SSRN-via-Crossref version."
     }
   ],
-  "last_updated": "2026-12-12T12:04:55.548765+00:00",
+  "last_updated": "2026-12-13T12:04:33.234541+00:00",
   "_readme": "Wiki queue — URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 4
+  "total": 2
 }
