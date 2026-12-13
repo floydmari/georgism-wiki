@@ -3504,6 +3504,22 @@
       "action": "updated",
       "published_at": "2026-12-12T19:15:09.000Z",
       "notified": false
+    },
+    {
+      "slug": "monopsony",
+      "title": "Monopsony",
+      "url": "https://www.progress.org/wiki/monopsony/",
+      "category": "concepts",
+      "tags": [
+        "concepts",
+        "monopsony",
+        "labor-market",
+        "market-power",
+        "rent-gradient"
+      ],
+      "action": "updated",
+      "published_at": "2026-12-13T19:13:05.000Z",
+      "notified": false
     }
   ]
 }
