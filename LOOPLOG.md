@@ -6776,3 +6776,20 @@ queue context should describe what was seen, not instruct the loop how to cite.
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 568 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-14 — Ireland's derelict-property tax design, from RTÉ rather than a bot-walled newspaper
+
+One scanner item: an Irish Independent report (13 Dec) on the Derelict Property Tax design going
+to Cabinet. The newspaper returned a Cloudflare 403, and gov.ie's search and the tax's own
+publication page returned CloudFront 403s; the scanner's context had again offered its relayed text
+as a fallback citation, which was declined. T0 recommended DEFER. T1 override, as with Wellington
+on 9 December: a web search found RTÉ's report of the same story, served in full, and its facts
+went onto the Ireland page (source 17), framed as a design ministers were to bring to Cabinet.
+Two scanner details absent from RTÉ's text (450,000 Dublin properties; an 18-month grace period)
+were left out. One self-reference on the Ireland page reworded; RTÉ added to tiers as
+public-broadcaster reportage. BACKLOG VERIFY to re-source to the Government's announcement and
+confirm the Cabinet decision. Second consecutive day the scanner's queue context has told the
+loop how to cite; recorded for the scanner's maintainer.
+
+Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 569 consumed. Merged to main
+and Ghost-synced.

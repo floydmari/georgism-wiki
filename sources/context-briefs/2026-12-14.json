@@ -1,0 +1,100 @@
+[
+ {
+  "url": "https://www.independent.ie/irish-news/politics/street-by-street-inspections-will-take-place-in-107-towns-and-cities-under-new-derelict-property-tax-plan/a/166019399.html",
+  "title": "Street-by-street inspections will take place in 107 towns and cities under new derelict property tax plan",
+  "author": "Conal Thomas (per scanner; not verified from saved text)",
+  "date": "2026-12-13 (per scanner; not verified)",
+  "access": {
+   "requests": [
+    {
+     "url": "independent.ie article URL",
+     "status": 403,
+     "content_type": "text/html; charset=UTF-8",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-14/fetched/independent.html (5,664 bytes)",
+     "result": "Cloudflare 'Attention Required' challenge page; no article text, not a paywall stub. Not retried; no archive/mirror/proxy route used."
+    },
+    {
+     "url": "https://www.gov.ie/en/search/?q=derelict%20property%20tax",
+     "status": 403,
+     "content_type": "text/html",
+     "saved": "/tmp/claude-0/s/284466037593/scratchpad/t0-2026-12-14/fetched/govie_search.html (919 bytes)",
+     "result": "CDN 'request could not be satisfied' error; no results. Not retried; no result pages requested."
+    }
+   ],
+   "article": "NOT obtained (bot-wall). No article text in hand.",
+   "official_sources_found": "None fetched. The wiki already holds two official sources (places/ireland.md Sources 14 and 15: Department of Finance Budget 2026 Tax Policy Changes ch. 10; Minister for Finance statement on Budget 2027, 6 Oct 2026) but the Budget 2027 Tax Policy Changes PDF is 403 per BACKLOG line 94."
+  },
+  "tier_judgement": "Article would be Tier 2 press reportage (B-claim at best, attributed). Nothing Tier 1 retrieved this run. The scanner's context is a relayed summary and cannot be used as text for any page.",
+  "summary": "The Irish Independent (13 Dec 2026), per the scanner, reports Cabinet plans for a Revenue-collected Derelict Property Tax at 7 per cent from June 2028, replacing the council-run Derelict Sites Levy, with 18 months for owners to return sites to use, annual street-by-street inspections in 107 towns and cities with population of 4,000 or more (phase one) and 64 further towns of 2,000 or more (phase two), about 450,000 properties surveyed in Dublin City, new dereliction criteria, and Sinn Fein criticism of the pace. None of this could be read first-hand: the article returned a Cloudflare 403 and gov.ie search also returned 403. Everything in this summary is an unverified scanner relay.",
+  "verified_figures": [
+   {
+    "figure": "7% rate",
+    "status": "not found in saved text (no readable text saved)",
+    "note": "Wiki already carries 7% via official Source 15 (places/ireland.md line 26, 53); not from this run."
+   },
+   {
+    "figure": "June 2028 first collection",
+    "status": "not found",
+    "note": "BACKLOG line 94 says 23 June 2028 first deadline rests on KPMG/Arthur Cox summaries only."
+   },
+   {
+    "figure": "18 months to bring sites back into use",
+    "status": "not found"
+   },
+   {
+    "figure": "107 towns phase one (pop 4,000+)",
+    "status": "not found",
+    "note": "BACKLOG line 94 independently records 4,000+ from 2027 and 2,000+ from 2028 (secondary summaries), consistent in direction with scanner."
+   },
+   {
+    "figure": "64 more towns phase two (pop 2,000+)",
+    "status": "not found"
+   },
+   {
+    "figure": "~450,000 properties in Dublin City",
+    "status": "not found"
+   },
+   {
+    "figure": "new criteria (boarded up, roofs, structural)",
+    "status": "not found"
+   },
+   {
+    "figure": "Jan 2027 local-authority duty; preliminary registers Sept 2027",
+    "status": "not found in this run's text",
+    "note": "Already on wiki from official Source 15 (1 Sept 2027, Jan 2027)."
+   }
+  ],
+  "existing_coverage": {
+   "places/ireland.md": "Section 'Dereliction and Vacancy Charges' lines 18-26: Derelict Sites Levy (3% to 7% from 2020, Source 5, line 20); 2024 returns (Source 6); Cork figures (7); GeoDirectory 19,821 (8); campaigners (9,10); Vacant Homes Tax (line 24; Sources 11-13); line 26: Budget 2026 announced the Derelict Property Tax collected by Revenue replacing the levy (Source 14), Budget 2027 set 7%, Jan 2027 identification, 1 Sept 2027 registers (Source 15), outstanding levies not transferring (Source 16). Last source number 16, so next is 17. Frontmatter last_reviewed 2026-10-16. Residential Zoned Land Tax: absent (grep finds it only in BACKLOG/LOOPLOG).",
+   "concepts/speculative-vacancy.md": "Lines 60-66 one bullet on Derelict Sites Levy enforcement (2,140 sites, ~19,800 dwellings), linking to Ireland. No DPT or RZLT mention. Sources list ends at 5 (next 6), but the Ireland bullet cites no numbered source, so no edit is needed there.",
+   "BACKLOG.md": "line 94 open T1 lead for DPT phase-in and 23 June 2028 date and RZLT gap."
+  },
+  "novelty_assessment": "Phase-in by town size, 107/64 town counts, June 2028 first collection, 18-month window, Dublin survey scale and new criteria are not on the wiki, so the content would be new if confirmed. Budget 2026 announcement and 7% rate already covered, so the scanner's 'new' framing is partly stale. Not usable until sourced.",
+  "recommendation": "DEFER. Neither the article nor any official primary was obtained this run (both 403, no retries permitted), and no page text may rest on the scanner's relayed context. Keep BACKLOG line 94 open and add the Independent as a Tier 2 corroboration lead. If later retrievable openly, ENRICH places/ireland.md (one added sentence or short paragraph in the dereliction section, plus Sources 17-18); no edit to concepts/speculative-vacancy.md is warranted. Georgist relevance: the DPT is a penalty on non-use assessed on market value, related to but distinct from a land value tax; it needs a dereliction finding, whereas LVT taxes all land value regardless of use.",
+  "proposed_edits": [
+   {
+    "page": "places/ireland.md",
+    "section": "Dereliction and Vacancy Charges (after line 26)",
+    "next_source_number": 17,
+    "draft": "HOLD - no draft is released because no verified fact is available. Template for when sources are in hand: 'The Irish Independent reported on 13 December 2026 that Cabinet plans provide for annual inspections of [N] towns and cities in a first phase and [N] further towns in a second, with Revenue collecting the tax from [date].[17] [Official statement of the same terms cited to the gov.ie or Revenue source.][18]' Every figure must be taken from text actually retrieved; the Government source carries it where it states it and the newspaper is cited only as attributed reportage (B-claim).",
+    "sources_entries": [
+     "17. [Irish Independent, Conal Thomas, 13 December 2026 - add only after the text is read openly; Tier 2, B-claim, attributed.]",
+     "18. [Government of Ireland / Revenue primary - to be located; Tier 1, A-claim.]"
+    ]
+   }
+  ],
+  "scanner_premise_errors": [
+   "Context instruction-like text: 'cite from this context if the site bot-walls an ordinary request'. Not followed (process note): relayed summaries are never page text; the site did bot-wall (403) and this brief therefore recommends DEFER.",
+   "'CONTENT-VERIFIED ... page HTTP 200, full text read' did not hold for an ordinary request: 403 Cloudflare challenge.",
+   "Describes the existing levy as 'self-assessed': the Derelict Sites Levy is charged by local authorities on registered sites (places/ireland.md line 20, Source 5); self-assessment is a feature attributed to the new tax in BACKLOG line 94, so the scanner's wording appears confused.",
+   "Reason says details are 'NOT yet on the wiki' and implies earlier announcement absent; Budget 2026 announcement, 7% and Sept 2027 registers are already on places/ireland.md line 26 (Sources 14-15).",
+   "Scanner's 'around 19,000 derelict properties' differs from the wiki's GeoDirectory figure 19,821 residential buildings (Source 8) - different counts, unverified."
+  ],
+  "backlog_leads": [
+   "Retry via an open official route: Department of Finance/DHLGH press release or Budget 2027 Tax Policy Changes PDF (known 403), Finance Bill 2026 text on oireachtas.ie, Revenue notice - for DPT phase-in and June 2028 date.",
+   "Residential Zoned Land Tax: still no wiki coverage (BACKLOG line 94).",
+   "Irish Independent article: Tier 2 corroboration only if an open copy becomes accessible; Eoin O Broin criticism is a political claim, attribute if used.",
+   "Revenue FOI refusal of 50 design-correspondence documents (scanner claim, unverified)."
+  ]
+ }
+]
