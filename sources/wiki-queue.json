@@ -59,6 +59,26 @@
       "author": "research-scanner",
       "queued_at": "2026-12-16T11:02:08.146469+00:00",
       "reported": false
+    },
+    {
+      "url": "https://www.commonwealth.ca/lvt-widget-explorable",
+      "title": "live but not linked anywhere",
+      "source": "bc-lvt",
+      "reason": "policy domain (commonwealth.ca) with keyword (lvt)",
+      "context": "live but not linked anywhere\n<https://www.commonwealth.ca/lvt-widget-explorable|commonwealth.ca/lvt-widget-explorable>",
+      "author": "UNYCKRMC6",
+      "queued_at": "2026-12-17T11:01:03.792011+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://blog.landeconomics.org/p/announcing-the-land-action-fellowship",
+      "title": "Announcing the Land Action Fellowship",
+      "source": "internet-scan",
+      "reason": "rss (progressandpoverty.substack.com, keyword: strong keyword)",
+      "context": "The Georgist advocacy starter kit",
+      "author": "research-scanner",
+      "queued_at": "2026-12-17T11:01:50.575580+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7235,7 +7255,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-16T11:03:03Z",
+  "last_updated": "2026-12-17T11:02:28Z",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 6
+  "total": 8
 }
