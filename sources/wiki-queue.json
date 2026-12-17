@@ -69,6 +69,16 @@
       "author": "UNYCKRMC6",
       "queued_at": "2026-12-17T11:01:03.792011+00:00",
       "reported": false
+    },
+    {
+      "url": "https://www.lincolninst.edu/publications/land-lines-magazine/articles/around-the-world-in-80-property-taxes/",
+      "title": "Around the World in 80 Property Taxes",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW Land Lines piece by the two leading comparative property-tax scholars \u2014 Ri\u00ebl Franzsen and William McCluskey, coeditors of 'Property Tax in Europe' \u2014 on surprising lessons from investigating and comparing property tax systems around the world. Resolved as the in-scope primary of the Fall/Winter 2026 issue-index scan item (the issue TOC's other pieces \u2014 urban subsidence, HOA governance, a Seattle planning interview \u2014 are outside rent/LVT scope). Published 2026-12-16 20:55 UTC, after the 12-16 scan ran \u2014 genuinely fresh. Verified absent 2026-12-17: registry, inventory, consumed, live queue, buckets, wiki content greps ('80 property taxes' needles: 0 hits; Franzsen/McCluskey needles hit only their Africa property-tax work and other citations) and #progressdotorg history (510 messages; 7 author-surname hits are all October-era posts on their OTHER works \u2014 non-disqualifying); not syndicated on progress.org (articles slug 404-checked). Authors are wiki-cited experts (research/franzsen-mccluskey-property-tax-africa.md; cited across 20+ pages incl. places/south-africa.md, places/nigeria.md, objections/lvt-invites-assessment-corruption.md) \u2014 new work, no-dedup-by-author rule. Precedent: the agent used the Land Lines 'Understanding Property Tax Revolts' explainer (10-22) and accepted Lincoln working papers (08-30). Live URL verified (HTTP 200, meta description read).",
+      "context": "Around the World in 80 Property Taxes \u2014 Ri\u00ebl Franzsen and William McCluskey (coeditors of 'Property Tax in Europe'). Land Lines, Lincoln Institute of Land Policy, Fall/Winter 2026 issue, published 16 December 2026. CONTENT-VERIFIED via live fetch 2026-12-17 (HTTP 200; wp-json record published 2026-12-16T20:55:47+00:00; meta description: the coeditors share the surprising and illuminating lessons they have learned while investigating and comparing property tax systems around the world). Fit: the wiki's international property-tax coverage \u2014 country pages and the assessment/valuation cluster; their Property Tax in Africa work already anchors research/franzsen-mccluskey-property-tax-africa.md, and the coedited 'Property Tax in Europe' book is not yet on the wiki.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-17T12:08:46.024760+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7245,7 +7255,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-17T11:02:28Z",
+  "last_updated": "2026-12-17T12:08:46.024760+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 7
+  "total": 8
 }
