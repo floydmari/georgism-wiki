@@ -62,22 +62,12 @@
     },
     {
       "url": "https://www.commonwealth.ca/lvt-widget-explorable",
-      "title": "live but not linked anywhere",
+      "title": "What should land value do for B.C.?",
       "source": "bc-lvt",
       "reason": "policy domain (commonwealth.ca) with keyword (lvt)",
-      "context": "live but not linked anywhere\n<https://www.commonwealth.ca/lvt-widget-explorable|commonwealth.ca/lvt-widget-explorable>",
+      "context": "Real page title (H1): 'What should land value do for B.C.?' - Squarespace page name 'LV Widget - Explorable'. Shared in #bc-lvt as live but not yet linked in site navigation. URL verified live (HTTP 200) 2026-12-17 - do not repair. Registry already cites CWC BC research (e.g. the british-columbia wiki page).",
       "author": "UNYCKRMC6",
       "queued_at": "2026-12-17T11:01:03.792011+00:00",
-      "reported": false
-    },
-    {
-      "url": "https://blog.landeconomics.org/p/announcing-the-land-action-fellowship",
-      "title": "Announcing the Land Action Fellowship",
-      "source": "internet-scan",
-      "reason": "rss (progressandpoverty.substack.com, keyword: strong keyword)",
-      "context": "The Georgist advocacy starter kit",
-      "author": "research-scanner",
-      "queued_at": "2026-12-17T11:01:50.575580+00:00",
       "reported": false
     }
   ],
@@ -7257,5 +7247,5 @@
   ],
   "last_updated": "2026-12-17T11:02:28Z",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 8
+  "total": 7
 }
