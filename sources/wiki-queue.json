@@ -79,6 +79,16 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-17T12:08:46.024760+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.31235/osf.io/ma8ev",
+      "title": "The Feasibility of Replacing Taxes with Resource Payments: A Budgetary and Economic Analysis",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW SocArXiv preprint estimating the land-rent share needed to cover city budgets in Russia \u2014 the single-tax revenue-adequacy calculation applied to Russian cities. For five regional capitals (Novosibirsk, Tomsk, Kaluga, Kostroma, Vladivostok) the resource payment equivalent to budget revenues is 1.0-3.7 percent of the adjusted economic base (about 2.4 percent on average); metropolitan cities are far higher (Moscow up to 13.5 percent, St Petersburg 8.4-10.9 percent), with the gap attributed to capitalization of metropolitan status and land-value concentration in land prices. Fit: places/russia-post-soviet-transition.md and the revenue-capacity material (Gaffney's Russian land-rent texts are already in the wiki's sources). Verified absent 2026-12-18: registry, inventory, consumed, live queue, buckets, wiki content greps (Vasiljev and Resource Payments needles: 0 hits) and #progressdotorg history (needles script lvt-history-needles-2026-12-18.py: 511 messages; 0 hits on this work). OSF abstract fetched and read in full this run; submitted 10 December 2026, edited 11 December 2026 \u2014 a fresh deposit on OSF's moderated SocArXiv server, not the Zenodo vanity-deposit class. The loop agent's deep triage judges the citation tier.",
+      "context": "The Feasibility of Replacing Taxes with Resource Payments: A Budgetary and Economic Analysis \u2014 Sergei Vasiljev. SocArXiv (OSF) preprint, submitted 10 December 2026. CONTENT-VERIFIED via live fetch 2026-12-18 (OSF abstract read in full; author asserts no data and no preregistration; CC-BY 4.0 license). Empirical budgetary analysis: the base is the wage fund plus aggregate enterprise turnover adjusted for SMEs and the shadow sector for the five regional capitals, gross regional product for Moscow and St Petersburg; the land-rent resource payment is equated to budget revenues and expressed as an equivalent share of the base. Result: 1.0-3.7 percent in regional capitals (about 2.4 percent average) versus 8.4-10.9 percent in St Petersburg and up to 13.5 percent in Moscow. Fit: the wiki's Russia coverage (places/russia-post-soviet-transition.md) and the revenue-adequacy question; Gaffney's Russian land-rent texts are already in the wiki's sources.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-18T12:05:22.938901+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7255,7 +7265,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-17T12:08:46.024760+00:00",
+  "last_updated": "2026-12-18T12:05:22.938901+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 8
+  "total": 9
 }
