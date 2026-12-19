@@ -89,6 +89,66 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-18T12:05:22.938901+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.5198/jtlu.v5i1.148",
+      "title": "Financing transportation with land value taxes: Effects on development intensity",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. Peer-reviewed partial-equilibrium simulation of split-rate land and property taxes in three Minnesota cities (Minneapolis, Richfield, Bloomington): both residential and nonresidential development come out at higher density in all three cities under the split-rate options. Direct support for the wiki split-rate construction-density evidence (benefits/split-rate-increases-construction). Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (Junge, Levinson and title-fragment needles: 0 hits) plus #progressdotorg history (needles script lvt-history-needles-2026-12-19.py: 513 messages, 0 hits). Open access (CC BY-NC).",
+      "context": "Financing transportation with land value taxes: Effects on development intensity \u2014 Jason R. Junge and David Matthew Levinson. Journal of Transport and Land Use, 2012. CONTENT-VERIFIED via Crossref this run (title, authors, journal, year) after canonical DOI extraction from the wrapper page. Split-rate simulation result: higher development density in all three Minnesota cities. Wrapper URL bucketed rejected_dupe and the wrapper domain blocklisted in the scanner this run (AI-summary-wrapper class).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1111/j.1536-7150.2012.00849.x",
+      "title": "Neighborhood Revitalization and New Life: A Land Value Taxation Approach",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. Peer-reviewed American Journal of Economics and Sociology case study of land value taxation in Clairton, Pennsylvania: adopting LVT eased tax burdens on owner-occupied homes and multifamily units while the budget contribution of vacant properties tripled. Fits places/pennsylvania (Clairton is not covered anywhere in the repo; the author is the long-time Center for Land Economics director the wiki already cites). Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (Clairton and title-fragment needles: 0 hits) plus #progressdotorg history (needles script: 513 messages, 0 hits).",
+      "context": "Neighborhood Revitalization and New Life: A Land Value Taxation Approach \u2014 Joshua Vincent. American Journal of Economics and Sociology, 2012. CONTENT-VERIFIED via Crossref this run (title, author, journal, year) after canonical DOI extraction from the wrapper page. Clairton PA case study: burdens ease on owner-occupied homes and multifamily; vacant-property budget contribution triples. Wrapper URL bucketed rejected_dupe; domain blocklisted in the scanner this run.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1086/ntj41791982",
+      "title": "THE INCIDENCE OF INTER-JURISDICTIONAL DIFFERENCES IN COMMERCIAL PROPERTY TAXES",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. National Tax Journal incidence classic: hedonic office-rent estimates suggest LANDOWNERS, not tenants, bear inter-jurisdictional differences in commercial property taxes within a metro area \u2014 a peer-reviewed empirical building block for the wiki property-tax-incidence cluster (the mieszkowski new-view research page). Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (Wheaton and title-fragment needles: 0 hits) plus #progressdotorg history (needles script: 513 messages, 0 hits).",
+      "context": "The Incidence of Inter-Jurisdictional Differences in Commercial Property Taxes \u2014 William C. Wheaton. National Tax Journal, 1984. CONTENT-VERIFIED via Crossref this run (title, author, journal, year) after canonical DOI extraction from the wrapper page. Finding: landowners bear commercial property tax gaps between towns (hedonic office rents). Wrapper URL bucketed rejected_dupe; domain blocklisted in the scanner this run.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.2307/3147103",
+      "title": "State and Local Impacts of a Revenue-Neutral Shift from a Uniform Property to a Land Value Tax: Results of a Simulation Study",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. Richard W. England Land Economics simulation of a revenue-neutral statewide shift from a uniform property tax to a land value tax in New Hampshire: projected economic effects mostly positive and lasting, varying considerably by county. This is the ORIGINAL 2003 statewide study whose Dover successor (England-Zhao 2005) the wiki already covers in depth (research/england-zhao-lvt-distribution and research/bowman-bell-lvt-distribution) \u2014 the 2003 original itself is uncited anywhere in the repo. Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (title-fragment needle: 0 hits; the registry England rows are the Zhao co-authored successor, Dye-England edited volumes and unrelated authors) plus #progressdotorg history (needles script: 513 messages, 0 hits).",
+      "context": "State and Local Impacts of a Revenue-Neutral Shift from a Uniform Property to a Land Value Tax: Results of a Simulation Study \u2014 Richard W. England. Land Economics, 2003. CONTENT-VERIFIED via Crossref this run (title, author, journal, year) after canonical DOI extraction from the wrapper page. Statewide New Hampshire revenue-neutral simulation; effects mostly positive and lasting, varying by county. Wrapper URL bucketed rejected_dupe; domain blocklisted in the scanner this run.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1177/1078087415579733",
+      "title": "Leveraging Public Land Development Initiatives for Private Gain",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. Urban Affairs Review mixed-methods case study of vacant-land speculation in downtown Phoenix across the mid-2000s boom: speculation is a major obstacle to public and private infill, some city land-development initiatives actually RAISED speculative profits, and speculation thrives where growth coalitions have coordination and bargaining weaknesses. Fits concepts/speculative-vacancy and concepts/land-speculation. Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (Benjamin W. Stanley and title-fragment needles: 0 hits) plus #progressdotorg history (needles script: 513 messages, 0 hits).",
+      "context": "Leveraging Public Land Development Initiatives for Private Gain: The Political Economy of Vacant Land Speculation in Phoenix, Arizona \u2014 Benjamin W. Stanley. Urban Affairs Review, 2015. CONTENT-VERIFIED via Crossref this run (title, author, journal, year) after canonical DOI extraction from the wrapper page. Phoenix vacant-land speculation political economy; public initiatives feeding speculative profits. Wrapper URL bucketed rejected_dupe; domain blocklisted in the scanner this run.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1108/pm-01-2020-0007",
+      "title": "Urban land speculation: model development",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced classic surfaced via a study-summary-library wrapper (continentzero.com), canonical DOI resolved from the wrapper page and verified via Crossref this run. Property Management (Emerald) study developing a model of the optimum land-holding period for urban land speculators, from questionnaires, field observation and multiple regression over land and building owners in four peri-urban villages of Shashemene, Ethiopia: speculators hold parcels while discounted expected returns exceed present net returns. Peer-reviewed empirical enrichment for places/ethiopia (whose speculation section currently rests on the Adamu FIG review and Yimer testimony) and the wiki why-hold-vacant-land question. Niche local case \u2014 the loop agent deep triage judges the citation tier. Verified absent 2026-12-19: registry, inventory, consumed, live queue, buckets and wiki content (Gemeda, Shashemene and title-fragment needles: 0 hits) plus #progressdotorg history (needles script: 513 messages, 0 hits).",
+      "context": "Urban land speculation: model development \u2014 Bedane Shata Gemeda, Birhanu Girma Abebe and Giuseppe T. Cirella. Property Management, 2020. CONTENT-VERIFIED via Crossref this run (title, authors, journal, year) after canonical DOI extraction from the wrapper page. Optimum holding-period model for urban land speculators, peri-urban Shashemene, Ethiopia. Wrapper URL bucketed rejected_dupe; domain blocklisted in the scanner this run.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-19T12:06:38.466481+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7265,7 +7325,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-18T12:05:22.938901+00:00",
+  "last_updated": "2026-12-19T12:06:38.466481+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 9
+  "total": 15
 }
