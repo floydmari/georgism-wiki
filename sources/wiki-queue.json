@@ -149,6 +149,26 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-19T12:06:38.466481+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1177/0160323x261507996",
+      "title": "What Do Property Tax Experts Actually Agree On? Evidence from the ABFM Expert Panel Survey",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: peer-reviewed Field Note, freshly published. 2025 ABFM expert panel: nine public finance scholars rated fourteen property tax policy proposals while at least thirteen U.S. states weighed eliminating or restricting the property tax. Squarely in the wiki property-tax-reform cluster \u2014 evidence input for the elimination-debate objections and a candidate research page. Verified absent 2026-12-20: registry, inventory, consumed, live queue, buckets and wiki content (Adu, Poku, ABFM, Expert Panel Survey, State and Local Government Review needles: 0 hits) plus #progressdotorg history (needles script lvt-history-needles-2026-12-20.py: 0 specific hits; generic rent-extraction and McCluskey/Franzsen hits all name other works). SAGE page bot-walls non-browser agents (403) \u2014 record verified via Crossref (title, author, journal, issued 13 Dec 2026); do not repair the URL.",
+      "context": "What Do Property Tax Experts Actually Agree On? Evidence from the ABFM Expert Panel Survey \u2014 Edmund Poku Adu. State and Local Government Review (SAGE), journal-article, published 13 Dec 2026, 0 citations. Field Note: an Association for Budgeting and Financial Management 2025 expert panel in which nine public finance scholars rated fourteen property tax policy proposals.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-20T12:06:15.879273+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.4324/9781315250946",
+      "title": "Land Value Taxation: An Applied Analysis",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: resurfaced Routledge monograph (2017) surfaced via a bookseller product listing (schweitzer-online.de, bucketed + domain blocklisted this run); canonical DOI resolved via Crossref at queue time. The wiki cites both authors heavily (research/franzsen-mccluskey-property-tax-africa, new-zealand valuations, LoGRI toolkit, King Ghana) but never this strategic, policy and operational synthesis of existing land value taxation systems \u2014 genuine gap. Hochman-1981 resurfaced-classic precedent: candidate research page plus LVT-systems synthesis enrichment. Verified absent 2026-12-20: registry, inventory, consumed, live queue, buckets, wiki content (Applied Analysis, Franzsen title and ISBN needles: 0 hits) plus #progressdotorg history (needles: 0 hits). DOI resolves to the taylorfrancis.com monograph page (checked this run).",
+      "context": "Land Value Taxation: An Applied Analysis \u2014 William J. McCluskey and Ri\u00ebl C.D. Franzsen. Routledge monograph, issued 2 Mar 2017. A strategic, policy and operational synthesis of existing land value taxation systems, per the publisher description. Resurfaced classic resolved from a bookseller listing.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-20T12:06:15.879273+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7325,7 +7345,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-19T12:06:38.466481+00:00",
+  "last_updated": "2026-12-20T12:06:15.879273+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 15
+  "total": 17
 }
