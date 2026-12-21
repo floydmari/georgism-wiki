@@ -36,7 +36,7 @@ counties separate land and improvement rates would require changes to its system
 and staffing; under one set of assumptions state expenditures rise by about $39.1 million in
 fiscal 2027 and $8.1 million in fiscal 2031, with counties reimbursing part of the cost.[4] The
 same note sets out the comparators the sponsors drew on: twelve Pennsylvania cities and towns
-using split rates, the largest Scranton and Harrisburg; four Virginia cities authorised but none
+using split rates, the largest Scranton and Harrisburg (Scranton moved to a single rate for 2026, per [Pennsylvania](/wiki/pennsylvania/)); four Virginia cities authorised but none
 using the power; and Connecticut's pilot authority for up to three municipalities.[4] The Department of Legislative Services' fiscal note records that enabling legislation was passed in 1994 and vetoed by Governor William Donald Schaefer.[4]
 
 ## Baltimore

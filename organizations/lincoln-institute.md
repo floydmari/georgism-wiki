@@ -3,7 +3,7 @@ title: "Lincoln Institute of Land Policy"
 category: organizations
 tags: [organizations, research, land-economics, policy]
 url: https://www.lincolninst.edu/
-founded: 1946
+founded: 1974
 stub: false
 excerpt: "The premier research institution for land economics, land value taxation, and property-tax policy — source of much of the rigorous modern empirical work on LVT."
 last_reviewed: 2026-07-18
@@ -15,7 +15,7 @@ The **Lincoln Institute of Land Policy** is a non-profit research and education 
 
 ## Role in the Field
 
-The Institute traces its mission to the ideas of Henry George via its founder, John C. Lincoln, an industrialist influenced by *Progress and Poverty*. It runs research programmes, publishes policy-focus reports (including the standard reference *[Assessing the Theory and Practice of Land Value Taxation](/wiki/dye-england-assessing-lvt/)* by Dye & England, which surveys LVT theory and international/US practice across more than 30 countries and municipalities), maintains property-tax databases and state-by-state "Significant Features of the Property Tax" profiles, publishes comparative reports jointly with institutions such as the OECD (the *Global Compendium of Land Value Capture Policies*, 2022), and hosts the *[Land Matters](/wiki/land-matters-podcast/)* podcast, presented by senior fellow Anthony Flint.[1][2][6]
+The Institute traces its mission to the ideas of Henry George via John C. Lincoln, a Cleveland industrialist and investor intrigued by *Progress and Poverty*, who established the Lincoln Foundation in Phoenix, Arizona, in 1946; his son David C. Lincoln established the Lincoln Institute of Land Policy as a school in 1974, and it became the Foundation's primary grant recipient.[8] It runs research programmes, publishes policy-focus reports (including the standard reference *[Assessing the Theory and Practice of Land Value Taxation](/wiki/dye-england-assessing-lvt/)* by Dye & England, which surveys LVT theory and international/US practice across more than 30 countries and municipalities), maintains property-tax databases and state-by-state "Significant Features of the Property Tax" profiles, publishes comparative reports jointly with institutions such as the OECD (the *Global Compendium of Land Value Capture Policies*, 2022), and hosts the *[Land Matters](/wiki/land-matters-podcast/)* podcast, presented by senior fellow Anthony Flint.[1][2][6]
 
 The Institute's working-paper series, funded through named fellowships (the **John C. Lincoln Fellowship** and the **David C. Lincoln Institute Fellowship in Land Value Taxation** — the wiki's own held sources cite both names for the same fellowship line, inconsistently, across different papers), is a primary venue for split-rate, assessment, and international land-value-capture research.[3][4] Examples the wiki draws on directly include Zhou Yang's Pennsylvania split-rate studies, Robert Gloudemans's two working papers empirically testing whether computer-assisted mass appraisal can separate land from building value in neighbourhoods with few or no vacant-land sales, Mark Alan Hughes's history of Pennsylvania's split-rate municipalities, and the Institute's 1998 Taiwan land-value-increment-tax case study.[3][4][5]
 
@@ -44,3 +44,4 @@ For a wiki organised around evidence, the Lincoln Institute matters because so m
 5. Alven H.S. Lam & Steve Wei-cho Tsui (1998), "Policies and Mechanisms on Land Value Capture: Taiwan Case Study," Lincoln Institute of Land Policy Working Paper WP98AL1 — [wiki summary](/wiki/land-value-increment-tax/) — used for the Institute's comparative land-value-capture research on Taiwan's LVIT.
 6. OECD & Lincoln Institute of Land Policy, *Global Compendium of Land Value Capture Policies* (2022) — used for the Institute's joint-publication comparative reports. [PDF](https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/06/global-compendium-of-land-value-capture-policies_64f3c257/4f9559ee-en.pdf) · [wiki summary](/wiki/netherlands/)
 7. *Land Matters* podcast, Lincoln Institute of Land Policy, hosted by senior fellow Anthony Flint — [wiki summary](/wiki/land-matters-podcast/) — used for the podcast's host and framing.
+8. Lincoln Institute of Land Policy, "History of the Lincoln Institute." [lincolninst.edu](https://www.lincolninst.edu/about-lincoln-institute/history/) — used for the 1946 founding of the Lincoln Foundation by John C. Lincoln and the 1974 establishment of the Institute by David C. Lincoln, retrieved 21 December 2026.
