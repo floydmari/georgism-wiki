@@ -169,6 +169,26 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-20T12:06:15.879273+00:00",
       "reported": false
+    },
+    {
+      "url": "https://www.hgsss.org/podcast-episode/episode-199-returning-socially-created-land-value-what-30-years-of-municipal-practice-teaches/",
+      "title": "Returning Socially Created Land Value: What 30 Years of Municipal Practice Teaches",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW podcast episode \u2014 per-item evaluation of the Henry George School Podcast series (the prior class lectures and the Walters Annual Conference talk were consumed-rejected; a series is not a blanket genre ban). Speaker Joshua Vincent is a wiki-cited LVT practitioner: the wiki quotes his Strong Towns building-permit analysis (research/ndspn-cincinnati-lvt-analysis.md) and cites him on places/pennsylvania.md. Vincent has directed the Center for the Study of Economics since 1997, consulted with 75+ taxing jurisdictions and NGOs, and run 50+ land tax impact studies; this episode draws on that municipal practice \u2014 the political path to LVT adoption, land-value capture tools, and Pennsylvania split-rate lessons from Harrisburg, Pittsburgh and Allentown. Direct enrichment candidate for places/pennsylvania.md, places/harrisburg-pennsylvania.md, places/pittsburgh.md and benefits/split-rate-increases-construction.md. Tier 2. Surfaced via an exa.ai transcript proxy (URL bucketed this run); canonical URL resolved via the hgsss.org wp-json search API and content-verified this run. Verified absent 2026-12-21: registry, inventory, consumed, live queue, buckets and wiki content, plus #progressdotorg history (episode-number and Returning-Socially-Created needles: 0 hits in 516 messages). Do not repair the URL.",
+      "context": "Returning Socially Created Land Value: What 30 Years of Municipal Practice Teaches \u2014 Joshua Vincent, Executive Director, Center for the Study of Economics. Henry George School Podcast Episode 199, Henry George School of Social Science (hgsss.org), published 18 December 2026, 34 minutes. CONTENT-VERIFIED this run: the hgsss.org episode page (HTTP 200) names Vincent, his CSE directorship since 1997, 75+ consulted taxing jurisdictions, 50+ land tax impact studies and the episode focus on Pennsylvania cities; the EXA transcript record names guest Joshua Vincent and duration 34:21. Primary URL resolved from the publisher wp-json search API.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-21T12:05:46.570019+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://doi.org/10.47103/bilturk.2075025",
+      "title": "Environmental Investment, Rent-Seeking, and Firm Performance: Indirect Complementarity through Endogenous Output",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed applied-theory paper (Crossref journal-article; volume 8, pp. 678-694; published 15 Dec 2026). Models eco-certification demand advantages as Tullock-Krueger rent-seeking: firms divide spending between genuine environmental investment and certification-related demand advantage; endogenous output optimization creates indirect complementarity between them; the rent-seeking activity raises firm profit but has ambiguous social-welfare effects because the expenditure absorbs resources without improving environmental quality \u2014 a formalization of greenwashing-as-rent-seeking with a welfare analysis. The wiki broad-rent cluster actively extends rent-seeking to modern applications (concepts/rent-seeking.md, last reviewed 2026-12-11: Mazzucato finance and platforms, the Hang-Shen-Cui production-networks calibration, the Public Choice state panel) but carries no certification or environmental rent-seeking angle, and narratives/ecological-rent.md touches greenwashing only as a rhetorical reply. Tier 2 enrichment candidate for concepts/rent-seeking.md and narratives/ecological-rent.md. Honest labels: low-profile regional journal (B\u0130LT\u00dcRK Journal of Economics and Related Studies), four Azerbaijani authors, theoretical only, 0 citations. Crossref-verified this run (title, authors, container, issued, pages). Verified absent 2026-12-21: registry and inventory (author-surname grep 0 hits), consumed, live queue, buckets, wiki content and #progressdotorg history (Muradov and journal-title needles: 0 hits in 516 messages).",
+      "context": "Environmental Investment, Rent-Seeking, and Firm Performance: Indirect Complementarity through Endogenous Output \u2014 Anar Muradov, Elvin Alirzayev, Khanim Omaroghlu and Bahar Imanova. B\u0130LT\u00dcRK Journal of Economics and Related Studies, volume 8, pp. 678-694, published 15 December 2026, DOI 10.47103/bilturk.2075025. CONTENT-VERIFIED this run via Crossref (full abstract read: two firm-level activities, endogenous-output complementarity, welfare ambiguity of certification rent-seeking) and the scan EXA record (journal, 0 citations). Canonical doi.org URL taken directly from the scan.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-21T12:05:46.570019+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7345,7 +7365,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-20T12:06:15.879273+00:00",
+  "last_updated": "2026-12-21T12:05:46.570019+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 17
+  "total": 19
 }
