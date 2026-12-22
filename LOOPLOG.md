@@ -6793,3 +6793,14 @@ loop how to cite; recorded for the scanner's maintainer.
 
 Lint 0 errors; inventory 1049 pages, 0 orphans. Ledger: 0 pending, 569 consumed. Merged to main
 and Ghost-synced.
+
+## 2026-12-22 — Due follow-ups: a wrong Georgia figure corrected; official results for New Zealand, NYC vote, Wellington, Ireland
+
+No new pages in the last 26 hours and no live markers, so the wave worked dated BACKLOG items with
+three T2 agents. events/proposition-13.md had carried Georgia Amendment 1 at 67.76 per cent from an
+aggregator's unofficial returns; the Secretary of State's official feed gives 2,163,712 to
+1,854,433, or 53.85 per cent (re-fetched by T1). The origin of 67.76 is unknown. Louisiana figures
+now official, Tennessee from a secondary copy; Florida and Oklahoma still unofficial. NYC Res. 726
+adoption (41 to 8) seen by T1 on Legistar. Wellington council hub and New Zealand official figures
+re-checked by T1. Ireland: two gov.ie releases added; Cabinet adoption unconfirmed. Chicago left
+for after the budget vote.

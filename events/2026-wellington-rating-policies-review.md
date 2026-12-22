@@ -4,7 +4,7 @@ category: events
 tags: [events, new-zealand, wellington, local-government, rating-valuation, land-value-rating, split-rate, modern]
 year: 2026
 stub: false
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-22
 excerpt: "Wellington City Council consulted in October–November 2026 on moving its general rates from capital value to land value. Submissions ran 79 per cent against, and on 10 December 2026 the planning and finance committee voted unanimously not to proceed."
 ---
 
@@ -54,8 +54,9 @@ That fits the longer record on the [New Zealand page](/wiki/new-zealand/#decline
 ## Timeline
 
 - **19 October to 15 November 2026:** consultation; oral hearings in November.[1][8]
-- **10 December 2026:** the committee votes unanimously against changing the rating base to land value, and by 10 votes to 8 to carry a reduction of the commercial differential from 3.7 to 3.0 over six years into consultation in February 2027.[13][14]
-- **March-April 2027:** formal consultation on the draft 2027-37 Long-term Plan (a Council release says April).[5][9]
+- **10 December 2026:** the committee votes unanimously against changing the rating base to land value, and by 10 votes to 8 to carry a reduction of the commercial differential from 3.7 to 3.0 over six years into consultation (reported by RNZ as February 2027).[13][14]
+- **Late March 2027:** public consultation opens on the draft 2027-37 Long-term Plan.[15]
+- **May 2027:** final decisions on rating policy changes.[15]
 - **June 2027:** Long-term Plan adoption.[3]
 - **1 July 2027:** the earliest effect, and "only if the Council adopts" the changes after that process.[1] A transition plan, possibly phased, would be considered in the Plan.[1][6]
 
@@ -66,6 +67,8 @@ The Council flags regional amalgamation as a risk: officers advised that "it may
 Feedback ran heavily against the land-value proposal. Radio New Zealand reported on 8 December 2026 that the Council received 4,794 submissions on the rating-base question, of which 79 per cent opposed the change to land value and 19 per cent supported it; among submitters who identified as business owners, 84 per cent were opposed and 14 per cent supportive.[13] The committee was to decide on 10 December whether to carry the rating changes into consultation on the 2027–37 Long-term Plan, at a meeting also weighed down by a projected rates increase of up to 11.6 per cent for the coming year against the Council's in-principle 4 per cent limit.[13]
 
 On 10 December 2026 the committee voted unanimously against changing the rating base to land value.[14] Radio New Zealand reported that some councillors said the proposal should never have gone to consultation, the committee chair Diane Calvert attributing its consideration to lobbying by "a well-resourced advocacy group", while others held that the data to decide could only have come from consulting. Deputy Mayor Ben McNulty gave the technical ground for the decision: "If land values do not accurately reflect economic reality, [land value rating] doesn't work. Our inputs are not reliable enough to support any move to land rating".[14] At the same meeting the committee voted, ten councillors to eight, to send a reduction of the commercial differential from 3.7 to 3.0 over six years to public consultation in February 2027, a change that would shift about NZ$20 million on to households, or an average of about $42 a year per household over the six years according to Mayor Andrew Little.[14]
+
+The Council describes the 10 December votes as "in-principle decisions for each of the five proposals", to be incorporated in the draft 2027–37 Long-term Plan.[15] Alongside keeping capital value and lowering the commercial differential, they would expand the zone for the vacant land and derelict buildings differential, further than consulted on, to take in the rest of the Newtown town centre; introduce a differential for Tiaki Wai, the region's new water services provider, initially at the commercial level; and simplify two rates relief policies.[15] The Council reports 5,686 submissions to the consultation as a whole.[15] Its timetable puts public consultation on the draft plan in late March 2027 and final decisions in May, with changes applying from 1 July 2027.[15]
 
 ## Relation to the Georgist Case
 
@@ -107,3 +110,5 @@ This is a change of **rating base for the general rate**, not a new tax. Total r
 12. Andrew Coleman & Arthur Grimes (2009), *Fiscal, Distributional and Efficiency Impacts of Land and Property Taxes*, Motu Working Paper 09-14, Motu Economic and Public Policy Research, September 2009. [motu.nz](https://www.motu.nz/) — used for the household-progressivity finding (printed p. 36) and the life-cycle and offsetting-tax caveat (p. 45) (B-claim; unrefereed working paper by Tier 1 economists, partly Treasury-funded; its scenario is a national land tax, not a change of rating base).
 13. Ellen O'Dwyer, "Wellington ratepayers could face up to 11 percent rates hike," Radio New Zealand, 8 December 2026. [rnz.co.nz](https://www.rnz.co.nz/news/regions_wellington/3075805/wellington-ratepayers-could-face-11-percent-rates-hike) — used for the submission counts and percentages on the land-value question and for the 10 December decision point (B-claims, public-broadcaster reportage of council figures; the Council's own results release and the committee's staff report were not openly accessible at last review, 2026-12-09, and the figures should be re-sourced to them when they are).
 14. Anya Fielding, "Wellington city councillors vote against proposed change to rates system," Radio New Zealand, 10 December 2026. [rnz.co.nz](https://www.rnz.co.nz/news/business/3143174/wellington-city-councillors-vote-against-proposed-change-to-rates-system) — used for the unanimous vote against land-value rating, the 10–8 vote on the commercial differential, the $20 million and $42 figures and the quoted councillors (B-claims, public-broadcaster reportage; the committee's minutes were not openly accessible at last review, 2026-12-10, and should replace this citation for the votes when they are).
+15. Wellington City Council, *Rating Policies Review* hub, "Latest update: 11 December 2026". [letstalk.wellington.govt.nz/rating-policies-review](https://www.letstalk.wellington.govt.nz/rating-policies-review) — used for the in-principle status of the 10 December decisions, the five proposals as decided, the Newtown extension, the 5,686 submissions and the 2027 timetable (A-claim, Council's own statement; it gives no vote counts, and the committee minutes were not accessible at last review, 2026-12-22).
+
