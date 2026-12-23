@@ -8,7 +8,7 @@ bears_on_objections:
 - lvt-not-enough-revenue
 category: research
 excerpt: "A peer-reviewed evaluation of how land value capture actually supported the financing of London's Crossrail (Elizabeth Line), assessing the Mayoral Community Infrastructure Levy — which alone raised over £1 billion — against Marsh & McConnell's policy-success framework."
-last_reviewed: 2026-08-27
+last_reviewed: 2026-12-23
 source_url: https://doi.org/10.1016/j.cities.2026.107329
 stub: false
 subcategory: wiki-research-lvt
@@ -53,18 +53,16 @@ allowing local boroughs to divert the captured value toward their own competing
 infrastructure priorities (such as affordable housing) rather than the regional transit
 project the levy was raised to fund.
 
-## Relation to Existing Wiki Coverage — and an Apparent Figure Discrepancy
+## Reconciling the Crossrail Figures
 
-The wiki's existing Crossrail figures, drawn from Transport for London's 2017 report and the
-CIB study, cite a **Business Rate Supplement (BRS) of £4.2 billion** and a **Community
-Infrastructure Levy (CIL) of £300 million**, together funding under 30% of an £18.8 billion
-project cost. This paper's **MCIL** figure — over £1 billion — does not straightforwardly
-reconcile with the existing £300 million CIL figure: MCIL and the borough-level CIL are
-related but distinct London planning-levy mechanisms, and it is possible the existing wiki
-figure understates total CIL-family revenue by citing only certain boroughs' contributions,
-or that the two papers measure different time windows or levy scopes. This page does not
-resolve the discrepancy; it is flagged explicitly so a future editor with access to both
-papers' full methodology sections can reconcile the figures rather than silently picking one.
+The headline numbers in circulation measure different things at different dates.
+
+- **Project total.** The National Audit Office gives the funding package agreed in December 2020 as **£18.8 billion**, against a 2010 budget of £14.8 billion; both exclude new trains and the maintenance depot.[3]
+- **Business Rate Supplement (BRS).** Greater London Authority (GLA) documents give **£4.1 billion** as the BRS-funded contribution, made up of borrowing serviced by the supplement and a direct payment. A 2026 mayoral decision splits it £3.3 billion and £0.8 billion;[4] the 2022 Mayoral levy review splits it £3.5 billion and £0.6 billion.[5] The £4.2 billion in the [CIB land value capture study](/wiki/cib-land-value-capture-study/) was not found in the GLA documents read here.
+- **The £300 million levy figure.** The CIB study lists £300 million of Community Infrastructure Levy and £300 million of developer contributions.[6] Under the original funding agreement the two together had a target of **£600 million** by 31 March 2019, from Section 106 planning obligations and MCIL; receipts had exceeded it by £126 million by that date.[5] Transport for London's 2017 report likewise puts Section 106 at £300 million, rising to £600 million with MCIL.[7] On that reading the £300 million is one part of an early target rather than money received, while the "over £1 billion" for MCIL is a later cumulative total: the 2022 review reports £1.09 billion collected, and just under £1.25 billion from MCIL and Section 106 together.[5]
+- **The GLA's total.** The GLA reports that it will have contributed £6.942 billion by 31 March 2026, all but £48.5 million financed from BRS and MCIL revenues, much of it through borrowing still being repaid.[4]
+
+The share of cost attributed to these instruments depends on which figures are used. The CIB study's three items sum to £4.8 billion, about 26% of £18.8 billion; the GLA's later BRS- and MCIL-financed total is about 37% of it (both ratios are this page's arithmetic).
 
 ## Relation to the Georgist Case
 
@@ -82,8 +80,8 @@ than a solved problem.
 
 - **Full text not independently verified.** The *Cities* journal article itself is not
   accessible; the summary here draws on the companion SSRN working paper's abstract and
-  search-indexed summaries, not a direct read of the published version. The MCIL/CIL figure
-  discrepancy noted above remains unresolved.
+  search-indexed summaries, not a direct read of the published version. The figure
+  reconciliation above rests on the official and study sources listed, not on the paper.
 - **MCIL is specific to Crossrail's financing arrangement** — not a general-purpose London
   land value capture instrument — so the "over £1 billion" figure should not be read as
   representative of London LVC capacity generally.
@@ -98,7 +96,7 @@ than a solved problem.
 
 - [Land Value Capture](/wiki/land-value-capture/)
 - [London](/wiki/london/)
-- [CIB Land Value Capture Study](/wiki/cib-land-value-capture-study/) — the Canada-focused report whose international benchmarking section cites the BRS/CIL figures this page's figures do not straightforwardly reconcile with
+- [CIB Land Value Capture Study](/wiki/cib-land-value-capture-study/) — the Canada-focused report whose international benchmarking section gives the BRS and levy figures reconciled above
 - [Public Investment Capitalizes Into Land](/wiki/public-investment-capitalizes-into-land/)
 - [Henry George Theorem](/wiki/henry-george-theorem/)
 - [Gibson: Revenue from the Community Infrastructure Levy, 2010 to 2025](/wiki/gibson-community-infrastructure-levy-revenue/) — the England-wide CIL series, in which the Mayoral levy accounts for 40% of London's receipts
@@ -119,3 +117,8 @@ than a solved problem.
    policy-success framework, and the developer-impact/borough-diversion design tension
    (C-claim; not independently verified against the paper's own text, no verbatim
    quotation offered).
+3. National Audit Office (2021), *Crossrail – a progress update*, Summary para. 3 and footnote 2. [PDF](https://www.nao.org.uk/wp-content/uploads/2021/07/Crossrail-a-progress-update-2.pdf) — used for the £18.8 billion December 2020 funding package, the £14.8 billion 2010 budget and the exclusion of trains and depot (A-claim; official audit).
+4. Mayor of London, MD3465, *Crossrail Business Rates Supplement – Approval of Policies for 2026-27*, signed 13 January 2026, paras 1.1, 1.5 and 4.2. [london.gov.uk](https://www.london.gov.uk/md3465-crossrail-business-rates-supplement-approval-policies-2026-27) — used for the £4.1 billion BRS contribution, its £3.3 billion/£0.8 billion split and the £6.942 billion GLA total (A-claim; official decision).
+5. Transport for London and Greater London Authority, *Mayoral Community Infrastructure Levy 2022 Biennial Review* (February 2023), paras 1.5, 1.6, 1.10 and 9.1. [PDF](https://www.london.gov.uk/sites/default/files/2023-10/MCIL%20Biennial%20Review%202022%20-%20FINAL.pdf) — used for the £600 million target and £126 million excess, the £3.5 billion/£0.6 billion BRS split, and the £1.09 billion and £1.25 billion receipts (A-claim; official review).
+6. Siemiatycki, Fagan & Arku (2023), *Land Value Capture Study*, Infrastructure Institute, University of Toronto. [PDF](https://cdn.cib-bic.ca/files/documents/Corporate/Land-Value-Capture-Study-April-2023.pdf) — used for its £4.2 billion BRS, £300 million levy and £300 million developer-contribution entries (B-claim).
+7. Transport for London and Greater London Authority (2017), *Land Value Capture: Final Report*. [PDF](https://www.london.gov.uk/sites/default/files/land_value_capture_report_transport_for_london.pdf) — used for the £300 million Section 106 and £600 million with-MCIL figures (A-claim, for what the report states).

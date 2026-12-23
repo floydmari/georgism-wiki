@@ -6804,3 +6804,13 @@ now official, Tennessee from a secondary copy; Florida and Oklahoma still unoffi
 adoption (41 to 8) seen by T1 on Legistar. Wellington council hub and New Zealand official figures
 re-checked by T1. Ireland: two gov.ie releases added; Cabinet adoption unconfirmed. Chicago left
 for after the budget vote.
+
+## 2026-12-23 — Dated follow-ups: Chicago's revised vacant-land tax, Crossrail figures, Wyoming's enacted relief
+
+No new pages in the last 26 hours and no live markers, so the wave worked BACKLOG items with three
+T2 agents; T1 re-fetched the main sources and checked key strings. Chicago page now carries the
+$1,900 revised ordinance (not enacted). Crossrail figures reconciled from GLA, TfL and NAO
+documents. Wyoming page gains the enrolled 2024-2026 relief acts. A Taourirt case study added to
+land-speculation, labelled as a single-city study. Not obtained: official Florida, Oklahoma and
+Tennessee results, NBER 36108, the Hou paper, Crevoisier; no Irish Cabinet decision found.
+Ghost sync skipped: the key file is missing.
