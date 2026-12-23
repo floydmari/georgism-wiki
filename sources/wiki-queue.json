@@ -189,6 +189,26 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-21T12:05:46.570019+00:00",
       "reported": false
+    },
+    {
+      "url": "https://www.mdpi.com/2073-445X/16/1/10",
+      "title": "Part V as Revenue, Not Cost: A Residual Valuation Case Study of Inclusionary Housing and Residential Land Value in Ireland",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed MDPI Land paper (vol 16 issue 1 article 10, online 23 December 2026; issue dated January 2027). Sets out step by step how the Part V inclusionary-housing obligation of Ireland's Planning and Development Act 2000 (up to 20% of qualifying residential schemes for social and affordable housing) should enter the residual valuation of development land: specified as a statutory price that recovers costs, pays a reduced margin and buys land at existing use value, the obligation reduces residual land value by its statutory net monetary value and leaves the developer's risk-adjusted return intact; entered as a cost line it appears twice as large, and over four times as large in weaker markets. Calibrated 50-home Mid-East case study plus a 200-home phased cash flow. Keywords name land value capture, residual valuation, development viability. Targets: concepts/residual-land-valuation, concepts/land-value-capture, places/ireland.",
+      "context": "Part V as Revenue, Not Cost: A Residual Valuation Case Study of Inclusionary Housing and Residential Land Value in Ireland - Frank Harrington, Niall Deegan, Eimear Fallon, Michael Cleary and Thomas Dimopoulos (School of Surveying and Construction Innovation, Technological University Dublin). MDPI Land 16(1):10, online 23 December 2026. Landing URL verified HTTP 200 today (browser UA); the page's citation_doi is a manuscript-number form NOT yet registered (doi.org and Crossref both 404 for it as of 2026-12-23) - the landing URL is canonical; do not substitute the DOI until it resolves. Abstract and keywords verified from the live page.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-23T12:06:36.589477+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7851302",
+      "title": "Political Incentives and the Welfare Gains from Property-Tax Swaps",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW SSRN working paper (26 pages, posted 22 December 2026; written 17 December 2026). Political-economy model of the property-tax swap: economists recommend raising property taxes to finance cuts in other, more distortionary taxes, but governing majorities may find it politically attractive to spend some of the new revenue instead of enacting the promised cuts, which can turn the expected welfare gain into a loss; a penalty for withholding promised cuts sufficient for a small reform may be insufficient for a larger one; a majority that gains politically can adopt a swap it expects to reduce welfare. Sole author Niclas Berggren (Research Institute of Industrial Economics, IFN; Prague University of Economics and Business) - first Berggren source on the wiki (verified absent from registry, consumed array, live queue, buckets and page content, 2026-12-23). Targets: land-value-tax / tax-swap political economy.",
+      "context": "Political Incentives and the Welfare Gains from Property-Tax Swaps - Niclas Berggren (Research Institute of Industrial Economics, IFN, Stockholm; Prague University of Economics and Business). SSRN working paper, 26 pages, posted 22 December 2026; abstract verified via the SSRN landing page (direct urllib fetch is bot-blocked; the page serves to web_extract). The revenue-neutrality credibility problem at the center of LVT advocacy.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-23T12:06:36.589477+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7365,7 +7385,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-21T12:05:46.570019+00:00",
+  "last_updated": "2026-12-23T12:06:36.589477+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 19
+  "total": 21
 }
