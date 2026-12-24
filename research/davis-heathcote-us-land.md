@@ -6,7 +6,7 @@ category: research
 excerpt: A foundational paper constructing a quarterly price and quantity index for
   residential land in the US using a residual method, producing the widely cited Davis-Heathcote
   land price series.
-last_reviewed: 2026-11-18
+last_reviewed: 2026-12-24
 source_url: https://www.sciencedirect.com/science/article/abs/pii/S0304393207000700
 stub: false
 supports_outcomes: [capital-share-rise-is-land, land-rent-could-fund-government]
@@ -51,7 +51,7 @@ The Davis-Heathcote series and the Davis-Palumbo (2008) city-level series togeth
 
 ## Nuances and Limits
 
-- **Residual method limitations.** The residual approach inherits all the difficulties of accurately estimating structure replacement costs; errors in structure-cost estimation flow directly into the land-value residual. The Albouy, Ehrlich & Shin (2018) paper argues that the residual method "mechanically misattributes costs from land-use regulation and construction inefficiency to land value" and can produce implausible results, including negative estimated land values in the Federal Reserve's Flow of Funds series. Davis and Heathcote build their structure-cost estimate from Census construction data rather than reading a land residual straight off the Flow of Funds, and their national series avoids negative values (see above), but the underlying dependence on structure-cost accuracy is common to both.[1]
+- **Residual method limitations.** The residual approach inherits all the difficulties of accurately estimating structure replacement costs; errors in structure-cost estimation flow directly into the land-value residual. The Albouy, Ehrlich & Shin (2018) paper argues that the residual method attributes to land value costs that arise from land-use regulation and construction inefficiency, and can produce implausible results, including negative estimated land values in the Federal Reserve's Flow of Funds series. Davis and Heathcote build their structure-cost estimate from Census construction data rather than reading a land residual straight off the Flow of Funds, and their national series avoids negative values (see above), but the underlying dependence on structure-cost accuracy is common to both.[1]
 - **Residential land only.** The paper covers residential land, not commercial, agricultural, or other land uses; its aggregate figures are a subset of total US land value, and the paper does not attempt to scale them up to an all-land total.[1]
 - **Stock value, not annual rent.** The paper reports **price indices and stock values**, not a rental (imputed-rent) flow or an explicit capitalization rate; converting its land-value figures to an annual land-rent flow therefore requires a capitalization-rate assumption supplied from outside the paper.[1]
 - **Data vintage and updates.** The paper's estimates run through 2006:Q2, just before the housing crash; the authors have since maintained and extended the series as the "Land and Property Values in the U.S." dataset (Lincoln Institute of Land Policy), which carries the national land-price and land-share measures forward through the 2007–09 bust and subsequent recovery.[1][4]

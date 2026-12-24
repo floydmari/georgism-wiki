@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, capitalization, land-prices, incidence, atcor]
 stub: false
 excerpt: "The process by which expected future taxes (or tax cuts) on land are reflected immediately in land prices — central to LVT incidence, the transition problem, ATCOR, and the empirical case that landlords cannot pass a land tax to tenants."
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-24
 ---
 
 ## Definition
@@ -52,7 +52,8 @@ The capitalization literature is large and consistent:
 - **A national property-tax test:** [Bozio, Duchesne, Fize, Garbinti & Josseran (2026)](/wiki/bozio-ipp-french-taxe-fonciere-capitalisation/),
   for the Institut des politiques publiques, find French municipal property-tax rate
   rises over 2014–2024 capitalized into house prices at well over half of the full
-  present value, with no detectable effect on construction; the tax falls on buildings
+  present value, with no detectable effect on construction; the price effect appears only
+  in municipalities above 10,000 inhabitants, and the tax falls on buildings
   and land together, so the result is for property tax, not a land tax.
 - **Surveyed breadth:** the game developer and writer Lars Doucet's popular survey
   [*Land is a Big Deal*](/wiki/land-is-a-big-deal/) (Ch. 20–21) counts 13+

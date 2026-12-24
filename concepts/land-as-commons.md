@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, land-as-commons, equal-rights, spencer, hartzok, ecological-georgism]
 stub: false
 excerpt: "The tradition holding that land is common property by natural right — that equal access to land is a precondition of justice — tracing from Spencer's early position through George's equal-rights claim to modern ecological framing."
-last_reviewed: 2026-07-11
+last_reviewed: 2026-12-24
 pd_quotes: true
 ---
 
@@ -14,13 +14,13 @@ The **land-as-commons** tradition holds that land, by its nature, is not legitim
 
 ## George's Equal-Rights Claim
 
-Henry George's argument in *Progress and Poverty* (1879) proceeds from the premise that land is not a product of labour and therefore cannot be justly monopolised by any individual. As the wiki's [Georgism](/wiki/georgism/) page summarises, George held that "the value of land and natural resources is created by the community — through population, infrastructure, laws, and economic activity — rather than by individual owners." Rising land values represent an [unearned increment](/wiki/unearned-increment/) — a transfer of wealth to ownership rather than a reward for effort.
+Henry George's argument in *Progress and Poverty* (1879) proceeds from the premise that land is not a product of labour and therefore cannot be justly monopolised by any individual. George held that the value of land and natural resources is created by the community — through population, infrastructure, laws, and economic activity — rather than by individual owners (see [Georgism](/wiki/georgism/)). Rising land values represent an [unearned increment](/wiki/unearned-increment/) — a transfer of wealth to ownership rather than a reward for effort.
 
 George did not necessarily call for the abolition of private land tenure. His remedy — a [single tax](/wiki/single-tax/) on land values — is compatible with private possession of land so long as the community captures the rent. The equal-rights claim thus functions as a justification for rent capture rather than for collective land management per se. George states the principle in his own words in *Progress and Poverty*, Book VII, Chapter I ("Injustice of Private Property in Land"): "The equal right of all men to the use of land is as clear as their equal right to breathe the air—it is a right proclaimed by the fact of their existence. For we cannot suppose that some men have a right to be in this world and others no right." He continues, in the same chapter: "There is in nature no such thing as a fee simple in land. There is on earth no power which can rightfully make a grant of exclusive ownership in land." (Text verified against the Project Gutenberg edition, e-text #55308.)
 
 ## Spencer's Early Position and Reversal
 
-Herbert Spencer (1820–1903) is a pivotal figure in this tradition because his early writings appeared to endorse the equal right of all to land. Henry George devoted an entire book, *A Perplexed Philosopher* (1892), to documenting Spencer's earlier statements and critiquing his later reversal toward accommodating private land ownership. As the wiki's [Herbert Spencer](/wiki/herbert-spencer/) page notes, George "argued that Spencer's earlier writings supported the equal right of all to land, and devoted the book to challenging Spencer's later accommodation of private land ownership."
+Herbert Spencer (1820–1903) is a pivotal figure in this tradition because his early writings appeared to endorse the equal right of all to land. Henry George devoted an entire book, *A Perplexed Philosopher* (1892), to documenting Spencer's earlier statements and critiquing his later reversal toward accommodating private land ownership. George argued that [Spencer's](/wiki/herbert-spencer/) earlier writings supported the equal right of all to land, and used the book to challenge Spencer's later position.
 
 The Spencer episode matters for the land-as-commons tradition because it illustrates the intellectual pressure that private-property conventions exert on equal-rights principles: Spencer's shift from common rights to private accommodation is, in George's reading, a case study in how principled positions on land erode.
 

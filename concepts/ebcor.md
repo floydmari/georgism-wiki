@@ -4,7 +4,7 @@ category: concepts
 tags: [ebcor, georgism, land-value-tax, taxation, mason-gaffney, fiscal-theory, deadweight-loss]
 stub: false
 excerpt: "Excess Burdens Come Out of Rents — Gaffney's companion to ATCOR, arguing that the deadweight losses of distortionary taxes also fall on land rent, further expanding the LVT base when such taxes are abolished."
-last_reviewed: 2026-07-10
+last_reviewed: 2026-12-24
 ---
 
 ## The Claim
@@ -15,7 +15,7 @@ Gaffney argues the gains from removing excess burdens are larger than convention
 
 ## Relationship to ATCOR
 
-ATCOR, as stated on this wiki's [ATCOR page](/wiki/atcor/), holds that "any tax levied on labour, capital, trade, or production ultimately reduces wages and returns to capital down to their marginal (opportunity cost) level, and the difference shows up as a reduction in land rent." EBCOR adds a second layer: the deadweight loss itself — the output forgone because a tax discourages work, investment, or exchange — also depresses land rent, because land rent is the residual surplus after all productive activity.
+[ATCOR](/wiki/atcor/) holds that any tax levied on labour, capital, trade, or production ultimately reduces wages and returns to capital to their marginal (opportunity cost) level, and that the difference shows up as a reduction in land rent. EBCOR adds a second layer: the deadweight loss itself — the output forgone because a tax discourages work, investment, or exchange — also depresses land rent, because land rent is the residual surplus after all productive activity.
 
 Gaffney does distinguish the two explicitly, presenting them as separately named effects rather than a single argument: "Using the land tax to obviate other taxes raises the tax base via three effects: the ATCOR Effect (Element #11); the EBCOR Effect (Element #12); and fostering better allocation of land, the tax base, by the cash-drain effect on dilatory owners of derelict land."[1] Note that Gaffney's own label is "effect" or "concept," not "theorem" — EBCOR is a proposition within his Georgist framework, not an established result of mainstream public economics.
 
@@ -23,13 +23,13 @@ Gaffney does distinguish the two explicitly, presenting them as separately named
 
 If EBCOR holds alongside ATCOR, the case for [land value tax](/wiki/land-value-tax/) revenue sufficiency is strengthened beyond what ATCOR alone implies. The [deadweight loss](/wiki/deadweight-loss/) page notes that "estimates of this excess burden typically range from 20 to 50 cents per dollar of revenue." Under EBCOR, abolishing distortionary taxes would expand the land rent base not only by the revenue recovered (ATCOR) but also by the excess burden eliminated (EBCOR) — meaning the total rent base available for LVT is larger than conventional estimates suggest.
 
-This is consistent with the argument in Gaffney's ["The Hidden Taxable Capacity of Land"](/wiki/gaffney-hidden-taxable-capacity/) (2009), which argues that "conventional estimates drastically understate land's taxable capacity by omitting categories of rent and by ignoring how the tax base expands once distortionary taxes are removed." Gaffney invokes ATCOR to argue that removing distortionary taxes "causes land values — and thus the LVT base — to rise." EBCOR extends this mechanism to include the recovery of deadweight losses as well. Gaffney adds that the land value tax itself works in the opposite direction from distortionary taxes: "The land tax imposes a kind of 'negative excess burden', that is a positive push to use land better."[1]
+This is consistent with the argument in Gaffney's ["The Hidden Taxable Capacity of Land"](/wiki/gaffney-hidden-taxable-capacity/) (2009), which argues that conventional estimates understate land's taxable capacity because they omit categories of rent and overlook how the tax base expands once distortionary taxes are removed. Gaffney invokes ATCOR to argue that removing such taxes raises land rents, and with them the LVT base. EBCOR extends this mechanism to include the recovery of deadweight losses as well. Gaffney adds that the land value tax itself works in the opposite direction from distortionary taxes: "The land tax imposes a kind of 'negative excess burden', that is a positive push to use land better."[1]
 
 ## Assumptions
 
 Gaffney states his simplifying premises openly: he models a tax jurisdiction as "an open economy" in which "arbitrage equalizes all after-tax rates of return on new investing, at levels determined in world capital markets," labour "is free to come and go," and product prices "are set in world markets" — and concludes, "Given those premises, all taxes are shifted to land, the only factor fixed in an otherwise open economy."[1] Whether those premises hold is precisely what critics of full tax shifting dispute. EBCOR, like ATCOR, depends on assumptions about:
 
-- **Market completeness and competitive conditions** — the ATCOR page notes these "may not hold in all real-world contexts"
+- **Market completeness and competitive conditions** — these may not hold in all real-world contexts (see [ATCOR](/wiki/atcor/))
 - **Land rent as a pure residual surplus** — the claim requires that land rent absorbs all net losses to the economy, not just tax revenue
 - **Medium-to-long-term adjustment** — Gaffney argues the mechanism operates over the medium-to-long term, not instantaneously; the campaigning author [Fred Harrison](/wiki/fred-harrison/) makes the same argument in his popular books
 

@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, speculative-vacancy, land-banking, housing, prosper-australia]
 stub: false
 excerpt: "Land or housing deliberately held empty in anticipation of capital gains rather than rented or developed — the visible symptom LVT targets. Covers the option-value theory of why owners wait, the measurement methods, the historical record, and the honest caveats."
-last_reviewed: 2026-10-16
+last_reviewed: 2026-12-24
 ---
 
 ## Definition
@@ -61,8 +61,10 @@ almost no tax — and improving the site *raises* the bill.
   that bites only after an official finding of vacancy or dereliction captures only what
   gets registered and collected: Ireland's 7 per cent Derelict Sites Levy covered 2,140
   registered sites at the end of 2024, against roughly 19,800 derelict dwellings in a
-  private count, and councils received under a tenth of what they levied that year (see
-  [Ireland](/wiki/ireland/)). Where a vacancy tax is administered through the ordinary tax
+  private count, and councils received under a tenth of what they levied that year. Its
+  separate 3 per cent annual tax on zoned, serviced residential land raised a 2026
+  liability of €121.4 million, of which €80 million was deferred, mostly because building
+  had started (see [Ireland](/wiki/ireland/)). Where a vacancy tax is administered through the ordinary tax
   system, measured effects are real but modest ([Ségu on France](/wiki/segu-vacancy-tax-france/),
   [Vancouver](/wiki/vancouver-empty-homes-tax/)).
 

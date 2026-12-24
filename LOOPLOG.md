@@ -6814,3 +6814,20 @@ documents. Wyoming page gains the enrolled 2024-2026 relief acts. A Taourirt cas
 land-speculation, labelled as a single-city study. Not obtained: official Florida, Oklahoma and
 Tennessee results, NBER 36108, the Hou paper, Crevoisier; no Irish Cabinet decision found.
 Ghost sync skipped: the key file is missing.
+
+## 2026-12-24 — Our own paraphrases found quoted as sources' words; a Montreal figure had been given to Toronto
+
+No new pages in the last 26 hours and no live markers, so the wave audited quotations. The Hong Kong
+page quoted the CIB-funded land value capture study for a sentence the study does not contain: it was
+our own caveat from the study's page. A scan for the same pattern, plus a check of Gaffney quotations
+against the held texts, led to corrections on ebcor (two invented Gaffney quotations), georgism
+(Andelson), davis-heathcote (Albouy et al.), lvt-destroys-its-own-tax-base (Mieszkowski),
+land-is-just-capital (Ryan-Collins et al.), mill-principles-land (George) and gaffney-water (a
+misworded fallacy). Those from Andelson, Albouy, Mieszkowski and Ryan-Collins were turned into
+paraphrase because they matched our summary wording; those four originals were not read. The study's
+page had also assigned Montreal REM's $512 million to Toronto's Scarborough extension ("about 14%");
+the study's own figure is 7.4% of REM's cost. Four newest research pages checked against their PDFs:
+quotations verbatim; the French report's null result in small municipalities and the PPP basis of an
+ADB dollar figure added. Ireland gains a Residential Zoned Land Tax section from Revenue's October
+2026 statistics. Chicago updated after the 23 December council vote. Ghost sync skipped: the key file
+is still missing, so the 21-23 December status of the live pages should be checked when it returns.

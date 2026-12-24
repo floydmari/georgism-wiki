@@ -5,7 +5,7 @@ subcategory: wiki-research-lvt
 tags: [research, india, property-tax, municipal-finance, assessment-administration, valuation-methods, mass-appraisal, gis, collection-efficiency]
 authors: [Liming Chen, Chinmaya Goyal]
 year: 2026
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-24
 source_url: https://www.adb.org/publications/property-tax-performance-evidence-india
 tier: important
 stub: false
@@ -25,7 +25,7 @@ The authors combine a questionnaire, site visits and interviews (p. 7). Regressi
 
 ### The Size of the Gap
 
-Per-capita collections differ by as much as 44 times between the best and worst cities; the sample average is ₹1,438 (pp. x, 8). The best performer, Pune, collects ₹5,104 ($250), nearly one-fourth of the OECD average of $947 (p. 8).
+Per-capita collections differ by as much as 44 times between the best and worst cities; the sample average is ₹1,438 (pp. x, 8). The best performer, Pune, collects ₹5,104, which the report converts to $250 at purchasing power parity, nearly one-fourth of the OECD average of $947 (p. 8). At market exchange rates the dollar figure would be much lower.
 
 ### Tax Base and Exemptions
 

@@ -7,7 +7,7 @@ authors:
 - Lola Josseran
 category: research
 excerpt: A 2026 institute report on French municipal rate rises from 2014 to 2024 finds that a higher taxe foncière lowers property prices, with roughly 62 to 96 per cent of the tax capitalised depending on the discount rate, but its tax base covers buildings as well as land.
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-24
 source_url: https://www.ipp.eu/en/publication/property-tax-and-the-property-market/
 stub: false
 subcategory: wiki-research-resources
@@ -47,7 +47,8 @@ Because there is no single national shock, they use several non-experimental des
 
 ## Findings
 
-- **Prices.** The headline elasticity of price per square metre to the tax rate is −0.09 (standard error 0.03, significant at 1 per cent; Table 2.1, p. 42). A 1 per cent rise in the rate goes with about a 0.09 per cent fall in price. Across specifications it ranges from about −0.07 to −0.11.
+- **Prices.** The headline elasticity of price per square metre to the tax rate is −0.09 (standard error 0.03, significant at 1 per cent; Table 2.1, p. 42). A 1 per cent rise in the rate goes with about a 0.09 per cent fall in price. Across the specifications in that table it ranges from −0.07 to −0.11.
+- **By municipality size.** The effect appears only in municipalities above 10,000 inhabitants, which hold about two-thirds of the population: −0.08 for 2014–2024 (significant at 10 per cent) and −0.10 for 2014–2022 (significant at 5 per cent). In smaller municipalities the estimates are 0.01 and 0.03, not distinguishable from zero (Table 2.3, p. 43). The authors suggest thinner transaction samples and less market tension there as possible reasons.
 - **Capitalisation share.** Converting the elasticity into a share of the present value of the extra tax gives 62–64 per cent of full capitalisation at a 2 per cent discount rate and 93–96 per cent at 3 per cent (Table 2.6, p. 56). The conclusion summarises this as more than 50 per cent.
 - **Construction.** Coefficients of −0.01 to −0.03 with standard errors of 0.07–0.09 are not significant (Table 3.1, p. 70). The authors find no sizeable effect and suggest tight markets, non-tax constraints such as zoning and permit delays, and a short horizon as explanations (pp. 73, 75–76).
 - **Paris.** The 2023 rise coincided with an interest-rate shock, and the authors conclude that it does not identify a credible effect (p. 75).
@@ -63,7 +64,7 @@ Its null result on construction is also consistent with the Georgist expectation
 - **No land-versus-building finding.** The base combines buildings and land, and the report does not separate them. It tests a general property tax, not a land value tax, and carries no land-value-tax content. A tax that falls on buildings can reduce construction, which is the distinction the Georgist case relies on, so the construction null for this tax is not evidence about a land-only tax.
 - **Price channel only.** The report measures purchase prices, not rents; for rent pass-through see [Löffler & Siegloch](/wiki/loffler-siegloch-german-pass-through/) and [Ding, Hou & Zhang](/wiki/ding-hou-zhang-philadelphia-property-tax-incidence/), which study rents under building-inclusive taxes.
 - **Discount-rate sensitivity.** The capitalisation share ranges from about 62 to 96 per cent depending on the assumed rate, and the report gives no preferred value.
-- **Fragile identification.** Estimates rest on many small recurrent rate changes, and the effect is concentrated in municipalities above 10,000 inhabitants (Table 2.3, pp. 43–44).
+- **Fragile identification.** Estimates rest on many small recurrent rate changes, and no price effect is detected in municipalities below 10,000 inhabitants.
 - **Not journal peer review.** Grade B: a commissioned institute report presented as the authors' own findings.
 
 ## See Also

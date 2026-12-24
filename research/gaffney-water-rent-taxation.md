@@ -6,7 +6,7 @@ excerpt: 'Gaffney''s career-spanning case for treating water like land: an empir
   1961 case study of a California river system misallocated by water law, and a 1992
   systematic proposal to tax water withdrawals the way land rent is taxed — extended
   with five later Gaffney pieces (1962-1997) on doctrine.'
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-24
 source_url: https://masongaffney.org/publications/H3-DiseconomiesInherentinWesternWaterLaws21.CV.CV.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -387,12 +387,12 @@ economies under one uniform incentive.
    genuinely win-win, since sold permits retroactively validate what he
    frames as an original private seizure of public domain, subsidies
    attached.
-5. **"Only net consumptive use is a social cost."** Using an entropy
+5. **"[O]nly consumptive use is a social cost."** Using an entropy
    framing, Gaffney argues that elevation and quality losses are real social
    costs even where water is technically "returned" to a stream — a point
    with a formal water-specific content (loss of hydropower/gravity-delivery
-   potential) not analogous to anything already on the wiki's land or
-   mineral rent-taxation pages.
+   potential) without a direct analogue in land or mineral rent
+   taxation.
 6. **"Common rights must spell tragedy."** Gaffney separates the empirical
    fact of aquifer overdraft from the standard "tragedy of the commons"
    causal story, arguing that asserting a common right need not mean open,

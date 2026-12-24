@@ -4,7 +4,7 @@ category: problems
 claim_type: problem
 tags: [outcomes, capitalization, infrastructure, transit, land-value-capture]
 stub: false
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-24
 evidence_strength: "Strong (large, consistent empirical literature)"
 supported_by: [gibbons-machin-rail-access, mohammad-rail-meta-analysis, oates-1969-capitalization, albouy-what-are-cities-worth, arnott-stiglitz-henry-george-theorem, he-sun-metro-housing-premiums, gibbons-machin-school-premiums, hilber-capitalization-synthesis, medda-modelewska-warsaw-metro]
 excerpt: "Transit lines, parks, and public services raise the value of nearby land — the empirical foundation for the Henry George Theorem and land value capture."
@@ -59,9 +59,9 @@ suggesting anticipated, not just built, transit access capitalizes into price.
 
 On the practitioner side, the [University of Toronto's CIB-commissioned Land
 Value Capture Study](/wiki/cib-land-value-capture-study/) (Siemiatycki, Fagan &
-Arku 2023) surveys Canadian and international cases (Scarborough, Capstan
-Station, Crossrail, Hong Kong) where transit investment measurably raised nearby
-land values and an LVC instrument recovered part of the gain — while candidly
+Arku 2023) surveys Canadian and international cases (Montreal's REM, Capstan
+Station, Crossrail, Hong Kong) in which an LVC instrument funded part of a transit
+project. It reports funding outcomes rather than measuring land-value uplift, while
 documenting the administrative complexity and modest yields of real-world
 mechanisms, a useful design caution alongside this page's econometric evidence.
 

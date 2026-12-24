@@ -5,7 +5,7 @@ tags: [objections, land-capital-distinction, john-bates-clark, neoclassical-econ
 stub: false
 status: "Addressed on the economics — the enumerated differences (fixed supply, non-reproducibility, permanence, immobility) are accepted across the ideological spectrum and do the real analytic work; the historical question of why land was reclassified remains genuinely contested"
 excerpt: "The claim, traced to John Bates Clark's 1899 marginal-productivity theory, that land has no economically meaningful distinction from capital — so singling land out for taxation is arbitrary. The steelman, the responses, and the contested history."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-24
 ---
 
 ## The Objection
@@ -84,10 +84,10 @@ Clark exegesis:
 2. **Land has no cost of production; capital does.** Josh Ryan-Collins,
    Toby Lloyd, and Laurie Macfarlane's [*Rethinking the Economics of Land
    and Housing*](/wiki/rethinking-economics-land-housing/) lays out the
-   classical trichotomy's distinguishing features in detail: land "cannot
-   be produced, reproduced, used up, or depreciated," is immobile
-   ("fixed within politically defined jurisdictions" while "capital
-   'turns over,' changing form and location"), and rising land rents do not
+   classical trichotomy's distinguishing features in detail: land
+   cannot be produced or used up and does not depreciate; it is immobile, fixed
+   within a political jurisdiction, while capital turns over and changes form and
+   location; and rising land rents do not
    call forth more supply the way rising prices call forth more capital
    investment — "high land prices and rents eat into and reduce the return
    to capital" rather than expanding it.[5] Their summary: "Land is not

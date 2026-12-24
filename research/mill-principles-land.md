@@ -9,7 +9,7 @@ tier: Core
 source_url: https://www.econlib.org/library/Mill/mlP.html
 stub: false
 excerpt: "Mill's Book V land-taxation chapters argue that the future unearned increase of rent may justly be taxed without disturbing existing purchases — a direct forerunner of Georgism that stops well short of it."
-last_reviewed: 2026-10-20
+last_reviewed: 2026-12-24
 supports_outcomes: []
 ---
 
@@ -80,9 +80,8 @@ Mill's tax proposal was narrower than the ethical argument might suggest, and th
 narrowing was deliberate. He proposed that the state tax only the **future** increase in
 rent — value accruing *after* a fixed point going forward — and explicitly declined to
 touch the *existing* level of rent or disturb purchases already made on the strength of it.
-As already documented on this wiki's unearned-increment narrative page, Mill's proposal was
-"deliberately prospective — capturing only *future* increments, so that no existing
-purchase would be disturbed."[4] This design answers the "purchaser problem": a buyer who
+Mill's proposal was thus deliberately prospective: it would capture only *future*
+increments, so that no existing purchase would be disturbed.[4] This design answers the "purchaser problem": a buyer who
 paid full market price for land already capitalizes expected future rent into that price,
 so taxing the *existing* rent stream retroactively would tax the buyer for a gain the buyer
 never received. Mill's prospective-only rule was his solution to that problem — tax only
@@ -139,12 +138,11 @@ abolishing slavery in the British West Indies, [to] $100,000,000… paid the sla
 the same chapter George names Mill's design directly: this compensation idea, he writes, "led John Stuart Mill, although clearly perceiving the essential injustice of private property in land, to advocate, not a full resumption of the land, but only a resumption of accruing advantages in the future."[10]
 
 Whether Mill's narrower, prospective design or George's full-capture design is the more
-defensible policy is a normative question the wiki treats elsewhere — see the
+defensible policy is a normative question — see the
 [transition wealth shock objection](/wiki/lvt-transition-wealth-shock/) for the modern
 version of the purchaser problem Mill's design was built to solve, and George's own
-argument (as already documented on the
-[unearned-increment narrative page](/wiki/unearned-increment-narrative/)) that "purchase
-cannot launder a title that was never rightly private."[9] What is clear from the text
+argument (see the [unearned-increment narrative](/wiki/unearned-increment-narrative/))
+that buying land does not make rightful a private title that was never just.[9] What is clear from the text
 itself is that Mill's proposal was the more moderate of the two by design, not by
 accident: it was built specifically to avoid disturbing any existing purchase, a constraint
 George consciously abandoned.

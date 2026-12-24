@@ -4,7 +4,7 @@ category: places
 tags: [places, london, uk, land-value-capture, infrastructure, crossrail, jubilee-line]
 stub: false
 excerpt: "London is the UK's clearest case study in publicly created land value: major transit projects like the Jubilee Line Extension and Crossrail have generated tens of billions of pounds in largely uncaptured land value uplift."
-last_reviewed: 2026-12-23
+last_reviewed: 2026-12-24
 ---
 
 ## Overview
@@ -17,7 +17,7 @@ At the time of the 2017 report, Crossrail (the Elizabeth Line) was still under c
 
 On the funding side, a Business Rate Supplement on London's non-domestic property funded £4.1 billion of Crossrail through borrowing and direct payments.[5] Developer contributions, through Section 106 obligations and the Mayoral Community Infrastructure Levy, had a £600 million target for March 2019 that receipts exceeded by £126 million; by September 2022 just under £1.25 billion had been received from those sources.[6] The funding package agreed in December 2020 totalled £18.8 billion, excluding new trains and the depot.[7] These charges are levied on rateable property value and new development, not on land value uplift as such.
 
-Looking forward, the same study estimated that a sample of eight prospective TfL projects — including Crossrail 2 and the Bakerloo Line extension, with a combined capital cost of roughly £36 billion — could generate around £87 billion in land value uplift, only a fraction of which existing UK tax and planning instruments (business rates, Stamp Duty Land Tax, the Community Infrastructure Levy) are designed to capture.[1]
+Looking forward, the 2017 Transport for London report estimated that a sample of eight prospective TfL projects — including Crossrail 2 and the Bakerloo Line extension, with a combined capital cost of roughly £36 billion — could generate around £87 billion in land value uplift, only a fraction of which existing UK tax and planning instruments (business rates, Stamp Duty Land Tax, the Community Infrastructure Levy) are designed to capture.[1]
 
 ## An Illustrative Account
 
