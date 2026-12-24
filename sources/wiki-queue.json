@@ -209,16 +209,6 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-23T12:06:36.589477+00:00",
       "reported": false
-    },
-    {
-      "url": "https://blog.landeconomics.org/p/our-best-articles-from-2026",
-      "title": "Our Best Articles from 2026",
-      "source": "internet-scan",
-      "reason": "rss (progressandpoverty.substack.com, keyword: strong keyword)",
-      "context": "The Center for Land Economics has come a long way in just two short years, as detailed in our formal two-year retrospective report, but just as important are all the ideas we&#8217;ve shared on this blog.",
-      "author": "research-scanner",
-      "queued_at": "2026-12-24T11:01:05.312885+00:00",
-      "reported": false
     }
   ],
   "consumed": [
@@ -7397,5 +7387,5 @@
   ],
   "last_updated": "2026-12-24T11:01:31Z",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 22
+  "total": 21
 }
