@@ -178,7 +178,8 @@ suspended solids and 48% of phosphorous loading (Bauman et al. 1980, cited
 via Falk 1985). His illustrative case is Milwaukee, which lost 20% of its
 population after 1960 even as its suburban counties grew and its own core
 decayed — "a fourth of Milwaukee should be renewed forthwith, obviating much
-of the random lateral expansion onto new land upstream of it," a compact-city
+of the random lateral expansion onto new land whose runoff now causes so much
+grief," a compact-city
 argument for pollution control rather than aesthetics or transit efficiency,
 citing his own 1970 work.[1] The essay closes on Milwaukee's Depression-era
 socialist mayor Daniel Hoan as a model of civic will: "Dan Hoan had fun

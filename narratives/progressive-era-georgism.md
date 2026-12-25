@@ -14,8 +14,9 @@ In the opening chapter of his essay in *The Corruption of Economics* (1994),
 helped run the USA for 17 years (1902–19) working through both major political
 parties," and that the single-tax movement's influence on the Progressive Era —
 direct democracy (the initiative and referendum), the federal income tax, and
-municipal reform — has been "a great dereliction of American historians" to
-neglect.[1] Gaffney cites Warren Worth Bailey, a single-tax Congressman from
+municipal reform — is something historians have wrongly passed over: "One of the
+great derelictions of American historians is to have neglected the single-tax
+movement, 1901-24."[1] Gaffney cites Warren Worth Bailey, a single-tax Congressman from
 Pennsylvania, as having drafted the first permanent federal income tax law (the
 [Revenue Act of 1916](/wiki/revenue-act-of-1916/)) with Georgist goals, exempting most wage income; and William
 S. U'Ren, whom he credits as "father of the initiative and referendum," for
@@ -57,7 +58,7 @@ Gaffney's stronger "ran the USA" framing.
    · [wiki book summary](/wiki/gaffney-harrison-corruption-of-economics/) ·
    [wiki research summary](/wiki/gaffney-neoclassical-stratagem/) — used for the
    "helped run the USA for 17 years" claim, the Bailey/Revenue Act of 1916 and
-   U'Ren/direct-democracy examples, and the "great dereliction of American
+   U'Ren/direct-democracy examples, and the "great derelictions of American
    historians" quotation.
 2. Eric F. Goldman, *Rendezvous with Destiny: A History of Modern American
    Reform*, Knopf, 1956, as cited in Gaffney (1994), Ch. 1 — used for the

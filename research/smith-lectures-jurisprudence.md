@@ -158,8 +158,8 @@ support would be a misreading.
 The lectures are the workshop draft of Book V. Cannan's own footnotes cross-reference the
 matching *Wealth of Nations* passages at nearly every step — e.g. the difficulty of taxing
 stock (LJ p. 239 → WoN Bk V, ch. ii, pt. ii, art. 2), the England-only land tax and its
-under-assessment (LJ p. 240 → WoN Bk V, ch. ii, pt. 2, art. 2, "scarce rated at the
-fiftieth part of its annual value"), and the fixed-vs-variable land tax (LJ p. 244 → WoN
+under-assessment (LJ p. 240 → WoN Bk V, ch. ii, pt. 2, art. 2, where most English
+lands "are not rated to the land tax at half their actual value"), and the fixed-vs-variable land tax (LJ p. 244 → WoN
 Bk V, ch. ii, pt. ii, art. i, p. 418).
 
 The through-line is direct:

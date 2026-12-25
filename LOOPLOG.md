@@ -6831,3 +6831,20 @@ quotations verbatim; the French report's null result in small municipalities and
 ADB dollar figure added. Ireland gains a Residential Zoned Land Tax section from Revenue's October
 2026 statistics. Chicago updated after the 23 December council vote. Ghost sync skipped: the key file
 is still missing, so the 21-23 December status of the live pages should be checked when it returns.
+
+## 2026-12-25 — Quotation audit against public-domain originals: a sentence Paine did not write
+
+No new pages in the last 26 hours and no live markers. Quotations were scanned against held texts plus
+the originals of Social Problems, Protection or Free Trade, A Perplexed Philosopher, The Science of
+Political Economy, Our Land and Land Policy, Smith's Lectures, The Menace of Privilege, James Mill's
+Elements (3rd ed.), and Gaffney's Stratagem and WP096. Corrected: a closing sentence given to Paine on
+two pages, attributed there through Barnes, which is not in Agrarian Justice (Barnes's book itself was
+not checked); Churchill's "mother of monopoly" line, missing "which exists", on three pages, and his
+"Roads are made" passage, silently shortened, on one; George on single-tax, social-problems, the 1886
+election and the rising-land-costs subtitle; Smith on smith-lectures (a figure about stock had been
+used for land) and land-monopoly; Gaffney on nonpoint-pollution (two sentences spliced),
+alaska-oil-leasing, progressive-era-georgism and corruption-of-economics. Checked and left alone:
+"helped run the USA for 17 years" and Seligman's "Mr. H.G.", both accurate to the source cited.
+Limits: the scan flags near-matches, so it cannot test quotations from books not held (Barker,
+Andelson, Bryson, Barnes, Noyes, Burgess). Chicago's O2026-0030781 is still in committee. This wave
+corrected claims and added no new evidence to the claim lanes. Ghost sync skipped: key file missing.

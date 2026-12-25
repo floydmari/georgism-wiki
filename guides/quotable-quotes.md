@@ -48,7 +48,7 @@ And Smith on the landlord's unearned take:
 ## The land-monopoly line
 
 **Winston Churchill** — the most quotable attack on land monopoly, from his 1909 People's Budget speeches:
-> "Land monopoly is not the only monopoly, but it is by far the greatest of monopolies — it is a perpetual monopoly, and it is the mother of all other forms of monopoly."
+> "[L]and monopoly is not the only monopoly which exists, but it is by far the greatest of monopolies — it is a perpetual monopoly, and it is the mother of all other forms of monopoly."
 > → [Winston Churchill](/wiki/winston-churchill/) · [The People's Budget (1909)](/wiki/1909-peoples-budget/)
 
 And Churchill on how the increment is captured:

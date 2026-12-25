@@ -85,7 +85,7 @@ Seligman used Clark's capital theory to argue that taxing land drives capital ou
 Plehn referred to unearned increments of land value as "capital gains" and argued they should be exempt from income taxation. King argued land value rises are part of the return to capital.
 
 ### 9. Pareto Optimality as Status Quo Entrenchment (Edgeworth/Pareto)
-Edgeworth's "Pareto Optimality" concept "firms up and freezes existing entitlements to property, whatever their origins." Gaffney: "The operational part, of course, is what you do first: firm up and freeze existing entitlements. The rest is mostly moonshine" (Ch. 6).
+On Gaffney's account, the policy implication of Edgeworth's "Pareto Optimality" is that "all existing entitlements to property, whatever their origins, should be firmed up and frozen." Gaffney: "The operational part, of course, is what you do first: firm up and freeze existing entitlements. The rest is mostly moonshine" (Ch. 6).
 
 ### 10. Indifference Curves and Ordinal Welfare (Pareto/Edgeworth)
 Pareto's indifference curve technique makes "it technically more difficult to explain and perceive simple points, thus excluding more people from understanding" (Ch. 7). The shift from cardinal to ordinal rankings eliminates interpersonal welfare comparisons and makes land rent as taxable surplus harder to express.

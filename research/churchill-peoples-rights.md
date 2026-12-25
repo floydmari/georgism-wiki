@@ -58,14 +58,15 @@ land is a **monopoly good** whose value rises through the action of the surround
 rather than the owner, which is why he treats it as a legitimate and distinctive tax base —
 this is Churchill's argument, not a demonstrated economic finding:
 
-- **Land monopoly as the "mother" of monopoly.** In the Edinburgh speech he argued: "Land monopoly is not the only monopoly, but it is by far the greatest of monopolies — it is a perpetual monopoly, and it is the mother of all other forms of monopoly."[2] The claim that
+- **Land monopoly as the "mother" of monopoly.** In the Edinburgh speech he argued: "[L]and monopoly is not the only monopoly which exists, but it is by far the greatest of monopolies — it is a perpetual monopoly, and it is the mother of all other forms of monopoly."[2] The claim that
   land monopoly generates other monopolies is asserted, not argued from evidence: in the
   surrounding text Churchill offers rhetorical amplification, not a supporting mechanism.
   (Verified verbatim against the Edinburgh 17 July 1909 speech transcription;[2] the near-identical
   passage in his House of Commons speech of 4 May 1909 is a separate delivery of the same
   campaign material.)
 - **The unearned-increment mechanism.** Churchill's fullest statement of the mechanism: "Roads
-  are made, streets are made, services are improved, electric light turns night into day, water
+  are made, streets are made, railway services are improved, electric light turns night into day,
+  electric trams glide swiftly to and fro, water
   is brought from reservoirs a hundred miles off in the mountains — and all the while the
   landlord sits still."[2] The sentence continues (paraphrased rather than quoted directly, to
   stay within the per-quotation word limit): none of those improvements is contributed by the

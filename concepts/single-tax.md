@@ -27,7 +27,7 @@ unionize?" — argued out a century before their modern form.
 
 On land redistribution specifically — the remedy closest in spirit to the single tax,
 since it also targets land ownership rather than labor or capital — he concluded it
-would help individual smallholders but leave the underlying problem untouched: it "would
+would help individual smallholders but leave the underlying problem untouched: it "will
 not reduce rent, and therefore cannot increase wages... [i]t may make the comfortable
 classes larger, but will not improve the condition of those in the lowest class"
 (*Progress and Poverty*, Book VI, Ch. I). On labor unions he conceded they genuinely

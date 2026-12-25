@@ -85,7 +85,9 @@ Barnes insists his proposal requires "no new taxes" and is "purely market-based"
 
 > "My inspiration was that Monopoly itself had been invented by Quakers to demonstrate the ideas of nineteenth-century American economist Henry George. […]" — Peter Barnes, With Liberty and Dividends for All, Chapter 1. Barnes hoped a similar game — one in which markets respected nature and narrowed the rich-poor gap — could inspire a real-world economy to do the same, noting ruefully that Monopoly was later patented and promoted by Parker Brothers as a celebration rather than a critique of capitalism.
 
-> "There are two kinds of property. Firstly, natural property, or that which comes to us from the Creator of the universe—such as the earth, air, water. Secondly, artificial or acquired property—the invention of men. The latter kind of property must necessarily be distributed unequally, but the first kind rightfully belonged to everyone equally." — Thomas Paine, Agrarian Justice (quoted by Peter Barnes in With Liberty and Dividends for All, Chapter 1)
+> "There are two kinds of property. Firstly, natural property, or that which comes to us from the Creator of the universe,—such as the earth, air, water. Secondly, artificial or acquired property,—the invention of men. In the latter equality is impossible […]" — Thomas Paine, *Agrarian Justice*, the distinction Barnes takes up in Chapter 1
+
+Paine goes on to call equality of natural property "the subject of this little essay," and holds that everyone is born with "legitimate claims on a certain kind of property, or its equivalent." ([full text](/wiki/agrarian-justice/))
 
 > "Paine's genius was to invent a way to distribute income from shared ownership of natural property. He proposed a 'National Fund' to pay every man and woman fifteen pounds at age twenty-one and ten pounds a year after age fifty-five. […]" — Peter Barnes, With Liberty and Dividends for All, Chapter 1. The fund's revenue, Barnes notes, would come from ground rent paid by landowners — and Paine showed mathematically how it could work.
 

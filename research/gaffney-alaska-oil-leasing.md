@@ -115,7 +115,7 @@ mechanism Gaffney would elaborate in later working papers.[1][3]
 ## The Ad Valorem Charge: Gaffney's Central Design Proposal
 
 The report's most substantive policy contribution is the **ad valorem charge (AVC)**
-— a rental "specified as a percentage of the appraised value of the unproduced
+— a rental set as "a specified percentage of the appraised value of the unproduced
 minerals in the ground," which Gaffney says "closely resembles the ad valorem
 property tax in its impact and administration."[1] He positions it against the
 leasing system's other elements on one key distinction: the AVC is assessed **ex
