@@ -209,6 +209,16 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-23T12:06:36.589477+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.25110/rcjs.v29i2.2026-12984",
+      "title": "Georgismo constitucional sem George? Captura distribu\u00edda da renda fundi\u00e1ria no sistema tribut\u00e1rio e urban\u00edstico brasileiro",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed Brazilian law-journal paper (Revista de Ci\u00eancias Jur\u00eddicas e Sociais da UNIPAR 29(2):511-539, published 21 December 2026; in Portuguese, with an English abstract). Asks to what extent Brazilian law incorporates, by its own institutional routes, the Georgist idea of public appropriation of land rent (renda fundi\u00e1ria), without presupposing historical affiliation with Henry George; combines doctrinal legal analysis, functional description, conceptual comparison and illustrative judicial precedents; proposes the analytical category of distributed land-rent capture, covering direct and indirect capture mechanisms, regulatory incentives and peripheral taxation; finds that differences in legal regimes, timing, fiscal powers and valuation methods preclude a unitary system, and that the 2023-2026 reforms did not eliminate the four forms of fragmentation. Authors: Joedson de Souza Delgado (Universidade de Bras\u00edlia), Aline Roberta Halik (Universidade Federal de Santa Catarina). Targets: concepts/land-value-capture, places/sao-paulo (the wiki Brazil coverage; cf. lincoln-institute-latam-property-tax-book).",
+      "context": "Georgismo Constitucional sem George? Captura Distribu\u00edda da Renda Fundi\u00e1ria no Sistema Tribut\u00e1rio e Urban\u00edstico Brasileiro - Joedson de Souza Delgado (Universidade de Bras\u00edlia) and Aline Roberta Halik (Universidade Federal de Santa Catarina). Revista de Ci\u00eancias Jur\u00eddicas e Sociais da UNIPAR 29(2):511-539, published 21 December 2026, in Portuguese with an English abstract. DOI verified resolving to the journal OJS landing page (HTTP 200, browser UA) on 2026-12-26; citation metadata verified from the landing page (ISSN 1982-1107, citation_language pt). Verified absent from registry, consumed array, live queue, triaged buckets and wiki page content (Delgado/Halik/georgismo/renda-fundi\u00e1ria needles) on 2026-12-26. ",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-26T12:04:25.870774+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7385,7 +7395,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-24T11:01:31Z",
+  "last_updated": "2026-12-26T12:04:25.870774+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 21
+  "total": 22
 }
