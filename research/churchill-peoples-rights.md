@@ -5,7 +5,7 @@ category: research
 excerpt: Churchill's 1910 collection of Liberal campaign speeches makes the fullest
   popular case for taxing land monopoly and the unearned increment during the People's
   Budget fight — advocacy, not economics, but historically influential advocacy.
-last_reviewed: 2026-07-03
+last_reviewed: 2026-12-26
 source_url: https://archive.org/details/peoplesrights00chur
 stub: false
 subcategory: wiki-research-georgism
@@ -98,9 +98,7 @@ Two framing moves recur across the verified sources, both aimed at a mass
 electorate rather than an expert audience — these are observations about rhetorical strategy,
 not economics:
 
-1. **Land is categorically different from other property.** Churchill argued: "Land, which is a
-   necessity of human existence, which is the original source of all wealth, … which is strictly
-   limited in extent, which is fixed in geographical position — land, I say, differs from all
+1. **Land is categorically different from other property.** Churchill argued: "Land, which is a necessity of human existence, which is the original source of all wealth, which is strictly limited in extent, which is fixed in geographical position. Land, I say, differs from all
    other forms of property in these primary and fundamental conditions."[2] This distinction —
    fixed supply, fixed location, necessity — is the same fixed-supply property that underlies the
    modern [deadweight loss](/wiki/deadweight-loss/) case for land taxation, but Churchill's

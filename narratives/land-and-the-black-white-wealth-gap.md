@@ -8,7 +8,7 @@ narrative_type: historical
 supported_by: [capital-share-rise-is-land]
 related_people: [henry-george, christopher-england]
 related_places: []
-last_reviewed: 2026-07-12
+last_reviewed: 2026-12-26
 ---
 
 ## What This Page Is — And Is Not
@@ -307,7 +307,7 @@ account. (That account rests on the paper's abstract.)
     2020); premises and figures via "Black reparations and the racial wealth gap,"
     Brookings, 2020
     ([Brookings](https://www.brookings.edu/articles/black-reparations-and-the-racial-wealth-gap/)).
-    — used for the "public policy created… will require public policy to eliminate" thesis,
+    — used for the "public policy has created… it will require public policy to eliminate it" thesis,
     the $800,000 average-net-worth gap, and the 2.6%-of-wealth / 13%-of-population framing
     (D-claim; attributed frontier).
 11. Kelley L. Carter / interview, "William 'Sandy' Darity insists federal dollars are the

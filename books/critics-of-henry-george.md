@@ -7,7 +7,7 @@ year: 1979
 tier: important
 stub: false
 excerpt: "Edited by Robert V. Andelson, this 1979 centenary volume comprehensively surveys and evaluates the major critics of Henry George's Progress and Poverty, covering 19th and 20th century British, continental, and American critics from Marshall to Rothbard."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-26
 supports_outcomes: []
 ---
 
@@ -48,7 +48,7 @@ Andelson places George in a "long succession of political economists — includi
 
 ### The Single Tax Assessment
 
-Schumpeter is cited as assessing that the single tax "is not economically unsound, except that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down as nonsense" (Andelson 1979, p. 20). Schumpeter noted George was "a very orthodox economist" who was "thoroughly at home in scientific economics" up to and including Mill's treatise (Andelson 1979, p. 20).
+Schumpeter is cited as assessing that the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down to nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20). Schumpeter noted George was "a very orthodox economist" who was "thoroughly at home in scientific economics" up to and including Mill's treatise (Andelson 1979, p. 20).
 
 ## Policy Recommendations
 

@@ -6,7 +6,7 @@ url: https://www.iaao.org/
 founded: 1934
 stub: false
 excerpt: "The 1934-founded professional body that sets technical standards for property assessment and mass appraisal — the standards infrastructure Georgist sources cite when answering the 'land can't be assessed' objection."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 ---
 
 ## Overview
@@ -31,4 +31,4 @@ Because a [land value tax](/wiki/land-value-tax/) requires assessing land separa
 
 1. IAAO, "IAAO's Story" — [iaao.org/about/iaaos-story](https://www.iaao.org/about/iaaos-story/) — used for the founding year (1934), the 1959 renaming to "International," and current membership figures.
 2. IAAO, "Standard on Mass Appraisal of Real Property" — [PDF](https://www.iaao.org/wp-content/uploads/StandardOnMassAppraisal.pdf) — used for the existence and scope of IAAO's core mass-appraisal standard.
-3. IAAO, *Standard on Ratio Studies* (2013) and *Standard on Property Tax Policy* (revised 2020). [wiki summary](/wiki/iaao-standards/) — used for the COD/PRD/PRB metrics and the finding that the policy standard does not substantively address land/site-value taxation.
+3. IAAO, *Standard on Ratio Studies* (September 2026, replacing the 2013 edition) and *Standard on Property Tax Policy* (revised 2020). [wiki summary](/wiki/iaao-standards/) — used for the COD/PRD/PRB/VEI metrics and the finding that the policy standard does not substantively address land/site-value taxation.

@@ -8,7 +8,7 @@ evidence_strength: "Strong (independently replicated across US and European data
 supported_by: [rognlie-capital-share, knoll-schularick-steger-house-prices, bonnet-land-is-back, la-cava-housing-capital-share, furman-orszag-firm-rents, bakker-land-rents-tfp, kerspien-madsen-strulik-buildings-labor-share, rognlie-piketty-note, stiglitz-land-credit-inequality, davis-heathcote-us-land, gaffney-capital-gains-free-enterprise]
 challenged_by: [autor-superstar-firms, barkai-declining-shares]
 excerpt: "The much-discussed rise in capital's share of income is, on decomposition, overwhelmingly a rise in the value of land under housing — vindicating a core Georgist claim."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 ---
 
 > **At a glance** — When the modern rise in the capital share is decomposed, it is mostly rising housing — and therefore land — value rather than reproducible capital, a result independently replicated across US and European data.
@@ -81,7 +81,7 @@ for its honest limits.
 
 If inequality's capital dimension is really a **land** dimension, a tax on land values targets the actual driver — without the efficiency cost of taxing productive capital. This connects 21st-century inequality research directly to Henry George's 19th-century diagnosis in *[Progress and Poverty](/wiki/progress-and-poverty/)*.
 
-A further confirmation arrives from the factor-share side. [Kerspien, Madsen & Strulik (2025, *European Economic Review*)](/wiki/kerspien-madsen-strulik-buildings-labor-share/), using annual data for 16 advanced economies over two centuries, find the post-1980 decline in the labour share is driven "not by the overall quantity of capital, but by its changing composition" — above all the rising real price of **buildings** — reinforcing the reading that the shift away from labour is a real-estate phenomenon rather than an equipment one. (They frame the appreciating asset as "buildings" and leave the land-versus-structure split to the house-price literature, so the "buildings are land" step is supplied by Knoll et al., not by this paper.)
+A further confirmation arrives from the factor-share side. [Kerspien, Madsen & Strulik (2025, *European Economic Review*)](/wiki/kerspien-madsen-strulik-buildings-labor-share/), using annual data for 16 advanced economies over two centuries, find the post-1980 decline in the labour share is "not driven by the overall quantity of capital, but by its changing composition" — above all the rising real price of **buildings** — reinforcing the reading that the shift away from labour is a real-estate phenomenon rather than an equipment one. (They frame the appreciating asset as "buildings" and leave the land-versus-structure split to the house-price literature, so the "buildings are land" step is supplied by Knoll et al., not by this paper.)
 
 ## Strength of Evidence
 

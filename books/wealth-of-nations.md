@@ -6,7 +6,7 @@ excerpt: Adam Smith's 1776 founding text of modern economics — read here throu
   Georgist lens. Book V argues that ground-rents are 'a still more proper subject
   of taxation than the rent of houses' and 'owe their existence to the good government
   of the sovereign'; Book I calls the rent of land 'naturally.
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 pd_quotes: true
 source_url: https://www.gutenberg.org/ebooks/3300
 stub: false
@@ -115,7 +115,7 @@ Immediately before the tax-by-tax review that contains the ground-rents passage,
 3. **Convenience.** "Every tax ought to be levied at the time, or in the manner, in which it is most likely to be convenient for the contributor to pay it." Smith's own worked example is a land/house tax: "A tax upon the rent of land or of houses, payable at the same term at which such rents are usually paid, is levied at the time when it is most likely to be convenient for the contributor to pay."
 4. **Economy.** "Every tax ought to be so contrived, as both to take out and to keep out of the pockets of the people as little as possible, over and above what it brings into the public treasury of the state." Smith lists four ways a tax fails this maxim — costly collection, obstructing industry, penalties that ruin taxpayers, and the vexation of the tax-gatherer. (The [Glasgow lectures](/wiki/smith-lectures-jurisprudence/) already made the economy case for land specifically: the whole English land tax cost the government "above eight or ten thousand pounds" to collect, while customs and excise were "almost eaten up by the legions of officers" — Cannan 1896, pp. 240–241.)
 
-*(Georgist reading — interpretation, this wiki's editorial scoring, not Smith's:* a tax on ground-rents scores unusually well against Smith's own four maxims. **Equality** — it falls on revenue "enjoyed under the protection of the state," which is exactly the fund Smith's Book V argument says is created by that protection. **Certainty** — site value, once assessed, is fixed and visible; the owner cannot hide or remove the land. **Convenience** — Smith's own example of the well-timed tax is a tax on the rent of land or houses. **Economy** — because the tax cannot be shifted and land cannot flee or shrink, it obstructs no industry and carries near-zero [deadweight loss](/wiki/deadweight-loss/); assessment is its main cost. This scoring is the Georgist case, read back into Smith's framework; Smith himself applied the maxims to many taxes and reached no single-tax conclusion.)*
+*(Georgist reading — interpretation, this wiki's editorial scoring, not Smith's:* a tax on ground-rents scores unusually well against Smith's own four maxims. **Equality** — it falls on revenue that owners "enjoy under the protection of the state," which is exactly the fund Smith's Book V argument says is created by that protection. **Certainty** — site value, once assessed, is fixed and visible; the owner cannot hide or remove the land. **Convenience** — Smith's own example of the well-timed tax is a tax on the rent of land or houses. **Economy** — because the tax cannot be shifted and land cannot flee or shrink, it obstructs no industry and carries near-zero [deadweight loss](/wiki/deadweight-loss/); assessment is its main cost. This scoring is the Georgist case, read back into Smith's framework; Smith himself applied the maxims to many taxes and reached no single-tax conclusion.)*
 
 ## Honest limits
 
@@ -123,7 +123,7 @@ Reading Smith as a proto-Georgist requires care, and the following limits are ma
 
 - **Smith is not a Georgist and proposed no single tax.** He pre-dates George by a century and never suggested that land rent should be the *sole* source of public revenue. Book V of *The Wealth of Nations* is a survey of many taxes — on rent, profit, wages, capitation, consumable commodities — most of which Smith accepts as legitimate parts of a revenue system. His claim is that ground-rents "can best bear" a "peculiar" tax, i.e. that they are an especially *suitable* base, not that other taxes should be abolished. The leap from "peculiarly suitable" to "single tax on land" is George's.
 
-- **"Peculiar taxation" is a suitability argument, not confiscation of rent.** Smith proposes taxing ground-rents *more* than other funds; he does not propose collecting the whole of rent or nationalising it. George's "single tax" — Schumpeter called it "the nationalisation not of land but of the rent of land by a confiscatory tax" (Bryson 2011, p. 5) — goes well beyond anything Smith wrote.
+- **"Peculiar taxation" is a suitability argument, not confiscation of rent.** Smith proposes taxing ground-rents *more* than other funds; he does not propose collecting the whole of rent or nationalising it. George's "single tax" — Schumpeter called it the "nationalization not of land but of the rent of land by a confiscatory tax" (Bryson 2011, p. 5) — goes well beyond anything Smith wrote.
 
 - **A more benign view of landlords.** Where George treats the landlord's interest as antagonistic to labour's, Smith held that "the interest of the first of those three great orders … is strictly and inseparably connected with the general interest of the society" (Book I, Ch. XI). The "reap where they never sowed" and "monopolist" phrasings are real, but they sit inside a broadly sympathetic account of the landed order.
 

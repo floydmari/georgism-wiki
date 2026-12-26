@@ -4,7 +4,7 @@ category: places
 tags: [places, singapore, land-leasing, public-land, land-value-capture]
 stub: false
 excerpt: "Singapore's model of large-scale state land ownership and long-term leasing captures land value for public benefit — a quasi-Georgist system credited in its development success."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 ---
 
 ## Overview
@@ -26,7 +26,7 @@ As the [public land leasing](/wiki/public-land-leasing/) page details, the state
 
 ## The Road-Pricing Record: ALS to ERP
 
-Singapore's 1975 **Area Licensing Scheme (ALS)** was the world's first congestion-pricing scheme to be successfully implemented anywhere, and remains the largest single quasi-experimental effect in the road-pricing literature: morning-peak traffic entering the central Restricted Zone fell from about 32,500 vehicles to about 7,700 — roughly **76%** — almost immediately after the manual paper-licence charge began, with a large shift onto public transport.[3] The standard scholarly account (Phang & Toh, 2004) is also the wiki's source for an honest counterweight to that headline: the ALS's flat, coarse charge did not eliminate congestion so much as displace it — "the problem of congestion had merely shifted in time and place" — which forced a 23-year cascade of corrective add-ons (the Weekend Car Scheme, the Off-Peak Car Scheme, the Road Pricing Scheme) before the manual licence was finally replaced in 1998 by **Electronic Road Pricing (ERP)**, an automated toll varying "by vehicle size, route taken, and time of the day."[3] ERP is the finely-differentiated, per-passage price that [William Vickrey](/wiki/william-vickrey/)'s congestion-pricing theory had long pointed toward, and its adoption is read as the fix for the ALS's "wrong price, wrong margin" problem.[3]
+Singapore's 1975 **Area Licensing Scheme (ALS)** was the world's first congestion-pricing scheme to be successfully implemented anywhere, and remains the largest single quasi-experimental effect in the road-pricing literature: morning-peak traffic entering the central Restricted Zone fell from about 32,500 vehicles to about 7,700 — roughly **76%** — almost immediately after the manual paper-licence charge began, with a large shift onto public transport.[3] The standard scholarly account (Phang & Toh, 2004) is also the wiki's source for an honest counterweight to that headline: the ALS's flat, coarse charge did not eliminate congestion so much as displace it — "the problem of congestion had merely shifted in time and place" — which forced a 23-year cascade of corrective add-ons (the Weekend Car Scheme, the Off-Peak Car Scheme, the Road Pricing Scheme) before the manual licence was finally replaced in 1998 by **Electronic Road Pricing (ERP)**, an automated toll "based on vehicle size, route taken, and time of the day."[3] ERP is the finely-differentiated, per-passage price that [William Vickrey](/wiki/william-vickrey/)'s congestion-pricing theory had long pointed toward, and its adoption is read as the fix for the ALS's "wrong price, wrong margin" problem.[3]
 
 ## Retail Space, REIT Landlords and the Fair Tenancy Framework
 

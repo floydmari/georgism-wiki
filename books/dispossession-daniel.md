@@ -7,7 +7,7 @@ year: 2013
 tier: supplementary
 stub: false
 excerpt: "Pete Daniel documents how USDA agencies systematically discriminated against African American farmers from 1940 to 1974, causing a 93% decline in black farmers through denied loans, exclusion from programs, and bureaucratic 'passive nullification' of civil rights laws."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-26
 supports_outcomes: []
 ---
 
@@ -15,7 +15,7 @@ supports_outcomes: []
 
 *Dispossession: Discrimination Against African American Farmers in the Age of Civil Rights* is a book by **Pete Daniel**, published by the University of North Carolina Press in 2013 (ISBN 978-1-4696-0201-1). Daniel is a historian who served as a curator at the Smithsonian Institution. The book was published with assistance from the Z. Smith Reynolds Fund (Daniel 2013, p. 8).
 
-Daniel's thesis is that between 1940 and 1974, the number of African American farmers fell from 681,790 to just 45,594 — a drop of 93 percent — driven not merely by structural shifts in agriculture but by systematic discrimination by USDA agencies (Daniel 2013, p. 1). He coins the term "passive nullification" to describe how USDA officials "pledged their support even as they purposefully undermined equal opportunity laws" (Daniel 2013, p. 23). The book examines three USDA agencies: the Agricultural Stabilization and Conservation Service (ASCS), the Federal Extension Service (FES), and the Farmers Home Administration (FmHA).
+Daniel's thesis is that between 1940 and 1974, the number of African American farmers fell from 681,790 to just 45,594 — a drop of 93 percent — driven not merely by structural shifts in agriculture but by systematic discrimination by USDA agencies (Daniel 2013, p. 1). He coins the term "passive nullification" to describe how USDA officials professed support while they "purposefully undermined equal opportunity laws" (Daniel 2013, p. 23). The book examines three USDA agencies: the Agricultural Stabilization and Conservation Service (ASCS), the Federal Extension Service (FES), and the Farmers Home Administration (FmHA).
 
 ## Core Findings
 
@@ -29,7 +29,7 @@ Daniel documents the vast scale of the USDA: in 1961, over 96,000 employees, som
 
 ### Passive Nullification
 
-Daniel's key concept is "passive nullification" — the practice of "pledging support even as they purposefully undermined equal opportunity laws" (Daniel 2013, p. 23). He documents that civil rights laws and Secretary Freeman's 1965 memorandum "only intensified the USDA's bureaucratic resolve to resist the concept of equal rights" (Daniel 2013, p. 23). By the 1970s, USDA leaders claimed "full compliance with equal opportunity laws even as they subverted programs to deny benefits to African Americans, Native Americans, Hispanics, and women" (Daniel 2013, p. 23).
+Daniel's key concept is "passive nullification" — the practice of professing support while officials "purposefully undermined equal opportunity laws" (Daniel 2013, p. 23). He documents that civil rights laws and Secretary Freeman's 1965 memorandum "only intensified the USDA's bureaucratic resolve to resist the concept of equal rights" (Daniel 2013, p. 23). By the 1970s, USDA leaders claimed "full compliance with equal opportunity laws even as they subverted programs to deny benefits to African Americans, Native Americans, Hispanics, and women" (Daniel 2013, p. 23).
 
 ### The 1965 Commission on Civil Rights Report
 

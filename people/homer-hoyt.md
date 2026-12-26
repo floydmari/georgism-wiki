@@ -6,7 +6,7 @@ excerpt: American land economist (1895–1984) whose 1933 dissertation One Hundr
   of Land Values in Chicago founded the empirical study of the land cycle; later FHA
   chief land economist and originator of the urban 'sector model,' whose FHA work
   also helped formalize racially discriminatory underwriting.
-last_reviewed: 2026-07-12
+last_reviewed: 2026-12-26
 stub: false
 tags:
 - people
@@ -61,7 +61,7 @@ era, the post-Fire rebuilding boom, the pre-1893 World's Fair boom, and the post
 Depression-era collapse) rather than smooth growth.[3] The book's peak-year list has now been
 confirmed directly against Hoyt's primary text: on p. 391 Hoyt writes that the subdivision boom
 "has occurred at the most hectic phase of all the five major real estate cycles in Chicago...
-In 1836, in 1856, in 1872, in 1890, and in 1925 the same story was repeated."[3] Important
+In 1836, in 1856, in 1872, in 1890, and in 1925 the same story was repeated with some variations."[3] Important
 caveat, also verified against the primary text: Hoyt does **not** claim these booms recur on a
 fixed period. On p. 417 he states outright that "there is no definite period of years between
 one boom and the next," noting that after 1890 the pattern broke and "thirty-five years elapsed

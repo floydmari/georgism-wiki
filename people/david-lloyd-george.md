@@ -6,7 +6,7 @@ stub: false
 born: 1863
 died: 1945
 excerpt: "Liberal Chancellor of the Exchequer who introduced the 1909 People's Budget's land value duties, defended them at Limehouse, and pursued a 1913-14 Land Campaign — the high-water mark of land taxation in British politics, later reversed."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 ---
 
 ## Overview
@@ -205,8 +205,7 @@ Murray documents that the Budget's rejection by the Unionist-dominated House of 
    the miner risks his life," "the halfpenny tax on unearned increment," "Who created that
    increment? Who made that golden swamp? Was it the landlord?… It was purely the combined
    efforts of all the people engaged in the trade and commerce of the Port of London," "the
-   ownership of land is not merely an enjoyment, it is a stewardship," and "the time will come
-   to reconsider the conditions under which the land is held in this country" (A-claims).
+   ownership of land is not merely an enjoyment, it is a stewardship," and "the time will come to reconsider the conditions under which land is held in this country" (A-claims).
    (Earlier drafts mis-rendered the risk contrast as "a doctor, a soldier, or a miner" and
    quoted a "who is going to maintain that the landlord has earned that increment" line not in
    the speech; both corrected against the transcript.) T2 quote-verification sweep, 2026-07-18:

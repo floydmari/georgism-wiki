@@ -6848,3 +6848,19 @@ alaska-oil-leasing, progressive-era-georgism and corruption-of-economics. Checke
 Limits: the scan flags near-matches, so it cannot test quotations from books not held (Barker,
 Andelson, Bryson, Barnes, Noyes, Burgess). Chicago's O2026-0030781 is still in committee. This wave
 corrected claims and added no new evidence to the claim lanes. Ghost sync skipped: key file missing.
+
+## 2026-12-26 — The assessors' accuracy standard had been replaced under our link; more misquotations corrected
+
+No new pages in the last 26 hours and no live markers. Quotations on problem, benefit and objection
+pages were compared with the web sources they cite, and quotations across all pages were compared with
+one another for differing versions of the same passage. Main finding: IAAO replaced its 2013 Standard
+on Ratio Studies in September 2026, at the same address. The general COD band for vacant land is now
+10.0-20.0 (was 5.0-25.0), a Vertical Equity Indicator is preferred, and the PRD is to be retired; the
+sentence we quoted on land-only studies is gone. Updated: iaao-standards, land-cannot-be-assessed,
+mass-appraisal-methods, gloudemans-lvt-assessment-feasibility and iaao. Quotations corrected to the
+original: Tubio & Reyes, Kerspien et al., Schumpeter (three pages), Hoyt (two), Churchill (two),
+Schumpeter on wealth-of-nations, Korinek & Vipra, Lloyd George, Smith. Corrected from the wiki's own fuller quotation, the
+original not re-read: Phang & Toh, Hefferan & Boyd, Darity & Mullen. Turned into
+paraphrase: Borio (our wording had been in quotation marks) and part of Daniel (two versions, book not
+held). Limits: about 70 sources refused requests, so quotations from them were not tested. Chicago's
+O2026-0030781 is still in committee. Ghost sync skipped: key file missing.

@@ -9,7 +9,7 @@ excerpt: 'The freshest official diagnosis of whether AI-firm profit is rent: fou
   models combine massive fixed compute costs with near-zero marginal cost, a near-monopoly
   compute supplier (Nvidia), and talent bottlenecks — a textbook setup for ''monopoly
   rents,'' the authors'' own phrase.'
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-26
 source_url: https://www.ineteconomics.org/uploads/papers/WP_228-Korinek-and-Vipra.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -107,9 +107,7 @@ The honest complication for the rent reading is that the paper's own snapshot of
 September 2024 — describes **fierce, ongoing competition, not a settled winner**. Fourteen
 companies had matched or exceeded the original GPT-4's capability within a year of its release;
 leading models were "clustered quite closely together" on the LMSYS benchmark (a 52% win
-probability for the top model against the second-ranked one); and "prices charged by the
-leading AI labs barely seem to allow them to cover their variable costs... the competition
-dynamics seem close to **Bertrand competition**" — the textbook zero-economic-profit
+probability for the top model against the second-ranked one); and "the prices charged by the leading AI labs barely allow them to cover their variable costs... the competition dynamics seem to be close to **Bertrand competition**" — the textbook zero-economic-profit
 outcome, the opposite of a rent.[1] The paper's own framing is conditional and forward-looking:
 it identifies the *economic forces that could* produce concentration and monopoly rents, and
 recommends *proactive* policy precisely because the authors think regulators moved too late

@@ -3,7 +3,7 @@ category: narratives
 excerpt: 'The justice narrative: existing land titles descend from enclosure, conquest,
   and dispossession, not production — so capturing land rent going forward is restitution
   without confiscation, advocates argue.'
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-26
 narrative_type: historical
 related_people:
 - henry-george
@@ -201,7 +201,7 @@ See: [How the Indians Lost Their Land (Banner)](/wiki/how-the-indians-lost-their
 
 ### Daniel: Twentieth-Century USDA Discrimination as Ongoing Dispossession
 
-Pete Daniel's *Dispossession* (2013) documents that dispossession is not safely historical. Between 1940 and 1974, African American farmers fell from 681,790 to 45,594 — a 93 percent decline (Daniel 2013, p. 1). Daniel coins the term "passive nullification" to describe how USDA officials "pledged their support even as they purposefully undermined equal opportunity laws" (Daniel 2013, p. 23).
+Pete Daniel's *Dispossession* (2013) documents that dispossession is not safely historical. Between 1940 and 1974, African American farmers fell from 681,790 to 45,594 — a 93 percent decline (Daniel 2013, p. 1). Daniel coins the term "passive nullification" to describe how USDA officials professed support while they "purposefully undermined equal opportunity laws" (Daniel 2013, p. 23).
 
 The 1965 Commission on Civil Rights report revealed that "blacks had no input in policy, had no representation on county agricultural committees, were refused loans and benefits, and suffered encompassing discrimination" (Daniel 2013, p. 23). The Pigford v. Glickman (1999) class-action lawsuit found the USDA guilty of widespread discrimination from 1981 onward, but Congress did not appropriate funds until 2010 — by which time "many of the litigants had lost their farms or died" (Daniel 2013, p. 26).
 

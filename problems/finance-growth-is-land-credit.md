@@ -10,7 +10,7 @@ evidence_strength: 'Strong for the composition claim (long-run cross-country dat
 excerpt: Over the past century the expansion of banking in advanced economies has
   been, above all, the expansion of mortgage lending — and the value that lending
   is secured against is overwhelmingly land, not buildings.
-last_reviewed: 2026-07-26
+last_reviewed: 2026-12-26
 stub: false
 supported_by:
 - great-mortgaging
@@ -113,8 +113,7 @@ If the financial sector's growth is mostly the financing of land, then two Georg
 claims gain empirical footing. First, the [18-year land cycle](/wiki/18-year-land-cycle/)
 and the [land-speculation-causes-cycles](/wiki/land-speculation-causes-cycles/) account
 are not a fringe story about property: the mainstream credit-cycle literature — including
-[Borio's BIS financial-cycle work](/wiki/borio-financial-cycle/), which finds the cycle
-"most parsimoniously described in terms of credit and property prices" — shows the
+[Borio's BIS financial-cycle work](/wiki/borio-financial-cycle/), which finds that credit and property prices together give the simplest adequate description of the cycle — shows the
 credit that fuels the cycle is overwhelmingly mortgage credit. Second, a
 [land value tax](/wiki/land-value-tax/) — by pulling the untaxed capital gain out of
 land — would shrink precisely the collateral value that the mortgage-credit machine

@@ -6,7 +6,7 @@ stub: false
 excerpt: "The political-economic philosophy, named for Henry George, holding that the value of land and natural resources is created by the community and therefore belongs to the public, while the fruits of individual labour and capital should be left untaxed with those who produce them."
 sources: [george-1879, andelson-2003]
 pd_quotes: true
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-26
 ---
 
 ## Definition
@@ -133,7 +133,7 @@ Robert V. Andelson's edited volume *Critics of Henry George* (1979) provides the
 
 Andelson documented what Tolstoy called the "conspiracy of silence": "people do not argue with the teaching of George, they simply do not know it" (Andelson 1979, p. 7). He argued that economic textbook writers dismissed George "with a few patronizing sentences" displaying "a lamentable absence of real acquaintance with his thought" (Andelson 1979, p. 19). Andelson placed George in a "long succession of political economists — including Adam Smith, Malthus, the two Mills, Ricardo, Chalmers, Sidgwick, and Marx — with no official training in the discipline," arguing that George's marginalization as an "amateur" was compounded by the professionalization of economics signaled by the founding of the American Economic Association in 1885 (Andelson 1979, p. 19).
 
-Schumpeter's assessment, highlighted by Andelson, provides an important non-Georgist verdict: the single tax "is not economically unsound, except that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down as nonsense" (Andelson 1979, p. 20).
+Schumpeter's assessment, highlighted by Andelson, provides an important non-Georgist verdict: the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down to nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20).
 
 ### Bryson: George's Rehabilitation as Economist
 
@@ -178,3 +178,4 @@ See: [Now the Synthesis (Noyes)](/wiki/now-the-synthesis/)
 6. Phillip J. Bryson, *The Economics of Henry George: History's Rehabilitation of America's Greatest Early Economist* (New York: Palgrave Macmillan, 2011) — used for the rehabilitation thesis, George's methodology, and distribution theory (C/D-claims). [Book page](/wiki/economics-of-henry-george/)
 7. Richard Noyes (ed.), *Now the Synthesis: Capitalism, Socialism and the New Social Contract* (London: Shepheard-Walwyn, 1991) — used for the post-Cold War synthesis framing, Tideman's constitutional argument, Francis M. Smith's planning gain analysis, and Richards's Green-Georgist connection (C/D-claims). [Book page](/wiki/now-the-synthesis/)
 8. Musa Kızıltepe (2026), "Georgist İdeoloji ve Ekonomi Politik: Kuram, Konum, Katkı, Kılgı" ["Georgist Ideology and Political Economy: Theory, Position, Contribution, Practice"], *Hacettepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi* 44(1), published 23 March 2026, DOI 10.17065/huniibf.1677079. [doi.org](https://doi.org/10.17065/huniibf.1677079) — full text not accessible at last review (2026-08-25); summary rests on the article's own abstract (Turkish; not independently translated in full). Used for the four-axis unified-framework characterization of the paper's argument (C-claim; abstract-level only).
+9. Joseph A. Schumpeter, *History of Economic Analysis* (New York: Oxford University Press, 1954), p. 865. [Excerpt transcription](https://cooperative-individualism.org/schumpeter-joseph_henry-george-1954.htm) — used for the wording of the single-tax assessment.
