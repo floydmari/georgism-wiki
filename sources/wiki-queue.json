@@ -219,6 +219,16 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-26T12:04:25.870774+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104416",
+      "title": "Market power in small business lending: A two-dimensional bunching approach",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW peer-reviewed Journal of Financial Economics article (published online 1 December 2026, issue dated January 2027). Studies market power in small business lending: whether government-funded loan guarantees and interest rate caps primarily benefit borrowers or lenders under imperfect competition, and how bank concentration conditions the effectiveness of these policy interventions in the small business loan market, identified with a two-dimensional bunching design. In the scanner broad economic-rent scope (credit-market monopoly rent; policy incidence under market power). Genre precedent: NBER w36126 deposit-market power (queued 12-15) and NBER w36108 interest rate caps + bank market power (queued 12-13). Authors: Natalie Cox, Ernest Liu, Daniel Morrison, Sergio A. Cristovao Nascimento. Targets: concepts/rent-seeking, concepts/rentier and the market-power research cluster (which covers product-market markups but no credit-market lending power).",
+      "context": "Market power in small business lending: A two-dimensional bunching approach - Natalie Cox, Ernest Liu, Daniel Morrison and Sergio A. Cristovao Nascimento. Journal of Financial Economics, published online 1 December 2026 (issue dated January 2027). DOI verified via the Crossref journal-article record (container Journal of Financial Economics, published 2027-01) on 2026-12-27. First surfaced in the 12-27 scan only (absent from every existing scan JSON this month). Verified absent from registry, consumed array, live queue, triaged buckets and wiki page content (Cox/Liu/Morrison/Cristovao/small-business-lending/bunching needles) on 2026-12-27. #progressdotorg history needle-checked on 2026-12-27 (520 messages, 0 hits). ",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-27T12:03:32.773903+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7395,7 +7405,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-26T12:04:25.870774+00:00",
+  "last_updated": "2026-12-27T12:03:32.773903+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 22
+  "total": 23
 }
