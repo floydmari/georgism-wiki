@@ -22,7 +22,7 @@ tags:
 - systematic-review
 stub: false
 excerpt: "A UKRI-funded review for Wales's finance-reform programme finds LVT's benefits 'plausible in theory but... highly contingent in practice' and proposes five valuation methods for future testing — an evidence review ahead of field trials, not a completed accuracy test."
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-27
 ---
 
 ## Overview
@@ -123,7 +123,7 @@ down:
   Nielsson–Wroblewski–Yding results.
 
 **Conclusion:** the paper "does not rule out LVT as a potential component of future
-Welsh tax reform," but stresses this is "not a standalone or transformative solution" and
+Welsh tax reform," but concludes that an LVT "should not be viewed as a standalone or transformative solution" and
 recommends further Wales-specific analysis, "clear policy objectives," and technical
 work on valuation before any reform proceeds.[1]
 

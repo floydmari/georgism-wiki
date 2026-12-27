@@ -6,7 +6,7 @@ excerpt: Gaffney's critique of the standard Pigouvian toolkit (effluent charges,
   surrogates, tradeable pollution rights) for diffuse 'nonpoint' pollution — runoff
   has no meterable point to tax — arguing the deeper cause is land-market failure
   (sprawl, absentee speculation, tax-distorted timing) and.
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-27
 source_url: https://masongaffney.org/publications/F7Nonpoint_Pollution.CV.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -144,7 +144,7 @@ write-off for decades; (2) most states' yield tax (as opposed to a property
 tax) removes any carrying cost during the "sterile downtime" between harvest
 and replanting, so idle cut-over land costs nothing to hold; (3) states that
 have cut the land-value component of the property tax on timber remove the
-one incentive that "pricks holders in the most compelling way to restock,"
+one incentive that he describes as "pricking holders in the most compelling way to restock,"
 while a land-value tax base is automatically zero on genuinely marginal
 land, so it cannot cause abandonment there; and (4) standing timber's
 value-added is largely unrecognized as taxable income (capital-asset

@@ -10,7 +10,7 @@ excerpt: 'Pricing the scarce right to emit — charging for use of the atmospher
   — measurably reduces emissions wherever it has been tried, at little cost to growth:
   British Columbia''s revenue-neutral carbon tax cut per-capita fuel use ~19% while
   GDP outpaced the rest of Canada; a meta-analysis of 80.'
-last_reviewed: 2026-07-13
+last_reviewed: 2026-12-27
 stub: false
 supported_by:
 - ecological-georgism
@@ -133,7 +133,7 @@ revenue-recycling design is what makes it politically durable.
 
 ### Barnes: The Sky Trust Proposal
 
-The journalist, entrepreneur and commons advocate Peter Barnes's sky trust proposal — a trust to manage the atmosphere on behalf of future generations, charging dumpers and paying dividends to citizens — is presented as the prototype for commons trusts in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006, Ch. 1). The sky trust design — cap carbon, auction permits, pay every citizen an equal dividend — applies the Georgist rent-capture principle to the atmospheric commons: charge for use of what nobody made, return the proceeds to all. Barnes frames the stakes starkly: "The question our generation faces is: will we change our economic system voluntarily, or let the atmosphere change it for us?" (Barnes 2006, Ch. 1).
+The journalist, entrepreneur and commons advocate Peter Barnes's sky trust proposal — a trust to manage the atmosphere on behalf of future generations, charging dumpers and paying dividends to citizens — is presented as the prototype for commons trusts in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006, Preface). The sky trust design — cap carbon, auction permits, pay every citizen an equal dividend — applies the Georgist rent-capture principle to the atmospheric commons: charge for use of what nobody made, return the proceeds to all. Barnes frames the stakes starkly: "The question our generation faces is: will we change our economic system voluntarily, or let the atmosphere change it for us?" (Barnes 2006, Ch. 1).
 
 The sky trust model connects directly to the carbon-pricing evidence on this page: the British Columbia carbon tax demonstrates that pricing emissions reduces them, while Barnes's design adds a dividend mechanism that he argues makes the charge politically durable and distributionally fair. The cap-and-dividend bills (2009–2024) based on Barnes's design never received a vote, as noted on the [ecological-rent narrative](/wiki/ecological-rent/) page — a measure of the idea's persistence and of its political ceiling to date.
 

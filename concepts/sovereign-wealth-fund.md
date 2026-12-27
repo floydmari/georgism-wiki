@@ -5,7 +5,7 @@ tags: [resource-rents, citizens-dividend, fund-mechanism, sovereign-wealth-fund]
 stub: false
 supports_outcomes: [resource-rent-capture-works]
 excerpt: "A state-owned investment fund capitalized from resource rents or other public revenues, used to convert depleting windfalls into perpetual income — exemplified by Norway's save-and-budget model and Alaska's dividend model."
-last_reviewed: 2026-07-05
+last_reviewed: 2026-12-27
 ---
 
 ## Definition
@@ -76,9 +76,9 @@ Sovereign wealth funds demonstrate several principles central to Georgist resour
 
 ### Barnes: Commons Trusts as Sovereign Wealth Mechanism
 
-The journalist and entrepreneur Peter Barnes's commons trust model in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006) functions as a form of sovereign wealth mechanism for common assets beyond mineral resources. Barnes proposes that commons trusts — "market-based legal entities with the power to limit use of scarce commons, charge rent, and pay dividends" (Barnes 2006, p. 2) — would manage assets such as the atmosphere, electromagnetic spectrum, and water on behalf of present and future generations. The trust model parallels sovereign wealth funds in its capitalization (from common-asset rents), investment logic, and distribution mechanism (per-capita dividends), but extends the concept from depleting mineral rents to renewable common-asset rents.
+The journalist and entrepreneur Peter Barnes's commons trust model in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006) functions as a form of sovereign wealth mechanism for common assets beyond mineral resources. Barnes proposes that commons trusts, able to limit the use of scarce commons, charge for it and pay dividends (Barnes 2006, Ch. 6–7), would manage assets such as the atmosphere, electromagnetic spectrum, and water on behalf of present and future generations. The trust model parallels sovereign wealth funds in its capitalization (from common-asset rents), investment logic, and distribution mechanism (per-capita dividends), but extends the concept from depleting mineral rents to renewable common-asset rents.
 
-Barnes explicitly references the Alaska Permanent Fund as a model for his commons trust design, arguing that "birthrights to common wealth" should be created as an extension of the Alaska dividend approach (Barnes 2006, Ch. 5–9). The Alaska model demonstrates that a sovereign wealth fund capitalized from resource rents and distributing per-capita dividends is politically durable and administratively workable; Barnes proposes replicating this mechanism for non-mineral common assets.
+Barnes explicitly references the Alaska Permanent Fund as a model for his commons trust design, writing that "Alaska's model can be extended to any state or nation, whether or not they have oil" and proposing an American Permanent Fund paying equal dividends (Barnes 2006, Ch. 7, p. 106). The Alaska model demonstrates that a sovereign wealth fund capitalized from resource rents and distributing per-capita dividends is politically durable and administratively workable; Barnes proposes replicating this mechanism for non-mineral common assets.
 
 The commons trust framework also addresses a gap in the sovereign wealth fund model noted above: while existing sovereign wealth funds (Alaska, Norway) are capitalized from depleting mineral-extraction rents, Barnes's commons trusts would be capitalized from the rent of renewable common assets (atmosphere, spectrum) that do not deplete. This makes the commons trust a potential mechanism for perpetual, non-depleting rent capture — closer to the Georgist ideal of land-rent capture than to the oil-rent funds that dominate the existing sovereign wealth fund landscape.
 

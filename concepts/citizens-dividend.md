@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, citizens-dividend, basic-income, land-rent, alaska]
 stub: false
 excerpt: "The distribution of collected land and resource rent equally to all citizens as a cash dividend — proposed by Henry George and exemplified by the Alaska Permanent Fund."
-last_reviewed: 2026-09-11
+last_reviewed: 2026-12-27
 ---
 
 ## Definition
@@ -37,7 +37,7 @@ The journalist and commons advocate Peter Barnes develops the citizen's dividend
 
 Barnes argues that "jobs alone won't sustain a large middle class in the future" and that universal dividends from co-owned wealth — not taxes or government transfers — are the solution (Barnes 2014, Preface). He identifies five categories of co-owned wealth: the atmosphere, electromagnetic spectrum, mineral resources, intellectual property commons, and financial infrastructure (Barnes 2014, Ch. 7, 9).
 
-In *Capitalism 3.0*, Barnes proposes that commons trusts distribute revenue as "per-capita dividends to all citizens" and "birthrights to common wealth" as an extension of the Alaska Permanent Fund model (Barnes 2006, Ch. 5–9). The Alaska model is presented as proof-of-concept that resource-rent dividends are administratively workable and politically durable — Barnes's reading of the Alaska record, not a tested finding.
+In *Capitalism 3.0*, Barnes proposes an American Permanent Fund, fed by the sale of pollution permits and other common-asset income, that would "pay equal yearly dividends to everyone" on the Alaska Permanent Fund model (Barnes 2006, Ch. 7, pp. 106–108). The Alaska model is presented as proof-of-concept that resource-rent dividends are administratively workable and politically durable — Barnes's reading of the Alaska record, not a tested finding.
 
 ### Paine as Predecessor
 

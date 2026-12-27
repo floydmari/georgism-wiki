@@ -3,7 +3,7 @@ authors:
 - OpenAI
 category: research
 excerpt: "OpenAI's own April 2026 policy document floats a citizen-facing 'Public Wealth Fund,' capital-based tax reform, and worker benefit-sharing for the AI transition — corporate advocacy, read for OpenAI's stated position, not as neutral analysis."
-last_reviewed: 2026-07-14
+last_reviewed: 2026-12-27
 source_url: https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -35,10 +35,10 @@ The document's economic proposals, in the order it presents them:
 
 - **Worker voice, "AI-first entrepreneurs," and "Right to AI."** Formal channels for workers to shape AI deployment in their own workplaces; microgrants and shared back-office support for AI-enabled small businesses; and treating baseline AI access as a literacy-level public good with free or low-cost access points.
 - **"Modernize the tax base."** AI may shift activity from labor income toward "corporate profits and capital gains," eroding the payroll-tax base funding Social Security, Medicaid, and SNAP. The remedy menu is explicitly plural and conditional: "increasing reliance on capital-based revenues — such as higher taxes on capital gains at the top, corporate income, or targeted measures on sustained AI-driven returns — and... exploring new approaches such as taxes related to automated labor," paired with "wage-linked incentives that encourage firms to retain, retrain, and invest in workers, similar to existing R&D-style credits." This is the closest the document comes to a "robot tax" — one hedged option among several, not a headline demand, and bundled with an incentive-preserving carrot.
-- **"Public Wealth Fund."** The proposal closest to a sovereign wealth fund: "a Public Wealth Fund that provides every citizen — including those not invested in financial markets — with a stake in AI-driven economic growth." "Policymakers and AI companies should work together to determine how best to seed the Fund," which "could invest in diversified, long-term assets" and whose "returns... could be distributed directly to citizens." No funding formula, target size, or governance structure is specified — markedly less concrete than Norway's or Alaska's funds, both capitalized by statutorily defined resource-rent shares.
+- **"Public Wealth Fund."** The proposal closest to a sovereign wealth fund: "a Public Wealth Fund that provides every citizen — including those not invested in financial markets — with a stake in AI-driven economic growth." "Policymakers and AI companies should work together to determine how to best seed the Fund," which "could invest in diversified, long-term assets" and whose "returns... could be distributed directly to citizens." No funding formula, target size, or governance structure is specified — markedly less concrete than Norway's or Alaska's funds, both capitalized by statutorily defined resource-rent shares.
 - **"Efficiency dividends."** Despite the name, not a government transfer: employers are urged to convert AI-driven cost savings into worker benefits (retirement matches, healthcare, four-day-workweek pilots, "benefits bonuses") — a firm-level mechanism, not rent capture.
 - **Adaptive safety nets, portable benefits, and care-economy pathways** — automatic-trigger unemployment/wage insurance keyed to real-time labor metrics, benefits decoupled from a single employer, and a proposed caregiving "family benefit."
-- **Accelerated grid buildout** via public-private partnerships to finance AI energy demand, with language about "sharing the upside with the public."
+- **Accelerated grid buildout** via public-private partnerships to finance AI energy demand, with the stated aim to "share the upside with the public."
 
 The document is candid about the risk it is responding to: "there is also a risk that the economic gains concentrate within a small number of firms like OpenAI... Workers using AI might well agree that it's increasing their productivity without believing they're seeing the benefits."
 

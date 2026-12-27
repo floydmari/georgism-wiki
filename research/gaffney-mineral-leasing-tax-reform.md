@@ -6,7 +6,7 @@ excerpt: 'Two Gaffney essays on how resource rent leaks away from the public pur
   through two different institutional channels: weak Canadian crown-land leasing design
   (eight named errors) and US federal income-tax loopholes specific to oil and gas
   (led by an 80%-of-cost leasehold-abandonment deduction.'
-last_reviewed: 2026-08-10
+last_reviewed: 2026-12-27
 source_url: https://masongaffney.org/publications/B4-ObjectivesofGovernmentPolicyinLeasingMineralLands.CV.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -208,8 +208,8 @@ recognized until sale.
 
 ### The Invisible Loopholes: Abandonment, Scouting, and Imputed Income
 
-Gaffney's most original contribution — explicitly framed as new, "neglected
-entirely" by "the reform literature so far as I know" — is a set of three
+Gaffney's most original contribution — explicitly framed as new; of the
+first he writes, "The reform literature neglects abandonments entirely, so far as I know" — is a set of three
 loopholes he calls invisible because they are embedded in institutional
 assumptions rather than a single identifiable statutory provision:
 

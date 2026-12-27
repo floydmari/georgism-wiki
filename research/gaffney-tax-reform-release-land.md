@@ -6,7 +6,7 @@ excerpt: Gaffney's RFF Forum paper recasting local governments as 'collective la
   practicing fiscal Mercantilism — a systematic taxonomy of exclusionary zoning, tax-base
   Balkanization, and regressive utility pricing — plus a formal algebraic model of
   how building taxes versus land taxes affect the.
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-27
 source_url: https://masongaffney.org/publications/E4-TaxReformtoReleaseLand.CV.pdf
 stub: false
 subcategory: wiki-research-urban
@@ -131,7 +131,7 @@ shown to be largely neutral on the *timing* margin (their marginal-incentive
 effect nets to zero under capitalization) but to accelerate ripening through
 a *wealth effect*: because ripening land is typically held by "strong
 hands" whose comparative advantage is bearing carrying costs financed
-mostly by interest, a cash-drain tax "builds a fire under sleeping owners" in
+mostly by interest, cash-drain land taxes "build a fire under sleeping owners" in
 a way that forgone interest on equity — "the dollar of forgone interest...
 speaks in a whisper" — does not.
 

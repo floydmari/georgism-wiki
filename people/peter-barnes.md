@@ -17,9 +17,9 @@ Peter Barnes (1942–) is an American journalist, entrepreneur, and author who h
 
 - **The "Sky Trust."** Barnes proposed a cap-and-dividend system for carbon emissions: auction carbon emission permits and return the revenue as equal per-capita dividends. This is a direct application of the Georgist principle that community-created resource rents should be returned to the community.
 
-- **Capitalism 1.0, 2.0, 3.0 framework.** Barnes frames economic history as: Capitalism 1.0 (the commons-dominant pre-industrial economy), Capitalism 2.0 (the current market-dominant system that devours the commons), and Capitalism 3.0 (a future system with a robust commons sector balancing market and government).
+- **Capitalism 1.0, 2.0, 3.0 framework.** Barnes divides economic history into Capitalism 1.0, or "shortage capitalism," in which demand exceeded supply and which he says "died around 1950"; Capitalism 2.0, or "surplus capitalism," the present system, in which corporations' problem is finding buyers; and Capitalism 3.0, a proposed system in which a commons sector balances the corporate one (Barnes 2006, pp. xiv, 23–24).
 
-- **Henry George connection.** Barnes identifies Henry George's *Progress and Poverty* as an intellectual predecessor, noting that George identified the monopoly board game's core insight: those who control land capture the wealth the community creates. Barnes extends this from land to all common assets.
+- **Henry George connection.** Barnes lists Henry George among his influences and, in *Capitalism 3.0*, summarizes *Progress and Poverty*'s answer to why poverty persists despite growth as "the appropriation of rent by landowners" (Barnes 2006, pp. xviii, 93–94). Barnes extends the idea of rent from land to all common assets.
 
 - **Universal dividends.** Barnes argues that every person has a birthright to a share of common wealth, drawing on the Alaska Permanent Fund as a working model. This connects to the Georgist "citizen's dividend" concept.
 

@@ -9,7 +9,7 @@ tier: important
 source_url: https://www.jstor.org/stable/3487330
 stub: false
 excerpt: "Foldvary's 1997 paper fuses Georgist land-speculation theory with Austrian capital-structure theory into a single ~18-year real-estate cycle model — and, on that model, predicted a major bust 'around 2008.'"
-last_reviewed: 2026-07-12
+last_reviewed: 2026-12-27
 bears_on_objections: [bubbles-cannot-be-identified-in-advance, government-can-tame-the-cycle]
 supports_outcomes: [lvt-dampens-land-speculation]
 ---
@@ -24,7 +24,7 @@ The paper's ambition is narrower and more theoretical than the "2008 prediction"
 
 ## The Core Argument
 
-Foldvary opens by surveying conventional macroeconomics and finding it wanting: he quotes Peter Hammond's line that "the modern view is that we have no acceptable economic theory of the basic cause of business cycles," and cites Will Lissner's assessment that decades of NBER research had produced "no satisfactory theory... empirically validated."[3] Real-business-cycle models fare no better in his account — he cites Barsky and Miron's finding that technologically-driven seasonal cycles "cast doubt on the plausibility of aggregate technological shocks in explaining business cycles."[3] Against this backdrop of admitted theoretical failure, Foldvary argues a **geo-Austrian synthesis** can do better because the two schools are complementary rather than competing: "The Austrian theory explains the financial side of the cycle and the role of capital goods. The geo-economic theory explains the real side... emphasizing the real-estate market and the role of speculation, which is tied to the financial side via the banking system."[4]
+Foldvary opens by surveying conventional macroeconomics and finding it wanting: he quotes Peter Hammond's line that "the modern view is that we have no acceptable economic theory of the basic cause of business cycles," and cites Will Lissner's assessment that decades of NBER research had produced "no satisfactory theory... empirically validated."[3] Real-business-cycle models fare no better in his account — he cites Barsky and Miron's finding that technologically-driven seasonal cycles cast "doubt on the plausibility of aggregate technological shocks in explaining business cycles."[3] Against this backdrop of admitted theoretical failure, Foldvary argues a **geo-Austrian synthesis** can do better because the two schools are complementary rather than competing: "The Austrian theory explains the financial side of the cycle and the role of capital goods. The geo-economic theory explains the real side... emphasizing the real-estate market and the role of speculation, which is tied to the financial side via the banking system."[4]
 
 **The Austrian half.** Following Hayek and Mises, Foldvary sets out the standard Austrian Business Cycle Theory mechanism: when a monetary authority expands credit beyond what savings warrant, interest rates fall below their "natural" rate, inducing overinvestment in higher-order (more roundabout) capital goods — construction chief among them. When the credit expansion stops and prices/interest rates rise, these investments are revealed as malinvestment, precipitating the bust.[5]
 

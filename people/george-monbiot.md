@@ -4,7 +4,7 @@ excerpt: 'Guardian columnist and environmental writer (Orwell Prize for Journali
   2022) who carries the land question to a mainstream UK audience: a 2013 column reviving
   Churchill''s case for land value taxation, editor of the Labour-commissioned land-reform
   report Land for the Many (2019), and the 2020.'
-last_reviewed: 2026-07-06
+last_reviewed: 2026-12-27
 stub: false
 tags:
 - people
@@ -28,7 +28,7 @@ carrying the land question in Britain: his January 2013 column endorsed
 shirker";[2] he edited **Land for the Many** (2019), the land-reform report
 commissioned by the UK Labour Party (co-authored with Laurie Macfarlane, Guy
 Shrubsole, Beth Stratford and others), whose proposals — replacing council tax
-with "a progressive property tax, payable by owners, not tenants," replacing
+with a progressive property tax, "payable by owners, not tenants," replacing
 business rates "with a land value tax, based on rental value," community land
 trusts, and land-market transparency — put land ownership on a major party's policy
 agenda;[3] and his 2020 Schumacher

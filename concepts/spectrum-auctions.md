@@ -3,7 +3,7 @@ category: concepts
 excerpt: Auctioning the right to use scarce radio spectrum — a finite, publicly-owned
   natural resource — so the public captures its scarcity rent instead of gifting it
   to incumbents.
-last_reviewed: 2026-07-06
+last_reviewed: 2026-12-27
 stub: false
 tags:
 - concepts
@@ -80,7 +80,7 @@ of spectrum licenses"; Disney's **$19 billion** 1995 acquisition of Capital
 Cities/ABC, on which Gaffney credits Warren Buffett with over $2 billion of
 "unearned increment"; and a specific secondary-market turnover statistic — from
 1985–94, 85% of cellular licenses changed hands, with the license itself
-"accounting for approximately 60% of the sale price."[5] He frames the pattern
+accounting for "approximately 60% of the sale price."[5] He frames the pattern
 through the same "strong hands" concentration lens the wiki's
 [Land Monopoly](/wiki/land-monopoly/) page documents for land: "[l]ike other
 untaxed natural resources, spectrum is being concentrated in a few strong

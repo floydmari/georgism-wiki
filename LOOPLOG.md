@@ -6864,3 +6864,22 @@ original not re-read: Phang & Toh, Hefferan & Boyd, Darity & Mullen. Turned into
 paraphrase: Borio (our wording had been in quotation marks) and part of Daniel (two versions, book not
 held). Limits: about 70 sources refused requests, so quotations from them were not tested. Chicago's
 O2026-0030781 is still in committee. Ghost sync skipped: key file missing.
+
+## 2026-12-27 — Capitalism 3.0 page carried a passage not in the book and publisher's copy quoted as Barnes
+
+No new pages in the last 26 hours and no live markers. Quotations on concept, narrative, place, event,
+organization, people, book and research pages were compared with the cited sources that opened. Main
+finding: books/capitalism-3-0.md gave as Barnes's words a "Key Quote" that is not in the book, two
+passages from the publisher's description cited as "p. 2", and three lines that are not in this book
+(at least the Monopoly line belongs to his 2014 book). Replaced with passages read in the open edition,
+with page numbers; chapter references corrected (several were to the Preface). His discussion of Henry
+George (pp. 93-94) was missing and is added. The same wording was removed from land-as-commons,
+sovereign-wealth-fund and citizens-dividend, and people/peter-barnes had Capitalism 1.0 wrong. Smaller
+wording corrections: Gaffney (five pages), Arnott (two), Barker (two), Lapavitsas, OpenAI, Welsh LVT
+paper, Monbiot, Foldvary, Howard; a Hartwick paraphrase lost its quotation marks. Checked and left:
+George Jr., Menace of Privilege ("public highway functions" is right in the 1905 scan; another PDF
+differs) and Gloudemans 2000. IAAO's property tax policy and mass appraisal standards are unchanged.
+Limits: most cited sources did not open or do not contain searchable text, so most quotations were not
+tested. The other book pages from the same 2026-07-06 batch are queued in BACKLOG. Chicago's
+O2026-0030781 is still in committee. No new evidence added to the claim lanes. Ghost sync skipped: key
+file missing.

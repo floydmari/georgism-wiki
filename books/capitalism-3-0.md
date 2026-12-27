@@ -7,13 +7,13 @@ year: 2006
 tier: important
 stub: false
 excerpt: "Peter Barnes proposes 'commons trusts' as market-based legal entities to protect shared wealth — atmosphere, water, forests — by charging rent and paying dividends to all citizens, upgrading capitalism from version 2.0 to 3.0."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-27
 supports_outcomes: []
 ---
 
 ## Summary
 
-*Capitalism 3.0: A Guide to Reclaiming the Commons* is a book by **Peter Barnes** (1942–), published by Berrett-Koehler Publishers in 2006. Barnes is a journalist-turned-entrepreneur who co-founded Working Assets (now CREDO Mobile), a company that donates 1% of gross sales to nonprofit groups (Barnes 2006, Ch. 1). A free electronic version is available under a Creative Commons license (Barnes 2006, p. 8).
+*Capitalism 3.0: A Guide to Reclaiming the Commons* is a book by **Peter Barnes** (1942–), published by Berrett-Koehler Publishers in 2006. Barnes is a journalist-turned-entrepreneur who co-founded Working Assets (now CREDO Mobile), a company that donates 1% of gross sales to nonprofit groups (Barnes 2006, Preface, p. xii). A free electronic version is available under a Creative Commons license (Barnes 2006, copyright page).
 
 Barnes's central thesis is that capitalism's "operating system" — which he labels Capitalism 2.0 — systematically devours the commons (nature and shared social arrangements) because corporations maximize profit while the commons lacks property rights or institutional defenders. He proposes a "Capitalism 3.0" upgrade: adding a commons sector alongside the corporate private sector, using "commons trusts" that own common assets, charge rent for their use, and pay dividends to all citizens (Barnes 2006, Ch. 5). The book is organized in three parts: the Problem (Capitalism 2.0), a Solution (Capitalism 3.0), and Making It Happen.
 
@@ -21,23 +21,23 @@ Barnes's central thesis is that capitalism's "operating system" — which he lab
 
 ### The Operating System Metaphor
 
-Barnes argues that capitalism, like a computer, is "run by an operating system" that "gives too much power to profit-maximizing corporations that devour the commons" (Barnes 2006, p. 2). He frames the solution as an "upgrade" analogous to software: "you do what Bill Gates does: you upgrade the operating system" (Barnes 2006, Ch. 1).
+Barnes compares the rules of an economy to a computer's operating system: "Much as our Constitution sets forth the rules for government, so our economic operating system lays down the rules for commerce" (Barnes 2006, Preface, p. xiv). The current version, he argues, "devours nature, widens inequality, and makes us unhappy in the process" (p. xiv). The remedy follows the software analogy: "you do what Bill Gates does: you upgrade the operating system" (p. xiv).
 
 ### Capitalism 1.0 and 2.0
 
-Barnes periodizes capitalism: version 1.0 "died around 1950" and was replaced by the current corporate, globalized version 2.0 (Barnes 2006, Ch. 2). The shift from 1.0 to 2.0 involved the rise of large corporations and the financialization of the economy.
+Barnes periodizes capitalism: version 1.0 "died around 1950" (Barnes 2006, Preface, p. xiv). He calls it "shortage capitalism," in which demand exceeded supply; it gave way to version 2.0, "surplus capitalism," in which corporations can produce without limit and "their problem is finding buyers" (Ch. 2, pp. 23–24).
 
 ### The Tragedy of the Commons Reframed
 
-Barnes reframes Garrett Hardin's "tragedy of the commons" as "a pair of tragedies: first a tragedy of the market, which has no way of curbing its own excesses, and second a tragedy of government, which fails to protect the atmosphere because polluting corporations are powerful and future generations don't vote" (Barnes 2006, Ch. 1).
+Barnes reframes Garrett Hardin's "tragedy of the commons" as "a pair of tragedies: first a tragedy of the market, which has no way of curbing its own excesses, and second a tragedy of government, which fails to protect the atmosphere because polluting corporations are powerful and future generations don't vote" (Barnes 2006, Preface, p. x).
 
 ### The Sky Trust Proposal
 
-Barnes's earlier "sky trust" proposal — a trust to manage the atmosphere on behalf of future generations, charging dumpers and paying dividends to citizens — is presented as the prototype for commons trusts (Barnes 2006, Ch. 1). He notes that Monopoly was "invented by Quakers to demonstrate the ideas of nineteenth-century American economist Henry George" (Barnes 2006, Ch. 1).
+Barnes's earlier "sky trust" proposal — a trust to manage the atmosphere on behalf of future generations, charging dumpers and paying dividends to citizens — is described as "the epicenter of my thinking about the commons, which led to this book" (Barnes 2006, Preface, p. xi).
 
 ### The Commons Trust Model
 
-Barnes proposes commons trusts as "market-based legal entities with the power to limit use of scarce commons, charge rent, and pay dividends — in both cash and services — to everyone" (Barnes 2006, p. 2). Key features include (Barnes 2006, Ch. 5–6):
+Barnes's generic institution is the "common property trust," which "manages assets that come from the commons and are meant to be preserved as commons" and does so "first and foremost on behalf of future generations," with living beneficiaries second (Barnes 2006, Ch. 6, pp. 84–85). Where a trust sells permits to use a scarce ecosystem, the income is commons rent, which in his words "rightfully belongs to everyone" (Ch. 6, p. 98). Key features include (Barnes 2006, Ch. 5–6):
 
 1. Property rights assigned to trusts on behalf of future generations
 2. Trusts charge for use of scarce common assets (atmosphere, spectrum, water)
@@ -46,7 +46,7 @@ Barnes proposes commons trusts as "market-based legal entities with the power to
 
 ### The Schumacher Influence
 
-Barnes cites E.F. Schumacher's *Small Is Beautiful* (1973) as a formative influence, arguing that capitalism is "dangerously out of sync with both nature and the human psyche" (Barnes 2006, Ch. 1). His own entrepreneurial experience with solar energy and Working Assets tested whether business could serve multiple bottom lines.
+Barnes cites E.F. Schumacher's *Small Is Beautiful* (1973) as a formative influence, summarizing its argument as being that capitalism is "dangerously out of sync with both nature and the human psyche" (Barnes 2006, Preface, pp. xi–xii). His own entrepreneurial experience with solar energy and Working Assets tested whether business could serve multiple bottom lines.
 
 ## Policy Recommendations
 
@@ -63,7 +63,7 @@ Barnes proposes a suite of commons-based institutional reforms (Barnes 2006, Ch.
 
 ### Practical Implementation
 
-Barnes acknowledges that "just because an idea makes sense doesn't mean it will be adopted" and that "powerful industries and individuals will fight dividends from co-owned wealth" (Barnes 2006, Preface). The book is more prescriptive than empirical — it offers limited case-study evidence beyond the Alaska model and the sky trust concept.
+Barnes expects corporations to dominate government most of the time, and rests his hopes on the intervals when "they lose their grip" (Barnes 2006, Preface, p. xv). The book is more prescriptive than empirical — it offers limited case-study evidence beyond the Alaska model and the sky trust concept.
 
 ### Theoretical vs. Empirical
 
@@ -71,13 +71,15 @@ The commons trust model is largely theoretical. Elinor Ostrom's *Governing the C
 
 ### Georgist Connection
 
-Barnes explicitly connects his proposal to Henry George through the Monopoly board game origin story and the concept of charging rent on common resources. However, Barnes's framework extends beyond land to all common assets, which is a broader application than classical Georgism. The book does not deeply engage with Georgist economic theory.
+Barnes names Henry George among the writers who influenced him (Acknowledgments, p. xviii) and discusses him in the chapter on trusteeship. There he summarizes George's answer to why poverty persists despite growth as "the appropriation of rent by landowners," notes that George "advocated a steep tax on land and the abolition of other taxes," and adds that mainstream economists "never took him seriously" (Barnes 2006, Ch. 6, pp. 93–94). He then applies the idea of rent to common assets generally, a broader application than classical Georgism; the treatment of George himself runs to about a page.
+
+The board game Monopoly appears in the book as an analogy, not as a link to George: Barnes calls it "a reasonable simulacrum of capitalism" that, unlike American capitalism, gives every player the same starting capital and a regular payment (Ch. 7, p. 102). He tells the story connecting the game with George in his later book, [*With Liberty and Dividends for All*](/wiki/with-liberty-and-dividends-for-all/).
 
 ## Key Quotes
 
-> "The commons—those creations of nature and society that we inherit together and must pass on, undiminished, to future generations—belong to everyone and no one. They are not property in the conventional sense, but they have immense value." — Peter Barnes, Capitalism 3.0, Chapter 1
+> "It seems to me that, if anything is divine, it should be gifts of creation. Morally, they're gifts we inherit together and must pass on, undiminished, to future generations. Economically, they're irreplaceable and invaluable capital." — Peter Barnes, Capitalism 3.0, Chapter 6, p. 82
 
-> "As the curtain rises, corporations are gobbling up the commons. They're the big boys on the block, and the commons—an unorganized melange of nature, community, and culture—is the constant loser. It has no property rights of its own, so must rely on government for protection. […]" — Peter Barnes, Capitalism 3.0, Introduction. Government, Barnes adds, is a fickle guardian that tilts heavily toward corporations.
+> "As the curtain rises, corporations are gobbling up the commons. They're the big boys on the block, and the commons—an unorganized mélange of nature, community, and culture—is the constant loser. It has no property rights of its own, so must rely on government for protection. […]" — Peter Barnes, Capitalism 3.0, Preface. Government, Barnes adds, is a fickle guardian that tilts heavily toward corporations.
 
 > "This notion of the commons designates a set of assets that have two characteristics: they're all gifts, and they're all shared. A gift is something we receive, as opposed to something we earn. A shared gift is one we receive as members of a community, as opposed to individually. […]" — Peter Barnes, Capitalism 3.0, Chapter 1. His examples range from air, water, and ecosystems to languages, law, mathematics, parks, and the Internet.
 
@@ -87,7 +89,7 @@ Barnes explicitly connects his proposal to Henry George through the Monopoly boa
 
 > "Society is indeed a contract... between those who are living, those who are dead, and those who are to be born." — Edmund Burke (quoted by Peter Barnes in Capitalism 3.0, Chapter 1)
 
-> "Imagine that the next time corporate dominance ebbs, government—acting on behalf of commoners—swiftly fortifies the commons. It assigns new property rights to commons trusts, builds commons infrastructure, and spawns a new class of genuine co-owners. […]" — Peter Barnes, Capitalism 3.0, Introduction. When corporations regain political dominance, Barnes continues, they cannot undo the new system — the commons is entrenched with safeguards and stakeholders.
+> "Imagine that the next time corporate dominance ebbs, government—acting on behalf of commoners—swiftly fortifies the commons. It assigns new property rights to commons trusts, builds commons infrastructure, and spawns a new class of genuine co-owners. […]" — Peter Barnes, Capitalism 3.0, Preface. When corporations regain political dominance, Barnes continues, they cannot undo the new system — the commons is entrenched with safeguards and stakeholders.
 
 > "Others whose writings have influenced me include E. F. Schumacher, Herman Daly, John Maynard Keynes, John Kenneth Galbraith, Ronald Coase, Louis Kelso, and Henry George." — Peter Barnes, Capitalism 3.0, Acknowledgments
 
@@ -112,8 +114,8 @@ Barnes explicitly connects his proposal to Henry George through the Monopoly boa
 
 ## Sources
 
-1. Peter Barnes, *Capitalism 3.0: A Guide to Reclaiming the Commons* (San Francisco: Berrett-Koehler, 2006). ISBN 978-1-57675-361-3. Free electronic version at onthecommons.org. — used for all claims on this page (primary text)
+1. Peter Barnes, *Capitalism 3.0: A Guide to Reclaiming the Commons* (San Francisco: Berrett-Koehler, 2006). ISBN 978-1-57675-361-3. [Free electronic edition](https://archive.progress.org/files/capitalism-3-0-a-guide-to-reclaiming-the-commons.pdf) (CC BY-NC-ND 2.5) — used for all claims on this page (primary text; quotations and page references compared with this edition, 2026-12-27).
 2. Garrett Hardin, "The Tragedy of the Commons," *Science* 162 (1968) — used as the concept Barnes reframes (C-claim; theoretical).
 3. E.F. Schumacher, *Small Is Beautiful* (1973) — used for the formative influence on Barnes (D-claim; interpretive).
-4. Henry George, *Progress and Poverty* (1879) — used for the intellectual-predecessor connection via the Monopoly board game origin (A-claim; factual).
+4. Henry George, *Progress and Poverty* (1879) — used for the work Barnes discusses on pp. 93–94 (A-claim; factual).
 5. Elinor Ostrom, *Governing the Commons* (Cambridge University Press, 1990) — used to document that Barnes lists it in his bibliography (p. 183) but does not engage it in the body text (A-claim; factual). Full text of *Capitalism 3.0* verified via Barnes's Creative Commons edition at boell.de (`capitalism_3.0_peter_barnes.pdf`) · [archived copy](https://archive.progress.org/files/capitalism-3-0-a-guide-to-reclaiming-the-commons.pdf) (CC BY-NC-ND 2.5).

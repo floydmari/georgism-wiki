@@ -6,7 +6,7 @@ excerpt: 'Arnott''s own retrospective on the theorem he co-founded: the Henry Ge
   Theorem generalizes far beyond its textbook form, but turning it into an empirical
   test of whether real cities are over- or underpopulated remains unproven — ''the
   jury is not yet in.'''
-last_reviewed: 2026-07-04
+last_reviewed: 2026-12-27
 source_url: https://www.jstor.org/stable/3488064
 stub: false
 subcategory: wiki-research-georgism
@@ -38,7 +38,7 @@ This 2004 paper by **Richard Arnott** — co-author, with [Joseph Stiglitz](/wik
 **4. But the generalized theorem's practical bite is blunted by several specific problems, which Arnott enumerates directly:**
 
    - **Heterogeneity implies a system of differently-sized cities, not one number.** With heterogeneous tastes, production characteristics, or industries, "optimal population size is not well defined" for a single city; the theorem instead describes an optimal *spatial unit of replication* — potentially a whole multi-city industrial cluster — making "optimal city size" for any one city an ambiguous target (pp. 1058, 1071).
-   - **The integer problem.** A country's population will rarely be an exact multiple of the average-cost-minimizing spatial unit, and the resulting constrained optimum can have multiple local minima at non-integer multiples — so "one cannot say *a priori*" whether efficient allocation implies aggregate shadow profits above or below zero for the economy as whole. Arnott states plainly that "the degree to which the integer problem causes the HGT to be violated has not been investigated empirically" (pp. 1071–1072).
+   - **The integer problem.** A country's population will rarely be an exact multiple of the average-cost-minimizing spatial unit, and the resulting constrained optimum can have multiple local minima at non-integer multiples — so "one cannot say *a priori*" whether efficient allocation implies aggregate shadow profits above or below zero for the economy as whole. Arnott states plainly that "[t]he degree to which in practical situations the integer problem causes the HGT to be violated has not been investigated empirically" (pp. 1071–1072).
    - **Land heterogeneity (Ricardian differences) is unmodeled.** The theorem assumes homogeneous land, but real locations differ in fertility, amenity, and natural accessibility; Arnott notes "to my knowledge, this question has not been investigated in the literature" (p. 1072).
    - **Market vs. shadow prices diverge under real distortions**, and the direction/size of the gap is generally indeterminate. Arnott walks through two major real-world distortions — uninternalized agglomeration externalities and unpriced transport congestion — plus land-use controls and property (rather than pure land-rent) taxation, concluding: "in a constrained Pareto optimal economy... little can be said in general concerning how close the generalized Henry George Theorem, with the corresponding aggregates valued at market rather than shadow prices, comes to holding" (p. 1075).
 

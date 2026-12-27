@@ -7,7 +7,7 @@ year: 1902
 tier: important
 stub: false
 excerpt: "Howard's 1902 manifesto proposing Garden Cities—new towns combining town and country advantages on communally-owned land, financed by land-value capture. A foundational text in urban planning and the Garden City movement. PUBLIC DOMAIN (pre-1929)."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-27
 supports_outcomes: []
 public_domain: true
 ---
@@ -77,7 +77,7 @@ Howard envisions Garden Cities proliferating in a network, with each city of ~30
 
 > "It is this arrangement which will be seen to give Garden City much of its magnetic power. The site of Garden City we have taken to be worth at the time of its purchase £40 an acre, or £240,000." — Ebenezer Howard, Ch. II, The Revenue of Garden City
 
-> "The term 'rent' has, in Garden City, acquired a new meaning. That part of the rent which represents interest on debentures will be hereafter called 'landlord's rent'; that part which represents repayment of purchase-money 'sinking fund'; that part which is devoted to public purposes 'rates'; while the total sum will be termed 'rate-rent.'" — Ebenezer Howard, Ch. II, The Revenue of Garden City
+> "The term 'rent,' therefore, has, in Garden City, acquired a new meaning … That part of the rent which represents interest on debentures will be hereafter called 'landlord's rent'; that part which represents repayment of purchase-money 'sinking fund'; that part which is devoted to public purposes 'rates'; while the total sum will be termed 'rate-rent.'" — Ebenezer Howard, Ch. II, The Revenue of Garden City
 
 > "Under this system, while it would be impossible for the tenant to secure to himself any undue share of that natural increment of land-value which would be brought about by the general growth in well-being of the town, he would yet have, as all tenants in possession probably should have, a preference over any new-comer." — Ebenezer Howard, Ch. II, The Agricultural Estate
 

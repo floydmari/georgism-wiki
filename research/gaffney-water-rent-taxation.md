@@ -6,7 +6,7 @@ excerpt: 'Gaffney''s career-spanning case for treating water like land: an empir
   1961 case study of a California river system misallocated by water law, and a 1992
   systematic proposal to tax water withdrawals the way land rent is taxed — extended
   with five later Gaffney pieces (1962-1997) on doctrine.'
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-27
 source_url: https://masongaffney.org/publications/H3-DiseconomiesInherentinWesternWaterLaws21.CV.CV.pdf
 stub: false
 subcategory: wiki-research-resources
@@ -357,7 +357,7 @@ economies under one uniform incentive.
    perpetual appropriative claims with the historically narrow, time-limited
    ("ten feet square") placer-mining claims that originated the
    first-in-time doctrine.
-2. **"A water charge would be passed on to consumers."** Standard
+2. **That a water charge would be passed on to consumers.** Standard
    tax-shifting doctrine holds for price-takers in competitive markets, but
    water bears **economic rent** — it "arises naturally where demand
    exceeds supply" — so a tax on the rent component is non-shiftable in the
@@ -369,7 +369,7 @@ economies under one uniform incentive.
    cost at the system's outer margin — a **100-fold** gap between price and
    social cost he attributes to hidden and cross-subsidies ("the books are
    cooked").
-4. **"Firm up property rights and the market will provide."** Gaffney names
+4. **That firming up property rights is enough for the market to work.** Gaffney names
    four specific reasons water markets fail on faith alone: some access is
    effectively an unalienable birthright best handled as a state revenue
    duty rather than private sale; water distribution is a natural monopoly

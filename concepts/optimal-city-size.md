@@ -9,7 +9,7 @@ tags:
   - optimal-city-size
 stub: false
 excerpt: "Optimal city size is the population at which the marginal benefit of spreading public-goods costs over more residents equals the marginal cost of increased commuting and crowding. At this optimum, the Henry George Theorem holds: aggregate land rent exactly equals optimal public-goods expenditure."
-last_reviewed: 2026-07-12
+last_reviewed: 2026-12-27
 ---
 
 ## Overview
@@ -34,7 +34,7 @@ Twenty-five years after the original derivation, Arnott published a retrospectiv
 **But practical application faces specific obstacles.** Arnott enumerates several problems that blunt the theorem's operational usefulness:
 
 - **Heterogeneity implies a system of differently-sized cities, not one number.** With heterogeneous tastes or industries, "optimal population size is not well defined" for a single city; the theorem instead describes an optimal *spatial unit of replication* — potentially a multi-city cluster — making "optimal city size" for any one city an ambiguous target.
-- **The integer problem.** A country's population will rarely be an exact multiple of the average-cost-minimizing spatial unit, so one cannot say *a priori* whether aggregate shadow profits are above or below zero. Arnott states that "the degree to which the integer problem causes the HGT to be violated has not been investigated empirically."
+- **The integer problem.** A country's population will rarely be an exact multiple of the average-cost-minimizing spatial unit, so one cannot say *a priori* whether aggregate shadow profits are above or below zero. Arnott states that "[t]he degree to which in practical situations the integer problem causes the HGT to be violated has not been investigated empirically."
 - **Market vs. shadow prices diverge under real distortions.** Once agglomeration externalities, congestion, land-use controls, and property taxation are present, "little can be said in general concerning how close the generalized Henry George Theorem, with the corresponding aggregates valued at market rather than shadow prices, comes to holding."
 - **Land heterogeneity (Ricardian differences) is unmodeled.** The theorem assumes homogeneous land, but real locations differ in fertility, amenity, and natural accessibility; Arnott notes this question "has not been investigated in the literature."
 
@@ -48,7 +48,7 @@ The authors estimate aggregate production functions for 17 Japanese metropolitan
 
 Instead, they compute the ratio of total land value to the total estimated agglomeration-economy benefit (the "Pigouvian subsidy") for each metro area and ask whether Tokyo's ratio is systematically higher than its peers'. Their finding: **Tokyo's ratio came out slightly below the 17-city average**, leading them to conclude that "there is no evidence supporting the hypothesis that Tokyo is too large" relative to other major Japanese cities. They caution that because the test is a *ratio* and Tokyo's population was more than double that of the next-largest metro area (Osaka), the same finding could coexist with a larger *absolute* gap between land rent and public spending for Tokyo.
 
-Arnott (2004) gives this study a qualified endorsement, acknowledging "a long chain of questionable assumptions" but arguing that "quantification is an essential element of enlightened policy making, and if the procedure employed... is the soundest available, its conclusion should be respected until a sounder procedure is developed."
+Arnott (2004) gives this study a qualified endorsement, acknowledging "the long chain of questionable assumptions" but arguing that "quantification is an essential element of enlightened policy making, and if the procedure employed... is the soundest available, its conclusion should be respected until a sounder procedure is developed."
 
 ## Relation to the Georgist Case
 

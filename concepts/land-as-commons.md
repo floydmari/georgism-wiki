@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, land-as-commons, equal-rights, spencer, hartzok, ecological-georgism]
 stub: false
 excerpt: "The tradition holding that land is common property by natural right — that equal access to land is a precondition of justice — tracing from Spencer's early position through George's equal-rights claim to modern ecological framing."
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-27
 pd_quotes: true
 ---
 
@@ -36,9 +36,9 @@ The Georgist author and activist [Alanna Hartzok](/wiki/alanna-hartzok/) represe
 
 ## Barnes's Commons Trust Model
 
-The journalist and entrepreneur Peter Barnes extends the land-as-commons principle beyond land to all shared inheritances — the atmosphere, water, forests, and the electromagnetic spectrum — in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006). Barnes defines commons assets as "gifts" that are "shared" and for which we have a "joint obligation to preserve" them for future generations (Barnes 2006, Ch. 1). His proposed institutional innovation is the **commons trust** — a "market-based legal entity with the power to limit use of scarce commons, charge rent, and pay dividends — in both cash and services — to everyone" (Barnes 2006, p. 2).
+The journalist and entrepreneur Peter Barnes extends the land-as-commons principle beyond land to all shared inheritances — the atmosphere, water, forests, and the electromagnetic spectrum — in [*Capitalism 3.0*](/wiki/capitalism-3-0/) (2006). Barnes defines commons assets as "gifts" that are "shared" and for which we have a "joint obligation to preserve" them for future generations (Barnes 2006, Ch. 1). His proposed institution is the **commons trust**, which "manages assets that come from the commons and are meant to be preserved as commons," "first and foremost on behalf of future generations" (Barnes 2006, pp. 84–85), and which can charge for the use of scarce commons and pay dividends from the proceeds.
 
-Barnes's framework reframes the "tragedy of the commons" as a pair of failures: "a tragedy of the market, which has no way of curbing its own excesses, and second a tragedy of government, which fails to protect the atmosphere because polluting corporations are powerful and future generations don't vote" (Barnes 2006, Ch. 1). The commons trust is his remedy: by assigning property rights in common assets to trusts on behalf of future generations, the commons gains institutional defenders that, on Barnes’s account, government alone cannot reliably provide.
+Barnes's framework reframes the "tragedy of the commons" as a pair of failures: "a tragedy of the market, which has no way of curbing its own excesses, and second a tragedy of government, which fails to protect the atmosphere because polluting corporations are powerful and future generations don't vote" (Barnes 2006, Preface, p. x). The commons trust is his remedy: by assigning property rights in common assets to trusts on behalf of future generations, the commons gains institutional defenders that, on Barnes’s account, government alone cannot reliably provide.
 
 In [*With Liberty and Dividends for All*](/wiki/with-liberty-and-dividends-for-all/) (2014), Barnes further develops the concept of **co-owned wealth** — assets "we inherit or create together" — arguing that "all persons have a right to income from wealth we inherit or create together. That right derives from our equality of birth" (Barnes 2014, Ch. 1). This co-owned-wealth concept extends the land-as-commons principle from the moral claim to land rent toward a broader theory of shared ownership of all common assets, with dividends as the mechanism for distributing the proceeds.
 

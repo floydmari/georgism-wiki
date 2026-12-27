@@ -7,7 +7,7 @@ year: 1955
 tier: core
 stub: false
 excerpt: "Charles Albro Barker's definitive 1955 biography traces Henry George's intellectual development from Philadelphia through California to global fame, framing him as a Jeffersonian-Jacksonian democrat whose land reform ideas grew from the American West Coast experience."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-27
 supports_outcomes: []
 ---
 
@@ -15,7 +15,7 @@ supports_outcomes: []
 
 *Henry George* is a scholarly biography by **Charles Albro Barker** (1904–), originally published by Oxford University Press in 1955 and reprinted by Greenwood Press in 1974 (ISBN 0-8371-7775-8). Barker was a professor at Johns Hopkins University. The biography draws on the Henry George Collection at the New York Public Library, the Huntington Library, the Bancroft Library, and the Library of Congress (Barker 1955, Preface). Barker acknowledges that he began the project "without the slightest hostage in the Henry George camp," having been raised Republican, voted for Norman Thomas, and supported the New Deal (Barker 1955, Preface).
 
-Barker's thesis is that George's intellectual development followed Jeffersonian and Jacksonian principles — "destroying private economic monopolies and advancing freedom and equal opportunity for everyone" — consistently from his Philadelphia boyhood through his California years to his death (Barker 1955, Preface). The biography is divided into two parts: Part One, "A California Protest" (1839–1879), covering George's origins through *Progress and Poverty*; and Part Two covering his post-publication career in New York, England, and the single-tax movement through his [death in 1897](/wiki/1897-nyc-mayoral-campaign/).
+Barker's thesis is that George's intellectual development followed Jeffersonian and Jacksonian principles — "destroying private economic monopolies and of advancing freedom and equal opportunity for everyone" — consistently from his Philadelphia boyhood through his California years to his death (Barker 1955, Preface). The biography is divided into two parts: Part One, "A California Protest" (1839–1879), covering George's origins through *Progress and Poverty*; and Part Two covering his post-publication career in New York, England, and the single-tax movement through his [death in 1897](/wiki/1897-nyc-mayoral-campaign/).
 
 ## Core Findings
 
