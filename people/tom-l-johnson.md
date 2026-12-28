@@ -4,7 +4,7 @@ category: people
 tags: [people, tom-johnson, cleveland, single-tax, reform]
 stub: false
 excerpt: "Industrialist-turned-reformer who, converted by Henry George's writing, became a Georgist mayor of Cleveland (1901–1909) and a leading Progressive-era reformer."
-last_reviewed: 2026-07-11
+last_reviewed: 2026-12-28
 ---
 
 ## Overview
@@ -21,7 +21,7 @@ Following George's advice to enter politics, Johnson ran for Congress from Ohio 
 
 ## Significance
 
-Johnson demonstrated that Georgist ideas could be carried into practical municipal government by a skilled administrator, and he mentored a generation of reformers in the movement's most influential American period. Charles Albro Barker's biography of George notes that when Georgism "seized practical and political minds like Tom Loftin Johnson's," it entered near its source the stream that broadened into the twentieth-century Progressive movement.
+Johnson demonstrated that Georgist ideas could be carried into practical municipal government by a skilled administrator, and he mentored a generation of reformers in the movement's most influential American period. Charles Albro Barker's biography of George notes that when Georgism "seized practical and political minds, Tom Loftin Johnson's most notably," it entered near its source the stream that broadened into the twentieth-century Progressive movement.
 
 Mason Gaffney's research places Johnson within a wider Progressive-era mentorship lineage: he credits Detroit Mayor/Governor **Hazen Pingree** as the direct model for Johnson's (and Newton Baker's, and Toledo's Samuel Jones and Brand Whitlock's) single-tax politics — with the added irony that the streetcar monopoly Pingree fought in Detroit was owned by Johnson himself, part of what "converted" Johnson to Georgism.[5] As Cleveland mayor, Johnson raised city land assessments from $180 million to $500 million (1901–09) using W.A. Somers's "standard unit" land-value mapping system (Somers was made chief clerk of assessments in 1909), ran a city-sponsored "tax school" for twenty months to build public support, and financed a 3-cent trolley fare from the resulting land-tax revenue.[5] After Newton Baker's mayoralty, single-taxer Peter Witt narrowly lost the race to succeed him, which Gaffney reads as evidence Johnsonian policy retained a broad popular base even as the city later "fell into old-line Tory hands." A bronze statue of Johnson still stands in downtown Cleveland, holding a book with the visible title *Progress and Poverty*.[5] These are Gaffney's own attributed historical claims — advocacy-era case narrative, not independently controlled evidence — detailed further on this wiki's [Georgist city-growth case studies](/wiki/gaffney-georgist-city-growth-cases/) page.
 
@@ -33,7 +33,7 @@ Mason Gaffney's research places Johnson within a wider Progressive-era mentorshi
 ## Sources
 
 1. Henry George Jr. (1900), *The Life of Henry George*, Book V — public domain, reproduced on this wiki: [life-of-henry-george](/wiki/life-of-henry-george/). Used for Johnson's conversion (the railroad-car reading of *Social Problems* and *Progress and Poverty*), his role as George's financial backer and campaign patron, his election to Congress (1890, re-elected), the *Protection or Free Trade?* / *Congressional Record* episode and the 200,000-copy Ohio mailing, and his standing as a dedicatee of George's final book (A/B-claims; direct quotation verified against the repo-hosted full text).
-2. Charles Albro Barker (1955), *Henry George* — used for the "practical and political minds like Tom Loftin Johnson's" framing of his place in the movement (A-claim; quoted via [single-tax](/wiki/single-tax/)).
+2. Charles Albro Barker (1955), *Henry George* — used for the "practical and political minds, Tom Loftin Johnson's most notably" framing of his place in the movement (A-claim; quoted via [single-tax](/wiki/single-tax/)).
 3. Christopher England (2023), *Land and Liberty: Henry George and the Crafting of Modern Liberalism*, Johns Hopkins University Press — used for Johnson's Cleveland mayoralty and movement role (A/B-claims). [Publisher](https://www.press.jhu.edu/books/title/12372/land-and-liberty)
 4. Tom L. Johnson, *My Story* (1911, autobiography) — public domain; full-text acquisition candidate per EDITORIAL §3b. [Internet Archive](https://archive.org/details/mystory00johngoog)
 5. Mason Gaffney, "Cleveland's Explosive Growth Under Mayors Tom Johnson and Newton Baker" (workpaper WP089, undated) and "What's the Matter with Michigan?" (2008) — used for the Pingree mentorship lineage, the Somers assessment system and its $180m→$500m assessment shift, the tax school, the Peter Witt succession race, and the statue detail; both read in full and detailed on this wiki's [Gaffney's Georgist City-Growth Case Studies](/wiki/gaffney-georgist-city-growth-cases/) page, which carries the full historiographic caveats (D-claim causal attribution, no matched-control comparison).

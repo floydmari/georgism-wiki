@@ -6,7 +6,7 @@ category: books
 excerpt: Redfearn's 1992 book traces Tolstoy's engagement with Henry George's land
   reform ideas, documenting Tolstoy's advocacy of the single tax, his critique of
   state violence, and the connection between Georgism and Tolstoy's Christian anarchism.
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 pd_quotes: true
 stub: false
 supports_outcomes: []
@@ -62,7 +62,7 @@ Redfearn draws a crucial distinction between "the State, to which Tolstoy object
 
 ### Critics of Tolstoy's Georgism (Ch. 8)
 
-Redfearn addresses critics who argue Tolstoy "had not proved anarchy desirable" and that states "sometimes protect the poor against the rich" (Redfearn 1992, p.70). Redfearn counters by noting Tolstoy himself "expressly admitted that no such proof is possible" — that neither the necessity nor the harmfulness of the state can be proven by abstract reasoning (Redfearn 1992, p.72). Tolstoy compared the state to an eggshell: "the time will come when we shall outgrow this dependence, just as the chick outgrows its need for the protection of the eggshell. The State will then inevitably disappear" (Redfearn 1992, p.72).
+Redfearn addresses critics such as Theodore Redpath, who writes "Nor has Tolstoy proved anarchy desirable" and asks whether states did not "sometimes protect the poor against the rich" (Redfearn 1992, p.70). Redfearn counters by noting Tolstoy himself "expressly admitted that no such proof is possible" — that neither the necessity nor the harmfulness of the state can be proven by abstract reasoning (Redfearn 1992, p.72). Tolstoy compared the state to an eggshell: "the time will come when we shall outgrow this dependence, just as the chick outgrows its need for the protection of the eggshell. The State will then inevitably disappear" (Redfearn 1992, p.72).
 
 ## Policy Recommendations
 

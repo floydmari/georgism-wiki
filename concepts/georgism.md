@@ -6,7 +6,7 @@ stub: false
 excerpt: "The political-economic philosophy, named for Henry George, holding that the value of land and natural resources is created by the community and therefore belongs to the public, while the fruits of individual labour and capital should be left untaxed with those who produce them."
 sources: [george-1879, andelson-2003]
 pd_quotes: true
-last_reviewed: 2026-12-26
+last_reviewed: 2026-12-28
 ---
 
 ## Definition
@@ -129,11 +129,11 @@ See: [From Wasteland to Promised Land (Andelson & Dawsey)](/wiki/from-wasteland-
 
 ### Andelson: George's Defense Against Critics
 
-Robert V. Andelson's edited volume *Critics of Henry George* (1979) provides the most comprehensive scholarly defense of George's ideas against his major critics. Andelson's premise was that the best tribute to George's memory is to present his critics' arguments fairly and weigh them against reason and empirical evidence (Andelson 1979, p. 3). The volume surveyed critics from Alfred Marshall (who "guarded the purity of his discipline") through Francis Walker (who "led the charge") to Murray Rothbard's 20th-century libertarian critique. See [Critics of Henry George](/wiki/critics-of-henry-george/) for the full analysis.
+Robert V. Andelson's edited volume *Critics of Henry George* (1979) provides the most comprehensive scholarly defense of George's ideas against his major critics. Andelson's premise was that the best tribute to George's memory is to present his critics' arguments fairly and weigh them against reason and empirical evidence (Andelson 1979, p. 3). The volume surveyed critics from Alfred Marshall ("A Professional Economist Guards the Purity of His Discipline," in the chapter's title) through Francis Walker ("The General Leads the Charge") to Murray Rothbard's 20th-century libertarian critique. See [Critics of Henry George](/wiki/critics-of-henry-george/) for the full analysis.
 
 Andelson documented what Tolstoy called the "conspiracy of silence": "people do not argue with the teaching of George, they simply do not know it" (Andelson 1979, p. 7). He argued that economic textbook writers dismissed George "with a few patronizing sentences" displaying "a lamentable absence of real acquaintance with his thought" (Andelson 1979, p. 19). Andelson placed George in a "long succession of political economists — including Adam Smith, Malthus, the two Mills, Ricardo, Chalmers, Sidgwick, and Marx — with no official training in the discipline," arguing that George's marginalization as an "amateur" was compounded by the professionalization of economics signaled by the founding of the American Economic Association in 1885 (Andelson 1979, p. 19).
 
-Schumpeter's assessment, highlighted by Andelson, provides an important non-Georgist verdict: the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down to nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20).
+Schumpeter's assessment, highlighted by Andelson, provides an important non-Georgist verdict: the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down as nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20).
 
 ### Bryson: George's Rehabilitation as Economist
 

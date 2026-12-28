@@ -8,7 +8,7 @@ tier: supplementary
 source_url: https://www.hup.harvard.edu/catalog.php?isbn=9780674023963
 stub: false
 excerpt: "Banner's 2005 legal history argues that English colonists initially recognized Indian land ownership and purchased land rather than seizing it, tracing how land transfer methods shifted from contract to treaty to allotment over three centuries. Challenges the conquest-only narrative."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 supports_outcomes: []
 ---
 
@@ -16,7 +16,7 @@ supports_outcomes: []
 
 *How the Indians Lost Their Land: Law and Power on the Frontier* by Stuart Banner (Harvard University Press, 2005; paperback 2007) is a legal history of the transfer of land from American Indians to non-Indians between the early seventeenth and early twentieth centuries. Banner, a legal historian, challenges the prevailing consensus that "the Indians didn't consent to sell their land" and that land transfers were mere "paper over... conquest" (Banner 2005, Introduction).
 
-Banner's central thesis is that "the difference between voluntariness and involuntariness is one of degree, not kind" (Banner 2005, p.3). He argues that land transfers cannot be "categorized dichotomously as either voluntary or involuntary, as instances of either contract or conquest" (Banner 2005, p.3). The book traces how methods of Indian land acquisition changed over time and varied by region, from early colonial purchases through treaty-making, removal, reservations, and allotment.
+Banner's central thesis is that "the difference between voluntariness and involuntariness is one of degree, not of kind" (Banner 2005, p.3). He argues that land transfers cannot be "categorized dichotomously as either voluntary or involuntary, as instances of either contract or conquest" (Banner 2005, p.3). The book traces how methods of Indian land acquisition changed over time and varied by region, from early colonial purchases through treaty-making, removal, reservations, and allotment.
 
 For Georgism, the book is relevant to the concepts of common rights to land, the distinction between sovereignty and property, and the historical processes by which land became concentrated in private hands.
 
@@ -50,7 +50,7 @@ The book traces the progressive dispossession mechanisms:
 
 ### The "Degree, Not Kind" Framework (Introduction, pp. 3–4)
 
-Banner's analytical framework holds that "all human activity is performed under constraints. These may vary in their strength, but there is no point at which one can say that constraints have become so constricting as to tip an action from one category into the other" (Banner 2005, p.3). He compares Indian land sales to employment contracts: workers are "constrained by their need to earn money to obtain food, by the range of jobs within commuting distance" — voluntary in some senses, involuntary in others (Banner 2005, p.3).
+Banner's analytical framework holds that "all human activity is performed under constraints. These may vary in their strength, but there is no point at which one can say that constraints have become so confining as to tip an action from one category into the other" (Banner 2005, p.3). He compares Indian land sales to employment contracts: workers are "constrained by their need to earn money to obtain food, by the range of jobs within commuting distance" — voluntary in some senses, involuntary in others (Banner 2005, p.3).
 
 ## Policy Recommendations
 
@@ -74,7 +74,7 @@ Banner's book is a work of legal history, not advocacy, but it implies:
 
 > "Every land transfer of any form included elements of law and elements of power. No non-Indian acquiring Indian land thought himself unconstrained by Anglo-American law. Whites always acquired Indian land within a legal framework of their own construction. Law was always present, but so was power. […]" — Stuart Banner, How the Indians Lost Their Land, Introduction. As whites grew more powerful relative to Indians, Banner continues, they molded the legal system toward outcomes in their favor — more sales, of larger tracts, at lower prices than more equal power relations would have produced.
 
-> "There is a large middle ground between conquest and contract. The interesting question about Indian land sales is not whether they were voluntary or involuntary, but where they were located within that middle ground at any given time or place." — Stuart Banner, How the Indians Lost Their Land, Introduction
+> "There is a large middle ground between conquest and contract. […] The interesting question about Indian land sales is not whether they were voluntary or involuntary, but where they were located within that middle ground at any given time or place." — Stuart Banner, How the Indians Lost Their Land, Introduction
 
 > "The Indians had property just as much as the settlers did; they just organized it differently." — Stuart Banner, How the Indians Lost Their Land, Introduction
 

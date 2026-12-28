@@ -4,7 +4,7 @@ category: concepts
 tags: [concepts, compulsory-purchase, eminent-domain, land-value-capture, hope-value, planning, stub]
 stub: true
 excerpt: "The state power to acquire private land, with compensation, for a public purpose — called compulsory purchase in the UK and eminent domain in the US. A key instrument for public land value capture when compensation is set at existing-use rather than speculative value."
-last_reviewed: 2026-07-11
+last_reviewed: 2026-12-28
 ---
 
 ## Overview
@@ -23,4 +23,4 @@ Because compensation is usually set close to open-market (including hope-value) 
 ## Sources
 
 1. UK Parliament, House of Commons Library, "Compensation for the compulsory purchase of land" — [commonslibrary.parliament.uk](https://commonslibrary.parliament.uk/compensation-for-the-compulsory-purchase-of-land/) — used for the equivalence principle, the role of hope value in compensation, and the Levelling-up and Regeneration Act 2023 power to exclude hope value for housing/education/NHS-related CPOs.
-2. Josh Ryan-Collins, Toby Lloyd and Laurie Macfarlane, *Rethinking the Economics of Land and Housing* (Zed Books, 2017), Ch. 7 §7.2/§7.5 (policy recommendation "strengthen compulsory purchase powers at existing use values") and Ch. 2 §2.6 (compulsory purchase as a UK land-value-capture tool) — see the wiki's [book summary](/wiki/ryan-collins-rethinking-land-housing/).
+2. Josh Ryan-Collins, Toby Lloyd and Laurie Macfarlane, *Rethinking the Economics of Land and Housing* (Zed Books, 2017), Ch. 7 §7.2/§7.5 (the case for strong compulsory purchase powers and for the state buying land at closer to existing use value) and Ch. 2 §2.6 (compulsory purchase as a UK land-value-capture tool) — see the wiki's [book summary](/wiki/ryan-collins-rethinking-land-housing/).

@@ -58,7 +58,7 @@ The classical economists — Smith, Ricardo, Mill, Marx, George — recognised l
 
 Ricardo's law of rent (1817) established that the rent of a site equals the economic advantage obtained by using it relative to the best unused (rent-free) land, assuming equal inputs of labour and capital. Rent is determined by collective rather than individual investment — the landowner does not choose the rent they charge; it changes over time as land is developed around any particular plot, out of the control of any individual landlord (Ch. 3, §3.2).
 
-Henry George's *Progress and Poverty* (1879) extended Ricardo's analysis to urban contexts, describing how economic growth increases land values and thus economic rent, allowing landowners to "monopolise the proceeds of growth" (Ch. 3, §3.3). George proposed a comprehensive single tax — a land value tax (LVT) — high enough to replace other taxes and finance public investment plus a basic income for every citizen.
+Henry George's *Progress and Poverty* (1879) extended Ricardo's analysis to urban contexts, describing how economic growth increases land values and thus economic rent, so that "the landowner monopolises the proceeds of growth" (Ch. 3, §3.3). George proposed a comprehensive single tax — a land value tax (LVT) — high enough to replace other taxes and finance public investment plus a basic income for every citizen.
 
 ### Neoclassical Economics and the Conflation of Land with Capital (Ch. 3, §3.4)
 
@@ -118,7 +118,7 @@ The book's central financial argument is that deregulation of credit markets sin
 - UK bank lending to productive investment fell from ~35% to less than 10% since 1986; property lending rose from 25% to almost 50% (Ch. 7, §7.4)
 - Including commercial real estate, land-related lending made up 80% of GDP at the crisis peak (Ch. 5, §5.2)
 - Mortgage share of bank lending portfolios doubled from ~30% in 1900 to ~60% today across 17 advanced economies (Jordà et al., 2016, Ch. 5)
-- Banks create 97% of the UK money supply via lending; "when a bank makes a loan it does not 'recycle' money from elsewhere... it creates new money and purchasing power" (Ch. 5, Box 5.1)
+- Banks create 97% of the UK money supply via lending; "when a commercial bank makes a loan it does not 'recycle' money from elsewhere in the economy, rather it creates new money and purchasing power" (Ch. 5, Box 5.1)
 
 ### Credit and Land Speculation
 
@@ -200,7 +200,7 @@ Key advantages cited:
 
 > "Land is not capital, nor is it just another commodity. It is fixed in its supply and fixed in time and space. Yet it is central to production." (Ch. 3, §3.9)
 
-> "The failure to distinguish between land and 'capital' as factors in the production process, in notions of 'wealth' and in national accounting is a major conceptual error in the evolution of economic theory." (Ch. 1, §1.1)
+> "This failure to distinguish between land and 'capital' as factors in the production process, in notions of 'wealth' and in national accounting is a major conceptual error in the evolution of economic theory." (Ch. 1, §1.1)
 
 > "As David Ricardo (and later Henry George) identified, the ability to extract economic rent is so powerful it can effectively monopolise much of the growth created in an economy, the vast bulk of which will not have been created by the landowners themselves." (Ch. 1, §1.3)
 

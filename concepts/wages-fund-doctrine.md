@@ -5,12 +5,12 @@ tags: [concepts, classical-economics, wages, rent-theory, henry-george]
 stub: false
 pd_quotes: true
 excerpt: "The classical theory that aggregate wages are paid from a fixed, pre-accumulated fund of capital, so wages could rise only if that fund grew or population fell — the doctrine Book I of Progress and Poverty was written to demolish."
-last_reviewed: 2026-07-18
+last_reviewed: 2026-12-28
 ---
 
 ## Overview
 
-The **wages fund doctrine** was the dominant classical explanation of the labour market from Adam Smith through the mid-nineteenth century, receiving its most systematic statement in John Stuart Mill's *Principles of Political Economy* (1848). It held that at any moment there exists a fixed, pre-accumulated stock of circulating capital — the "wages fund" — set aside by employers to pay labour, and that the going wage is simply that fund divided among the workers seeking work. Because the fund was treated as fixed in the short run, the doctrine implied that no combination of workers could raise wages in general: a gain for one group could only come at another's expense, and aggregate wages could rise only through further capital accumulation or a fall in population — a conclusion classical writers used to argue that trade unions were futile and that Malthusian restraint, not organizing, was labour's real lever.[1] Mark Blaug's standard history locates the doctrine's classical development, and its role as "capital advanced to labour" in Mill's system, in his Reader's Guide to Mill's *Principles* (Ch. 6 §4).[2]
+The **wages fund doctrine** was the dominant classical explanation of the labour market from Adam Smith through the mid-nineteenth century, receiving its most systematic statement in John Stuart Mill's *Principles of Political Economy* (1848). It held that at any moment there exists a fixed, pre-accumulated stock of circulating capital — the "wages fund" — set aside by employers to pay labour, and that the going wage is simply that fund divided among the workers seeking work. Because the fund was treated as fixed in the short run, the doctrine implied that no combination of workers could raise wages in general: a gain for one group could only come at another's expense, and aggregate wages could rise only through further capital accumulation or a fall in population — a conclusion classical writers used to argue that trade unions were futile and that Malthusian restraint, not organizing, was labour's real lever.[1] Mark Blaug's standard history locates the doctrine's classical development, and its role as capital advanced to labour in Mill's system, in his Reader's Guide to Mill's *Principles* (Ch. 6 §4).[2]
 
 ## Why It Mattered
 

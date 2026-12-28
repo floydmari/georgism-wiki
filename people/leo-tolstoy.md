@@ -34,7 +34,7 @@ Redfearn documents Tolstoy's argument that "depriving men of the land they need 
 
 Redfearn traces George's central insight to a conversation with a teamster about land prices near Oakland: "Like a flash it came upon me that there was the reason of advancing poverty with advancing wealth. With the growth of population, land grows in value, and the men who work it must pay more for the privilege" (Redfearn 1992, p. 96).
 
-See [Redfearn's book page](/wiki/tolstoy-principles-redfearn/) for the full analysis. Redfearn is explicitly an advocate for both Tolstoy and George; the book is "a defence of them against misguided criticism" (Redfearn 1992, p. 8).
+See [Redfearn's book page](/wiki/tolstoy-principles-redfearn/) for the full analysis. Redfearn is explicitly an advocate for both Tolstoy and George; he describes the book as his "defence of them against misguided criticism" (Redfearn 1992, p. 8).
 
 ## See Also
 

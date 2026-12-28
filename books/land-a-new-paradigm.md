@@ -8,7 +8,7 @@ tier: important
 source_url: https://www.northatlanticbooks.com/shop/land/
 stub: false
 excerpt: "Adams's accessible introduction to Georgist economics, explaining how privatized land rent causes wealth inequality, business recessions, and ecological destruction. Published by North Atlantic Books under Creative Commons. Influenced by Fred Harrison and Fred Foldvary."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 supports_outcomes: []
 ---
 
@@ -32,7 +32,7 @@ Adams explains Ricardo's Law of Rent — land obtains its value from the natural
 
 ### Land as Entry Monopoly (Ch. 3)
 
-Adams argues that land ownership creates an "entry monopoly" — since land supply cannot be increased, new entrants must buy from existing owners. He compares this to the market for internet domain names, where limited supply allows owners to extract rents without producing corresponding value. He argues that capitalism has "never had true capitalism" because the land monopoly prevents markets from being truly free (Adams 2015, Ch. 3).
+Adams argues that land ownership creates an "entry monopoly" — since land supply cannot be increased, new entrants must buy from existing owners. He compares this to the market for internet domain names, where limited supply allows owners to extract rents without producing corresponding value. He argues that because capitalism allows land and other gifts of nature to be monopolized, "we may have never had true capitalism in the sense that the markets have never been truly free" (Adams 2015, Ch. 3).
 
 ### Social Decline and Wealth Inequality (Ch. 4)
 

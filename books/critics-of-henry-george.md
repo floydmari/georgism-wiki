@@ -7,7 +7,7 @@ year: 1979
 tier: important
 stub: false
 excerpt: "Edited by Robert V. Andelson, this 1979 centenary volume comprehensively surveys and evaluates the major critics of Henry George's Progress and Poverty, covering 19th and 20th century British, continental, and American critics from Marshall to Rothbard."
-last_reviewed: 2026-12-26
+last_reviewed: 2026-12-28
 supports_outcomes: []
 ---
 
@@ -38,7 +38,7 @@ Andelson places George in a "long succession of political economists — includi
 
 ### Key Critics Examined
 
-**Alfred Marshall** is treated as the professional economist who "guarded the purity of his discipline" (Ch. 4). Marshall's critique targeted George's wage theory and the single-tax proposal. Andelson and his contributor analyze Marshall's *Early Economic Writings* (1867–1890), permission for which was obtained from the Royal Economic Society (Andelson 1979, p. 15).
+**Alfred Marshall** is treated as the professional economist who, in the words of the chapter's title, "Guards the Purity of His Discipline" (Ch. 4). Marshall's critique targeted George's wage theory and the single-tax proposal. Andelson and his contributor analyze Marshall's *Early Economic Writings* (1867–1890), permission for which was obtained from the Royal Economic Society (Andelson 1979, p. 15).
 
 **Francis Walker** is described as the general who "led the charge" against George (Ch. 12). Walker's critique was among the most influential American responses to *Progress and Poverty*.
 
@@ -48,11 +48,11 @@ Andelson places George in a "long succession of political economists — includi
 
 ### The Single Tax Assessment
 
-Schumpeter is cited as assessing that the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down to nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20). Schumpeter noted George was "a very orthodox economist" who was "thoroughly at home in scientific economics" up to and including Mill's treatise (Andelson 1979, p. 20).
+Schumpeter is cited as assessing that the single tax "is not economically unsound, except in that it involves an unwarranted optimism concerning the yield of such a tax" and "should not be put down as nonsense" (Schumpeter 1954, p. 865; cited in Andelson 1979, p. 20). Schumpeter noted George was "a very orthodox economist" who was "thoroughly at home in scientific economics" up to and including Mill's treatise (Andelson 1979, p. 20).
 
 ## Policy Recommendations
 
-Most of the volume is analytical, but Andelson's concluding chapter, "Neo-Georgism" (Ch. 27, the sole chapter of Part V, "Conclusions"), is explicitly prescriptive and advances a specific program that goes beyond a general endorsement of land value taxation. Rather than a strict single tax, the "Neo-Georgist" adopts a graduated order of priorities for public revenue governed by the benefit principle: first, the land-value tax, given "premier place" for its non-shiftability and benign effect on production; second, use taxes or benefit fees, "of which the gasoline tax (assuming its yield is used on highways or related functions) is a salient example"; and only as a last resort, general levies for services that are "truly necessary and truly general (e.g., police and fire protection, national defense, the control of communicable disease)," apportioned by "at least some approach to objectively equal payment—possibly a nongraduated percentage of incomes" (Andelson 1979, p. 388). Neo-Georgism further stands for public appropriation of the *full* land rent "less a percentage just large enough to induce owners to retain private title," could accede to "temporary and limited compensation" where full appropriation would cause extreme hardship, and proposes a severance tax on exhaustible natural resources "in lieu of at least part of the land-value tax"; a footnoted "libertarian refinement" would distribute the land-rent revenue "on a per capita basis, giving each individual the option of using his share to purchase domestic public services, or of doing without them" (Andelson 1979, pp. 388–389). Andelson expressly distinguishes this stance from both the "single tax limited" of Shearman and the Fabian view of land-value taxation "as merely a highly desirable source to be employed as one tax among many without discrimination as to their ranking" (Andelson 1979, p. 389).
+Most of the volume is analytical, but Andelson's concluding chapter, "Neo-Georgism" (Ch. 27, the sole chapter of Part V, "Conclusions"), is explicitly prescriptive and advances a specific program that goes beyond a general endorsement of land value taxation. Rather than a strict single tax, the "Neo-Georgist" adopts a graduated order of priorities for public revenue governed by the benefit principle: first, the land-value tax, given "premier place" for its non-shiftability and benign effect on production; second, use taxes or benefit fees, "of which the gasoline tax (assuming it be spent on highways or related functions) is a salient example"; and only as a last resort, general levies for services that are "truly necessary and truly general (e.g., police and fire protection, national defense, the control of communicable disease)," apportioned by "at least some approach to objectively equal payment—possibly a nongraduated percentage of incomes" (Andelson 1979, p. 388). Neo-Georgism further stands for public appropriation of the *full* land rent "less a percentage just large enough to induce owners to retain private title," could accede to "temporary and limited compensation" where full appropriation would cause extreme hardship, and proposes a severance tax on exhaustible natural resources "in lieu of at least part of the land-value tax"; a footnoted "libertarian refinement" would distribute the land-rent revenue "on a per capita basis, giving each individual the option of using his share to purchase domestic public services, or of doing without them" (Andelson 1979, pp. 388–389). Andelson expressly distinguishes this stance from both the "single tax limited" of Shearman and the Fabian view of land-value taxation "as merely a highly desirable source to be employed as one tax among many without discrimination as to their ranking" (Andelson 1979, p. 389).
 
 ## Nuances and Limits
 

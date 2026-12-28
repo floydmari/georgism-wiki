@@ -6883,3 +6883,22 @@ Limits: most cited sources did not open or do not contain searchable text, so mo
 tested. The other book pages from the same 2026-07-06 batch are queued in BACKLOG. Chicago's
 O2026-0030781 is still in committee. No new evidence added to the claim lanes. Ghost sync skipped: key
 file missing.
+
+
+## 2026-12-28 — Book quotations checked against the texts they were written from
+
+No new pages in the last 26 hours and no live markers. The extracted texts of the books listed as not
+held are on the Mac mini (/Users/OpenClaw/wiki-books/extracted/). Quotations on 27 book pages, and
+quotations elsewhere on lines naming those books, were compared with them. No invented passage was found.
+Corrected: a Blaug quotation on economic-theory-in-retrospect that joined two sentences and misstated what
+the Physiocrats held rent to be a payment for; our own summary quoted as Adams on economic-rent; Adams on
+capitalism (two pages); "bitterestedness", a scanning error printed as Tilden's word; three Murray
+quotations that included our framing; Schumpeter's "put down as nonsense" (four pages; the web reprint
+we had checked against misprints it, three scans of the book agree); Harrison on Keynes, now quoted from
+Boom Bust; and smaller wording in Banner, Andelson, Barker, Redfearn, Daly, Ryan-Collins, Posner & Weyl
+and Gaffney & Harrison. Goldman on Rauschenbusch: the 1952 and 1956 editions differ, and the page now
+gives both. Left alone: George's "one iota to the wealth", which matches our full text although Doucet
+words it differently. Limits: several files are assembled from search snippets, so a phrase missing from
+them proves nothing; chapter and page references were not checked. Chicago: a substitute revenue ordinance
+was filed on 27 December and the press reports $2,500 a year; the page says so. No new evidence added to
+the claim lanes. Ghost sync skipped: key file missing.

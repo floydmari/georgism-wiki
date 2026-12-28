@@ -3,7 +3,7 @@ category: narratives
 excerpt: 'The justice narrative: existing land titles descend from enclosure, conquest,
   and dispossession, not production — so capturing land rent going forward is restitution
   without confiscation, advocates argue.'
-last_reviewed: 2026-12-26
+last_reviewed: 2026-12-28
 narrative_type: historical
 related_people:
 - henry-george
@@ -189,7 +189,7 @@ See: [Commoners (Neeson)](/wiki/commoners-neeson/)
 
 ### Banner: Native American Land Transfer as Legal Dispossession
 
-Stuart Banner's *How the Indians Lost Their Land* (2005) provides the legal-historical detail behind the dispossession narrative for North America. Banner's central thesis is that "the difference between voluntariness and involuntariness is one of degree, not kind" — land transfers cannot be "categorized dichotomously as either voluntary or involuntary" (Banner 2005, p. 3).
+Stuart Banner's *How the Indians Lost Their Land* (2005) provides the legal-historical detail behind the dispossession narrative for North America. Banner's central thesis is that "the difference between voluntariness and involuntariness is one of degree, not of kind" — land transfers cannot be "categorized dichotomously as either voluntary or involuntary" (Banner 2005, p. 3).
 
 Banner documents the critical legal mechanism: as settler power grew, the framework of law itself shifted. Indian land rights were redefined from full ownership to mere "occupancy" — the right to use land without owning it — codified in *Johnson v. M'Intosh* (1823), which held that discoverers had "the exclusive right… to appropriate the lands occupied by the Indians" (Banner 2005, p. 12). This case "remains the law" and is "still cited as authority by lower courts several times a year" (Banner 2005, p. 12).
 

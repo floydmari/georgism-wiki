@@ -7,7 +7,7 @@ year: 1980
 tier: important
 stub: false
 excerpt: "Murray's monograph on Lloyd George's 1909/10 People's Budget, examining how the Liberals financed social reform through progressive direct taxation including land-value duties. Published by Oxford University Press. A UK government document study."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 supports_outcomes: []
 ---
 
@@ -62,15 +62,15 @@ Murray does not offer explicit policy recommendations; the book is a historical 
 
 ## Key Quotes
 
-> "The difference between indirect and direct taxation was 'the difference between the taxation of wages and the taxation of wealth.'" — Winston Churchill, 1909, quoted by Murray, Introduction
+> "[T]he difference between the taxation of wages and the taxation of wealth." — Winston Churchill, 1909, on indirect and direct taxation, quoted by Murray from P.F. Clarke, Introduction
 
 > "What was at issue in the contest over the 'People's Budget', including its rejection by the Unionist-dominated House of Lords, was whether wealth and large incomes were to make a larger contribution to the financing of social reform, and national defence, than wages." — Murray, Introduction
 
-> "The question of how social reform was to be financed was 'the core of the argument' between the Liberal and Unionist parties by 1909/10." — P.F. Clarke, quoted by Murray, Introduction
+> "[N]othing less than 'the core of the argument' between the Liberal and Unionist parties by 1909/10." — Murray, Introduction, quoting P.F. Clarke on how social reform was to be financed
 
 > "The period between the Anglo-Boer War and the outbreak of World War I witnessed a marked upswing in government expenditure […] and the question of how this new expenditure was to be financed proved a major point of debate within parties and of cleavage between parties." — Murray, Introduction
 
-> "The traditional Liberal causes—'opposition to imperialism and militarism, Home Rule, temperance, the agitation against the landowners, and so forth'—aroused the enthusiasm of the Liberal party's middle-class rank and file." — D.A. Hamer, quoted by Murray, Introduction
+> "[I]t was the traditional Liberal causes — 'opposition to imperialism and militarism, Home Rule, temperance, the agitation against the landowners, and so forth' — that aroused the enthusiasm of the Liberal party's middle-class rank and file […]" — Murray, Introduction, summarizing and quoting D.A. Hamer
 
 > "The measures that did occasion some overt resistance in the party were the Budgets for 1909 and 1914, which provided for the taxes to help finance new measures of reform as well as large increases in naval expenditure. […]" — Murray, Introduction. The main debate over social reform within the Liberal party, Murray concludes, was waged over its cost and financing.
 

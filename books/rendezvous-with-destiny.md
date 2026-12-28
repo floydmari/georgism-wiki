@@ -7,7 +7,7 @@ year: 1952
 tier: important
 stub: false
 excerpt: "Goldman's 1952 history of American reform from the Civil War to the Fair Deal covers Henry George and the single-tax movement, Populism, labor organizing, and the Progressive Era. Documents George's 1886 NYC mayoral campaign and the single-tax movement's pervasive influence on labor."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 supports_outcomes: []
 pd_quotes: true
 ---
@@ -44,7 +44,7 @@ Goldman argues that dominant groups "had, quite unconsciously, picked from among
 
 ### Rauschenbusch and the Social Gospel (pp. 106–108)
 
-Goldman notes that Walter Rauschenbusch, a leading Social Gospel figure, moved from single-tax sympathies toward socialism. Verbatim: "Rauschenbusch's own translation of the evolutionary themes varied in details. At the turn of the century he emphasized co-operatives, a single tax, and trade-unions. By 1912 he was calling for a Christian socialism..." (Goldman 1952, p.108; verified against the 1952 Knopf first-edition scan, archive.org item rendezvouswithde00goldrich, search-inside 2026-07-10 — an earlier draft of this page paraphrased the line as "began with an emphasis on the single tax and co-operatives," which is not Goldman's wording). This illustrates the single-tax movement's influence beyond economics into religious reform circles.
+Goldman notes that Walter Rauschenbusch, a leading Social Gospel figure, moved from single-tax sympathies toward socialism. The two editions word the passage differently. The 1952 edition reads: "Rauschenbusch's own translation of the evolutionary themes varied in details. At the turn of the century he emphasized co-operatives, a single tax, and trade-unions. By 1912 he was calling for a Christian socialism..." (Goldman 1952, p.108). The abridged 1956 Vintage edition reads: "Beginning with an emphasis on the single tax and co-operatives, he moved on to a variety of Christian socialism." This illustrates the single-tax movement's influence beyond economics into religious reform circles.
 
 ## Policy Recommendations
 
@@ -69,9 +69,9 @@ Goldman's book is a work of history, not advocacy, but it documents the policy p
 
 > "The usual aristocrat of 1870 had little direct connection with industrial America. His money was inherited and had probably been made in land or in commerce rather than from operations associated closely with the factory system." — Goldman, Ch. 3 'Thrust from the Top', p. 28
 
-> "The 'chief evil' of the day was 'the alliance between industrialists and a political class which thinks like industrialists.'" — Charles Bonaparte, quoted by Goldman, Ch. 3, p. 28. Goldman adds that Bonaparte saw civil-service reform as the way to end politicians' ability to entrench themselves in power and sell its perquisites to wealth-seekers.
+> "[T]he alliance between industrialists and a political class which thinks like industrialists." — Charles Bonaparte on the "chief evil" of the day, quoted by Goldman, Ch. 3, p. 28. Goldman adds that Bonaparte saw civil-service reform as the way to end politicians' ability to entrench themselves in power and sell its perquisites to wealth-seekers.
 
-> "In 1801 Jefferson had found the solution. He restored the rights of the States and the localities. He repressed the meddling of government in the concerns of private business. He enforced, by precept and by example, purity and bitterestedness in official life. The reformatory work of Mr. Jefferson must now be repeated." — Samuel Tilden, Ch. 3 'Thrust from the Top', p. 27
+> "He restored the rights of the States and the localities. He repressed the meddling of government in the concerns of private business. […] The reformatory work of Mr. Jefferson […] must now be repeated." — Samuel Tilden on Jefferson in 1801, quoted by Goldman, Ch. 3 'Thrust from the Top', p. 27
 
 > "Reform as an unbusiness, almost antibusiness assertion of aristocracy, reform as the program of a business-minded man like Tilden — the dissidence within the Best People started from different bases and aimed toward different goals, but it joined in a drive against what both groups abhorred as 'Grantism.'" — Goldman, Ch. 3 'Thrust from the Top', p. 29
 

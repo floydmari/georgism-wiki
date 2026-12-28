@@ -151,7 +151,7 @@ Harrison's 2022 chapter reports that South Africa cancelled site-value revenue p
 4. Use market mechanisms (auctions) to determine rental values
 5. Phase in gradually to minimize transition costs
 6. Enshrine rent-as-public-revenue principle in constitutional law
-7. International competitive pressure: if China and Russia adopted LVT, "the economic consequences for the exporting nations would be traumatic" — they would "dominate the global markets within a decade"
+7. International competitive pressure: if China and Russia adopted LVT, "the economic consequences […] for the exporting nations, would be traumatic" — they would "dominate the global markets within a decade"
 
 ## Key Quotes
 

@@ -160,7 +160,7 @@ Léon Walras, one of the three fathers of the marginal revolution, stated: "Decl
 The book traces a continuous tradition from Adam Smith through Henry George to William Vickrey:
 
 1. **Adam Smith** (1776): Markets and free trade as radical reform; enclosure of commons as prerequisite for capitalism
-2. **Henry George** (1879): Land value tax as "common ownership through taxation"; *Progress and Poverty* as the most widely read economics book of its era
+2. **Henry George** (1879): a tax scheme "that would create a system of common ownership for land"; the authors say George "may have been the most widely read economist of all time"
 3. **Léon Walras** (1889): State ownership of land with competitive management; "synthetic socialism"
 4. **William Vickrey** (1961): Auctions as mechanism design; continuous competitive allocation
 5. **Arnold Harberger** (1962): Self-assessment with forced sale as corruption-proof tax enforcement

@@ -5,7 +5,7 @@ tags: [lvt, taxation, georgism, fiscal-policy, land]
 stub: false
 excerpt: "A levy on the unimproved value of land, excluding buildings and improvements — held by economists across the ideological spectrum to be the least distortionary of all taxes, because land's supply is fixed and cannot shrink in response to the tax."
 sources: [george-1879, mirrlees-2011, tideman-1999]
-last_reviewed: 2026-07-26
+last_reviewed: 2026-12-28
 pd_quotes: true
 ---
 
@@ -97,7 +97,7 @@ See: [Garden Cities of To-morrow (Howard)](/wiki/garden-cities-of-to-morrow/)
 
 ### Responses to Standard Critiques
 
-Robert V. Andelson's *Critics of Henry George* (1979) systematically addressed the major objections to land value taxation raised by professional economists from the 19th century onward. Among the key findings: Alfred Marshall, who "guarded the purity of his discipline," critiqued George's wage theory and the single-tax proposal (Andelson 1979, Ch. 4), while Francis Walker "led the charge" against George (Ch. 12). Yet even critics often conceded core Georgist principles. Andelson notes that Edgar H. Johnson, after "twenty pages of highly technical analysis accusing George of inconsistency, special pleading, and inattention to empirical facts," concluded by "acknowledging the truth of three of the most salient Georgist principles: that land is the gift of nature rather than the product of human toil; that its value is owing to the activities of the community rather than of the owner; and that a tax upon it is not, generally speaking, a burden on industry" (Andelson 1979, Ch. 1). See [Critics of Henry George](/wiki/critics-of-henry-george/) for the full analysis.
+Robert V. Andelson's *Critics of Henry George* (1979) systematically addressed the major objections to land value taxation raised by professional economists from the 19th century onward. Among the key findings: Alfred Marshall, whose chapter is titled "A Professional Economist Guards the Purity of His Discipline," critiqued George's wage theory and the single-tax proposal (Andelson 1979, Ch. 4), while Francis Walker led the attack among American critics (Ch. 12, "The General Leads the Charge"). Yet even critics often conceded core Georgist principles. Andelson notes that Edgar H. Johnson, after "twenty pages of highly technical analysis accusing George of inconsistency, special pleading, and inattention to empirical facts," concluded by "acknowledging the truth of three of the most salient Georgist principles: that land is the gift of nature rather than the product of human toil; that its value is owing to the activities of the community rather than of the owner; and that a tax upon it is not, generally speaking, a burden on industry" (Andelson 1979, Ch. 1). See [Critics of Henry George](/wiki/critics-of-henry-george/) for the full analysis.
 
 Phillip Bryson's *The Economics of Henry George* (2011) argues that George's economic insights on land taxation have been progressively "rehabilitated" by modern economics — see the fuller treatment on the [Henry George](/wiki/henry-george/) page and [Bryson's book page](/wiki/economics-of-henry-george/).
 
@@ -125,7 +125,7 @@ David Richards's chapter connects LVT to the ecological dimension: "every person
 
 ### Adams: Contemporary LVT Case
 
-Martin Adams makes a contemporary popular case for LVT in [*Land: A New Paradigm for a Thriving World*](/wiki/land-a-new-paradigm/) (2015), arguing that collecting land rent for public revenue is "a new paradigm" that distinguishes land from capital — a distinction classical economists made but neoclassical economics largely abandoned. Adams argues that capitalism "has never had true capitalism" because the land monopoly prevents markets from being truly free (Adams 2015, Ch. 3), and that "property owners merely need to pay the communities from which they receive benefits through their exclusive use of land the exact market value of the benefits that they receive" (Adams 2015, Ch. 8).
+Martin Adams makes a contemporary popular case for LVT in [*Land: A New Paradigm for a Thriving World*](/wiki/land-a-new-paradigm/) (2015), arguing that collecting land rent for public revenue is "a new paradigm" that distinguishes land from capital — a distinction classical economists made but neoclassical economics largely abandoned. Adams argues that "we may have never had true capitalism in the sense that the markets have never been truly free," because land and other gifts of nature can be monopolized (Adams 2015, Ch. 3), and that "property owners merely need to pay the communities from which they receive benefits through their exclusive use of land the exact market value of the benefits that they receive" (Adams 2015, Ch. 8).
 
 ## See Also
 

@@ -7,7 +7,7 @@ year: 1999
 tier: important
 stub: false
 excerpt: "Herman Daly's collected essays critique growth economics from thermodynamic, ecological, and ethical perspectives, arguing that the economy is a subsystem of a finite ecosystem and that 'uneconomic growth' must be recognized and halted."
-last_reviewed: 2026-07-07
+last_reviewed: 2026-12-28
 supports_outcomes: []
 ---
 
@@ -101,7 +101,7 @@ Daly's framework of throughput limits and the economy as subsystem connects to G
 
 > "The law of increasing marginal costs tells us that we first make use of the most productive and accessible factors of production—the most fertile land, the most concentrated and available mineral deposits, the best workers—and only use the less productive factors as growth makes it necessary." — Herman E. Daly, Ch. 1, Uneconomic Growth in Theory
 
-> "There are costs of depletion, pollution, disruption of ecological life-support services, sacrifice of leisure time, disutility of some kinds of labour, destruction of community in the interests of capital mobility, takeover of habitat of other species, and running down a critical part of the inheritance of future generations. […]" — Herman E. Daly, Ch. 1, Uneconomic Growth in Theory. Daly adds that we not only fail to measure these costs "but frequently we implicitly count them as benefits."
+> "There are costs of depletion, pollution, disruption of ecological life-support services, sacrifice of leisure time, disutility of some kinds of labour, destruction of community in the interests of capital mobility, takeover of habitat of other species, and running down a critical part of the inheritance of future generations. […]" — Herman E. Daly, Ch. 1, Uneconomic Growth in Theory. Daly adds that we not only fail to measure these costs but "frequently we implicitly count them as benefits."
 
 > "Nature is really nothing but a supplier of indestructible building blocks which are substitutable and superabundant. The only limit to growth is technology, and there is, supposedly, no limit to technology, ergo no limit to economic growth. Therefore the very notion of 'uneconomic growth' makes no sense in that paradigm." — Herman E. Daly, Ch. 3, Uneconomic Growth in Two Paradigms
 

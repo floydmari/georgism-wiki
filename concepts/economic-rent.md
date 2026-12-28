@@ -1,6 +1,6 @@
 ---
 title: "Economic Rent"
-last_reviewed: 2026-07-17
+last_reviewed: 2026-12-28
 category: concepts
 tags: [economic-rent, land, ricardo, georgism, rent-theory]
 stub: false
@@ -93,7 +93,7 @@ Barnes defines rent as "the money paid to businesses over and above their costs 
 
 ### Adams: Rent as the Driver of Wealth Inequality
 
-[Martin Adams](/wiki/martin-adams/) argues in [*Land: A New Paradigm for a Thriving World*](/wiki/land-a-new-paradigm/) (2015) that economic rent — specifically the privatization of land rent — is the primary structural driver of wealth inequality. Adams distinguishes two ways people earn income: "by contributing to society (wages, capital returns) or by extracting economic rent from society without providing wealth of corresponding value" (Adams 2015, Ch. 1). He argues that land ownership creates an "entry monopoly" — since land supply cannot be increased, new entrants must buy from existing owners — allowing owners to extract rents without producing corresponding value (Adams 2015, Ch. 3). The reading is Adams's own interpretation.
+[Martin Adams](/wiki/martin-adams/) argues in [*Land: A New Paradigm for a Thriving World*](/wiki/land-a-new-paradigm/) (2015) that economic rent — specifically the privatization of land rent — is the primary structural driver of wealth inequality. Adams distinguishes two ways people earn income: by contributing to society (wages, capital returns), or by receiving economic rent, that is, "by extracting an income from society without providing wealth of corresponding value" (Adams 2015, Ch. 1). He argues that land ownership creates an "entry monopoly" — since land supply cannot be increased, new entrants must buy from existing owners — allowing owners to extract rents without producing corresponding value (Adams 2015, Ch. 3). The reading is Adams's own interpretation.
 
 Adams presents data showing land values have risen faster than wages, citing Davis and Heathcote's *Journal of Monetary Economics* study (2007) and U.S. Census data. He argues that "whenever property owners collect rent from rising land values, fewer financial resources are left over for wages and capital investments, and this dynamic can effectively put society on the fast track toward social decline and wealth inequality" (Adams 2015, Ch. 4).
 
