@@ -6902,3 +6902,19 @@ words it differently. Limits: several files are assembled from search snippets, 
 them proves nothing; chapter and page references were not checked. Chicago: a substitute revenue ordinance
 was filed on 27 December and the press reports $2,500 a year; the page says so. No new evidence added to
 the claim lanes. Ghost sync skipped: key file missing.
+
+
+## 2026-12-29 — Chicago's vacant-land tax is $2,500 a parcel in the text filed today; no vote recorded yet
+
+No new pages in the last 26 hours and no live markers. Chicago: the City Clerk now holds a substitute
+revenue ordinance filed on 29 December (SO2026-0030854). It keeps Chapter 3-34 as drafted on 16 December
+and changes the rate to $2,500 a parcel; the companion revenue schedule (SO2026-0030857) carries a Vacant
+Land Tax line of $26.3 million. An earlier substitute of 23 December kept $1,900. The page now gives the
+rate from the ordinance text in place of the press figure. All three measures were in committee when
+read, and no report of the final vote was found; the deadline is tonight. Quotations: the IMF Gen-AI page
+gave as one quotation the halves of two sentences; it now carries the executive summary's sentence in
+full, and the other quotations on the page match the note. The earthsharing.ca quotations on the Henry
+George Foundation of Canada page opened and match. Not found: the Wellington committee agenda of 25 June
+2026. Limits: Vancouver's results PDF, Municode and gov.ie still refuse requests; Florida and Oklahoma
+results pages need a browser. No new evidence added to the claim lanes. Ghost sync skipped: key file
+missing.
