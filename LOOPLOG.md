@@ -6918,3 +6918,16 @@ George Foundation of Canada page opened and match. Not found: the Wellington com
 2026. Limits: Vancouver's results PDF, Municode and gov.ie still refuse requests; Florida and Oklahoma
 results pages need a browser. No new evidence added to the claim lanes. Ghost sync skipped: key file
 missing.
+
+
+## 2026-12-30 — Chicago's council passed the 2027 budget with the $2,500 vacant-lot tax; the Clerk's record has not caught up
+
+No new pages in the last 26 hours and no live markers. Chicago: on 29 December the Council approved
+revenue and spending plans 27 to 23 (26 required). Block Club Chicago reports that the plan as passed
+includes the $2,500 annual tax on qualifying vacant lots; the Sun-Times gives the same vote. The mayor
+had not said whether he would sign or veto. The page now says this, with both reports cited. The Clerk's
+records for the four filed measures still read "In Committee" on 30 December, so the page does not say
+which filed text was adopted. Not used: a first-payment date of 1 July 2027 given by a property-tax
+consultancy's site, which was not read. Limits: WTTW's report did not open; the Sun-Times text read did
+not mention the vacant-land tax itself. No page has been added to the wiki since 10 December; the queue
+file holds 28 items. No new evidence added to the claim lanes. Ghost sync skipped: key file missing.
