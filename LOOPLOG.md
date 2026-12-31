@@ -6931,3 +6931,16 @@ which filed text was adopted. Not used: a first-payment date of 1 July 2027 give
 consultancy's site, which was not read. Limits: WTTW's report did not open; the Sun-Times text read did
 not mention the vacant-land tax itself. No page has been added to the wiki since 10 December; the queue
 file holds 28 items. No new evidence added to the claim lanes. Ghost sync skipped: key file missing.
+
+
+## 2026-12-31 — The Clerk's record now shows Chicago's $2,500 vacant-land tax as passed, 27 to 23
+
+No new pages in the last 26 hours and no live markers. Chicago: the City Clerk lists SO2026-0030854 as
+passed as a substitute on 29 December, 27 yeas to 23 nays. The passed text posted with the record was
+compared with the text filed that morning: Chapter 3-34 is the same, with the tax at $2,500 a parcel. The
+page now says which text was adopted, from the official record, in place of yesterday's caveat. The
+revenue schedule (SO2026-0030857) is listed as recommended to pass with no passage recorded; the 16
+December ordinance is still in committee. Not established: whether the mayor has signed, vetoed or let
+the budget take effect; a search summary said he had not decided, and no report was read directly, so the
+page keeps the 29 December wording. No page has been added to the wiki since 10 December. No new evidence
+added to the claim lanes. Ghost sync skipped: key file missing.
