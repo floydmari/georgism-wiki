@@ -279,6 +279,26 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-30T12:04:38.553143+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.31893/multiscience.2027601",
+      "title": "Land value capture and the sustainability of municipal financing: Metropolitan empirical evidence from Lima, Peru",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: RE-ADD \u2014 repair of the silent 2026-08-10 queue-add failure. This source was reported to #progressdotorg on 2026-08-10 (double-reported again in August), but the repo queue-add commit never landed, so the loop agent never saw it. Re-added from the 2026-12-31 scan triage. ALREADY ANNOUNCED \u2014 do not re-report to Slack.",
+      "context": "Land value capture and the sustainability of municipal financing: Metropolitan empirical evidence from Lima, Peru \u2014 Atilio Gamaliel II Olano Guerrero; Robert Julio Contreras Rivera. Multidisciplinary Science Journal (Malque Publishing), 2026-12-18. Peru LVC law, constitutional case law, qualitative-empirical LVC study in Metropolitan Lima (20 officials interviewed, 2024-2025 property-tax collection, central-vs-conos district fiscal gaps). Resurfaced in the 12-31 scan via a postprint.net wrapper; canonical DOI re-resolved via Crossref (deposit 2026-12-18). Landing: https://malque.pub/ojs/index.php/msj/article/view/17220 (the 2026-08-10 report form).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-31T12:06:48.114004+00:00",
+      "reported": false
+    },
+    {
+      "url": "https://cepr.org/publications/dp21742",
+      "title": "Exorbitant Privilege of the Periodic Table? Geoeconomics, Endogenous Centrality and Strategic Minerals for the Green Transition",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: RE-ADD \u2014 repair of the silent 2026-08-10 queue-add failure. This source was reported to #progressdotorg on 2026-08-10 (double-reported again in August), but the repo queue-add commit never landed, so the loop agent never saw it. Re-added from the 2026-12-31 scan triage. ALREADY ANNOUNCED \u2014 do not re-report to Slack.",
+      "context": "Exorbitant Privilege of the Periodic Table? Geoeconomics, Endogenous Centrality and Strategic Minerals for the Green Transition \u2014 Josh Kirk, Evgenia Passari, H\u00e9l\u00e8ne Rey. CEPR Discussion Paper, July 2026. Critical-mineral trade networks reorganised into a hub-and-spoke system centred on China; network centrality maps into pricing power \u2014 supply contractions in strategic metals raise consumer prices roughly twice as much as comparable fossil-fuel shocks. Resource-rent and market-power relevance. URL live (cepr.org 403s plain curl from this environment \u2014 bot wall, cf. the landed dp21798 \u2014 verified via fetch on 2026-12-31). August report text: Kirk, Passari and Rey. CEPR DP 21742, July 2026. Shows critical-mineral trade networks reorganized around China, creating market power and resource rent leverage; supply shocks raise prices ~2x more than fossil-fuel shocks.",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2026-12-31T12:06:48.114004+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7455,7 +7475,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-30T12:04:38.553143+00:00",
+  "last_updated": "2026-12-31T12:06:48.114004+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 28
+  "total": 30
 }
