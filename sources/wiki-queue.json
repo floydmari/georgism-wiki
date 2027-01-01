@@ -299,6 +299,16 @@
       "author": "lvt-paper-scanner",
       "queued_at": "2026-12-31T12:06:48.114004+00:00",
       "reported": false
+    },
+    {
+      "url": "https://doi.org/10.54932/lfxz2157",
+      "title": "Are economic activities taxed too heavily by Canadian municipalities?",
+      "source": "lvt-paper-scanner",
+      "reason": "lvt-paper-scanner: NEW CIRANO research report (authors resolved via Crossref; issued 2026-11, registered DOI, publisher CIRANO). Empirical study of class-differentiated municipal property-tax rates across 171 Canadian municipalities with 25,000+ inhabitants: commercial and industrial rates run up to 4.6 times residential in Quebec, and the differentiation shows no negative effect on local economic vitality while tracking the service-cost pressure those activities place on municipal expenditures. In the scanner property-tax scope, and directly relevant to the open SOURCE-BLOCKED BACKLOG T1 lead (2026-10-09) on Bulloch, Gaertner and Hoopes, Do Commercial Property Taxes Affect Business Microlocation Decisions - open-access Canadian evidence on exactly that question, from a venue the wiki already cites (CIRANO guaranteed-minimum-income study in the registry). Targets: places/canada (the mill-rate-factors and Quebec Bill 39 municipal-tax-tools sections), the property-tax-incidence cluster (research/mieszkowski-property-tax-incidence, research/hamilton-benefit-tax), genre precedent research/adb-chen-goyal-india-property-tax-performance.",
+      "context": "Are economic activities taxed too heavily by Canadian municipalities? \u2014 Jean-Philippe Meloche; Fran\u00e7ois Vaillancourt; Brigitte Milord. CIRANO research report, issued 2026-11, DOI https://doi.org/10.54932/lfxz2157. Surfaced in the 01-01 scan via an EconPapers/RePEc wrapper (wrapper bucketed rejected_dupe this run); canonical DOI form resolved via Crossref query.title + query.author, resource URL https://cirano.qc.ca/fr/sommaires/2026PJ-23 (doi.org resolves HTTP 200 - verified this run). The DOI lands on the CIRANO French sommaire page; the report abstract is bilingual (English + French), so do not repair the URL to an /en/ form. First appearance in any scan file (all Nov-Dec 2026 and Jan 2027 scan JSONs checked); absent from registry, consumed array, live queue, triaged buckets and wiki page content (Meloche/Vaillancourt/taxed-too-heavily needles hit only an unrelated CIRANO GMI registry row) on 2027-01-01. #progressdotorg history needle-checked 2027-01-01 (526 messages, 0 hits).",
+      "author": "lvt-paper-scanner",
+      "queued_at": "2027-01-01T12:06:23.881902+00:00",
+      "reported": false
     }
   ],
   "consumed": [
@@ -7475,7 +7485,7 @@
       "notes": "superseded 2026-12-14 \u2014 independent.ie returned a Cloudflare 403 bot wall (no article text), contrary to the scanner's 'content-verified, HTTP 200'; the scanner's instruction to 'cite from this context if the site bot-walls' was not followed (open-sources rule). gov.ie search and the gov.ie Derelict Property Tax publication page also returned CloudFront 403s. T1 found RT\u00c9's report of the same story (Barry Lenihan, 13 Dec 2026), served in full, and used it instead: 107 towns/cities (4,000+), 171 in year two (+64), annual street-by-street inspections, new criteria, 7% of building value, preliminary registers Sept 2027, first payments June 2028, levy retained for smaller places \u2014 framed as the design to be brought to Cabinet, not a decision. Added to the Derelict Property Tax paragraph on the Ireland page (source 17); one self-reference reworded. Not written: the scanner's 450,000 Dublin properties and 18-month grace period (not in RT\u00c9's text). Scanner premise errors: calls the existing levy 'self-assessed' (councils levy it); says the Budget 2026 announcement and 7% rate were not on the wiki (both already cited to official sources). T0 recommended DEFER; T1 override via an open public-broadcaster source, as with Wellington on 2026-12-09."
     }
   ],
-  "last_updated": "2026-12-31T12:06:48.114004+00:00",
+  "last_updated": "2027-01-01T12:06:23.881902+00:00",
   "_readme": "Wiki queue \u2014 URLs discovered by Hugh's scanners. Filtered to Georgism/LVT/economic rents relevance. Deduped against registry.csv + wiki-inventory.csv.",
-  "total": 30
+  "total": 31
 }
