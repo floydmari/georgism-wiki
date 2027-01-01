@@ -6944,3 +6944,16 @@ December ordinance is still in committee. Not established: whether the mayor has
 the budget take effect; a search summary said he had not decided, and no report was read directly, so the
 page keeps the 29 December wording. No page has been added to the wiki since 10 December. No new evidence
 added to the claim lanes. Ghost sync skipped: key file missing.
+
+
+## 2027-01-01 — Chicago's mayor had neither signed nor vetoed the budget as of 31 December
+
+No new pages in the last 26 hours and no live markers; lint is clean. Chicago: CBS Chicago reported on
+31 December that the mayor had neither signed nor vetoed the budget the Council passed 27 to 23, and
+noted that he took no action on last year's opposition budget, which then took effect. The page now
+carries that report, paraphrased, with the source cited. The CBS report says the plan raises the mayor's
+proposed vacant-land tax and gives no figure; the $2,500 rate on the page rests on the Clerk's passed
+text, as before. Not established: whether he has acted since 31 December, and any deadline for doing so.
+Limits: the CBS page was read through a fetch agent, so nothing from it is quoted; a Rolling Out report
+of 31 December refused the request. No page has been added to the wiki since 10 December. No new
+evidence added to the claim lanes. Ghost sync skipped: key file missing.
